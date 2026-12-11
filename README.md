@@ -46,3 +46,7 @@ At 32 sensors, the adaptive weak prior restores 90% coverage from 69.14% to 90.2
 ![Hierarchical results](results/hierarchical_32.svg)
 
 [Full JSON and four scientific figures](https://github.com/Open-Energy-Methods/FlowAssimilate/actions/runs/48817185427/artifacts/16539936680) (temporary, reproducible artifact).
+
+## G3a time-dependent Navier–Stokes benchmark
+
+[Solver formulation, verification gates and forecast protocol](docs/DYNAMICS_STUDY.md). Dealiased periodic 2D vorticity solver, Taylor–Green convergence, direct nonlinear convolution and budget checks, independent fine/coarse integrations. Synthetic unforced viscous flow; not experimental or three-dimensional turbulence validation. Sequential filtering is a separate G3b milestone.
