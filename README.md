@@ -22,3 +22,7 @@ Metrics: held-out velocity RMSE, marginal latent 90% interval coverage and width
 See [research plan](docs/RESEARCH_PLAN.md) and [consolidation](docs/CONSOLIDATION.md).
 
 Related project: [ChargeFlowBayes](https://github.com/Open-Energy-Methods/ChargeFlowBayes), focused on inverse charge-transport parameters and experimental design, rather than velocity field reconstruction.
+
+## G2b discrepancy study
+
+[Protocol and reproduction](docs/DISCREPANCY_STUDY.md). Fit spectral and white residual amplitudes on independent sparse training realizations, freeze estimates, then compare five methods across six test scenarios and three sensor budgets. Full trial records and six figures are produced by CI. The oracle is a diagnostic only; the study includes spectral and amplitude shifts and reports failure cases.
