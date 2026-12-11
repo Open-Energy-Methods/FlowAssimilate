@@ -1,0 +1,40 @@
+name: External flow qualification
+on:
+  push:
+    branches: [research/external-flow-qualification]
+    paths:
+      - src/flowassimilate/external_audit.py
+      - tests/test_external_audit.py
+      - scripts/plot_external_audit.py
+      - .github/workflows/external-qualification.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+      MPLBACKEND: Agg
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install -e ".[external,test]"
+      - run: python -m pytest -q tests/test_external_audit.py
+      - run: curl --fail --location --retry 2 --max-time 240 -o /tmp/pdeinv107.hdf5 https://huggingface.co/datasets/DabbyOWL/PDE_Inverse_Problem_Benchmarking/resolve/3cb36def0719747e97b915718b3b924347dc0a41/navier-stokes-unforced-2d-64/train/107.hdf5
+      - run: python scripts/inventory_external.py /tmp/pdeinv107.hdf5
+      - run: python -m flowassimilate.external_audit /tmp/pdeinv107.hdf5 --output results/external_audit.json
+      - run: python scripts/plot_external_audit.py results/external_audit.json results/external_figures
+      - uses: actions/upload-artifact@v4
+        with:
+          name: external-qualification
+          path: |
+            results/external_audit.json
+            results/external_figures/*.png
+          if-no-files-found: error
+      - if: always()
+        run: rm -f /tmp/pdeinv107.hdf5
