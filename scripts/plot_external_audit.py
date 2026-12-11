@@ -27,6 +27,20 @@ def plot(r,out):
                 a.plot([x["elapsed"] for x in q],[x["persistence_relative_error"] for x in q],"--",label="persistence" if i==rows[0]["trajectory"] else None)
             a.set(title=f"Vorticity sign {sign:+g}",xlabel="Elapsed time",ylabel="Relative resolved error");a.legend()
         fig.savefig(out/"forward_diagnostic.png",dpi=180);plt.close(fig)
+    cp=r.get("coordinate_pilot",{}).get("records",[])
+    if cp:
+        import numpy as np
+        fig,ax=plt.subplots(1,2,figsize=(11,4),layout="constrained")
+        for a,name in zip(ax,("stored_coordinates","nominal_uniform")):
+            for sign in (1.,-1.):
+                rr=[x for x in cp if x["hypothesis"]==name and x["sign"]==sign]
+                ts=sorted(set(x["elapsed"] for x in rr))
+                a.plot(ts,[np.mean([x["forecast_relative_rmse"] for x in rr if x["elapsed"]==t]) for t in ts],"o-",label=f"solver sign {sign:+g}")
+                if sign==1.:
+                    a.plot(ts,[np.mean([x["persistence_relative_rmse"] for x in rr if x["elapsed"]==t]) for t in ts],"--",label="persistence")
+            a.set(title=name,xlabel="Elapsed stored time",ylabel="Relative raw vorticity RMSE");a.legend()
+        fig.savefig(out/"coordinate_hypotheses.png",dpi=180);plt.close(fig)
+
 if __name__=="__main__":
     p=argparse.ArgumentParser();p.add_argument("input",type=Path);p.add_argument("output",type=Path);a=p.parse_args()
     plot(json.loads(a.input.read_text()),a.output)

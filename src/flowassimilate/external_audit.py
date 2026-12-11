@@ -239,6 +239,81 @@ def forecast_pilot(path,ncases=4):
         return dict(status="diagnostic_only",source_viscosity=nu,solver_viscosity=nu*(2*np.pi)**2,records=records)
 
 
+class CoordinateFourierFit:
+    """Separable least squares on given unit-period coordinates.
+
+    Fits all retained rectangular modes including the constant. The forward
+    model removes the constant; its effect is reported in raw prediction error.
+    Assumes samples of a scalar field, not cell averages.
+    """
+    def __init__(self,x,y,n):
+        self.n=n
+        self.k=np.arange(-((n-1)//3),((n-1)//3)+1)
+        self.i=self.k%n
+        self.a=np.exp(2j*np.pi*np.asarray(x)[:,None]*self.k)
+        self.b=np.exp(2j*np.pi*np.asarray(y)[:,None]*self.k)
+        self.condition_x=float(np.linalg.cond(self.a))
+        self.condition_y=float(np.linalg.cond(self.b))
+        if max(self.condition_x,self.condition_y)>1e4:raise ValueError("ill-conditioned Fourier sampling")
+        self.ai=np.linalg.pinv(self.a,rcond=1e-12)
+        self.bi=np.linalg.pinv(self.b,rcond=1e-12)
+
+    def coefficients(self,w):
+        c=self.ai@np.asarray(w,float)@self.bi.T
+        # Enforce conjugate symmetry only to remove numerical roundoff.
+        c=.5*(c+c[::-1,::-1].conj())
+        out=np.zeros((self.n,self.n),complex)
+        out[self.i[:,None],self.i[None,:]]=c
+        return out
+
+    def samples(self,w):
+        c=w[self.i[:,None],self.i[None,:]]
+        return (self.a@c@self.b.T).real
+
+
+def coordinate_pilot(path,ncases=4):
+    """Two competing coordinate hypotheses, both signs, training-only diagnostic.
+
+    No fitting of physical parameters and no official test split access.
+    """
+    from .navier_stokes import PeriodicNS
+    from .dynamics_study import trajectory
+    with h5py.File(path,"r") as f:
+        d=f["solutions"];n=d.shape[2];t=np.asarray(f["t-coordinate"][...],float)
+        x=np.asarray(f["x-coordinate"][...],float);y=np.asarray(f["y-coordinate"][...],float)
+        s=PeriodicNS(n,(2*np.pi)**2*.8/107)
+        fits={"stored_coordinates":CoordinateFourierFit(x,y,n),
+              "nominal_uniform":CoordinateFourierFit(np.arange(n)/n,np.arange(n)/n,n)}
+        steps=[0,1,4];records=[];conditions={}
+        for name,fit in fits.items():
+            conditions[name]=dict(x=fit.condition_x,y=fit.condition_y)
+            for i in np.linspace(0,d.shape[0]-1,min(ncases,d.shape[0]),dtype=int):
+                raw=np.asarray(d[i,steps,:,:,0],float)
+                for sign in (1.,-1.):
+                    coeff=[fit.coefficients(sign*a) for a in raw]
+                    targets=[s.project(a) for a in coeff]
+                    pred,_=trajectory(s,targets[0],t[steps]-t[0],.0025)
+                    for j,step in enumerate(steps):
+                        denom=max(float(np.sqrt(np.mean(raw[j]**2))),1e-15)
+                        estimate=sign*fit.samples(pred[j])
+                        projected=sign*fit.samples(targets[j])
+                        reconstructed=sign*fit.samples(coeff[j])
+                        records.append(dict(hypothesis=name,trajectory=int(i),sign=sign,step=step,
+                           elapsed=float(t[step]-t[0]),raw_vorticity_rms=denom,
+                           raw_sample_mean=float(raw[j].mean()),
+                           fitted_constant=float((sign*coeff[j][0,0]).real),
+                           fit_relative_residual=float(np.sqrt(np.mean((reconstructed-raw[j])**2))/denom),
+                           projected_relative_residual=float(np.sqrt(np.mean((projected-raw[j])**2))/denom),
+                           forecast_relative_rmse=float(np.sqrt(np.mean((estimate-raw[j])**2))/denom),
+                           persistence_relative_rmse=float(np.sqrt(np.mean((raw[0]-raw[j])**2))/denom),
+                           resolved_relative_error=float(np.linalg.norm(pred[j]-targets[j])/max(np.linalg.norm(targets[j]),1e-15)),
+                           fitted_zero_mean_energy_unit_domain=float(s.invariants(targets[j])[0]/(2*np.pi)**2),
+                           fitted_enstrophy=float(s.invariants(targets[j])[1])))
+        return dict(status="diagnostic_only",conditions=conditions,
+            coordinate_gap=dict(x=float(1+x[0]-x[-1]),y=float(1+y[0]-y[-1])),
+            source_viscosity=.8/107,solver_viscosity=s.nu,records=records)
+
+
 def main():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument("file",type=Path);p.add_argument("--output",type=Path,required=True)
@@ -246,6 +321,7 @@ def main():
     a=p.parse_args()
     result=audit_scalar(a.file,max_trajectories=a.max_trajectories)
     result["forecast_pilot"]=forecast_pilot(a.file)
+    result["coordinate_pilot"]=coordinate_pilot(a.file)
     a.output.parent.mkdir(parents=True,exist_ok=True)
     a.output.write_text(json.dumps(result,indent=2,allow_nan=False)+"\n")
     print("PROVENANCE",json.dumps(result["provenance"]))
@@ -253,6 +329,7 @@ def main():
     print("SUMMARY",json.dumps(result["summary"]))
     print("GATES",json.dumps(result["gates"]))
     print("PILOT",json.dumps(result["forecast_pilot"]))
+    print("COORDINATE_PILOT",json.dumps(result["coordinate_pilot"]))
 
 if __name__=="__main__":
     main()

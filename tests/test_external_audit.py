@@ -74,3 +74,16 @@ def test_unit_domain_scaling():
     s=PeriodicNS(n,.01*(2*np.pi)**2)
     u=np.stack(s.velocity(s.fft(w)),axis=-1)
     np.testing.assert_allclose(u,2*np.pi*v,atol=1e-12)
+
+def test_nonuniform_fourier_fit_roundtrip():
+    from flowassimilate.external_audit import CoordinateFourierFit
+    from flowassimilate.navier_stokes import PeriodicNS,taylor_green
+    n=24;x=np.arange(n)/n+.001*np.sin(2*np.pi*np.arange(n)/n)
+    f=CoordinateFourierFit(x,x,n)
+    s=PeriodicNS(n,.01)
+    w=taylor_green(s,mode=3)
+    raw=f.samples(w)+.2
+    z=f.coefficients(raw)
+    np.testing.assert_allclose(z[0,0],.2,atol=1e-12)
+    np.testing.assert_allclose(s.project(z),w,atol=1e-12)
+    np.testing.assert_allclose(f.samples(z),raw,atol=1e-12)
