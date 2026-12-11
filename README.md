@@ -58,3 +58,7 @@ Taylor–Green observed RK4 order 4.017–4.069; 96-to-144-grid final RMS disagr
 ![Dynamics summary](results/dynamics_summary.svg)
 
 [Full JSON and five scientific figures](https://github.com/Open-Energy-Methods/FlowAssimilate/actions/runs/48821311919/artifacts/16542456743) (temporary, reproducible artifact).
+
+## G3b sequential assimilation
+
+[Fixed protocol](docs/SEQUENTIAL_STUDY.md). Deterministic ETKF on real, dealiased Fourier coordinates, training-only observation representativeness and process-error covariance, sparse-sensor initialization, open-loop/persistence/snapshot controls and ablations. Forecast and analysis scored separately at unobserved sites; synthetic numerical truth only.
