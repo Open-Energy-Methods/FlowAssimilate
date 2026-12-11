@@ -44,3 +44,33 @@ def test_endpoint_and_coordinate_rejection():
     z=coordinates(np.linspace(0,1,16),16,"x")
     assert z["periodic_length_candidate"]>1
     with pytest.raises(ValueError):coordinates([0,2,1],3,"x")
+
+def test_scalar_vorticity_reconstruction_and_schema(tmp_path):
+    from flowassimilate.external_audit import vorticity_velocity,audit_scalar
+    n=16;x=np.arange(n)/n
+    xx,yy=np.meshgrid(x,x,indexing="ij")
+    w=4*np.pi*np.sin(2*np.pi*xx)*np.sin(2*np.pi*yy)
+    v,r=vorticity_velocity(w,1.,1.)
+    np.testing.assert_allclose(v[...,0],np.sin(2*np.pi*xx)*np.cos(2*np.pi*yy),atol=1e-13)
+    np.testing.assert_allclose(v[...,1],-np.cos(2*np.pi*xx)*np.sin(2*np.pi*yy),atol=1e-13)
+    assert r["curl_reconstruction_relative"]<1e-12
+    p=tmp_path/"scalar.hdf5"
+    with h5py.File(p,"w") as f:
+        f["solutions"]=np.tile(w[None,None,:,:,None],(2,5,1,1,1))
+        f["x-coordinate"]=x;f["y-coordinate"]=x;f["t-coordinate"]=np.arange(5)*.1
+    z=audit_scalar(p,checksum(p),max_trajectories=1)
+    assert z["trajectory_count"]==2
+    assert len(z["records"])==5
+    assert z["gates"]["stored_scalar_vorticity"] and not z["gates"]["external_forecast_ready"]
+
+
+def test_unit_domain_scaling():
+    from flowassimilate.external_audit import vorticity_velocity
+    from flowassimilate.navier_stokes import PeriodicNS
+    n=24;x=np.arange(n)/n
+    xx,yy=np.meshgrid(x,x,indexing="ij")
+    w=4*np.pi*np.sin(2*np.pi*xx)*np.sin(2*np.pi*yy)
+    v,_=vorticity_velocity(w,1.,1.)
+    s=PeriodicNS(n,.01*(2*np.pi)**2)
+    u=np.stack(s.velocity(s.fft(w)),axis=-1)
+    np.testing.assert_allclose(u,2*np.pi*v,atol=1e-12)

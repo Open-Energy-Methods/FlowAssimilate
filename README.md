@@ -74,3 +74,5 @@ At 24 sensors, primary ETKF final RMSE 0.2962 vs open-loop 0.3930, but nominal 9
 ## G4a external flow qualification
 
 [Qualification protocol](docs/EXTERNAL_DATA_QUALIFICATION.md). Pinned PDEInvBench training file, checksum verification, raw spectral/finite-difference diagnostics and schema audit; no external forecast or assimilation claim yet. This branch is based on G3b, independent of the G3c calibration experiment.
+
+Actual upstream scalar vorticity layout confirmed by HDF5 inventory; see corrected qualification protocol and Poisson velocity reconstruction / training-only forward diagnostic.

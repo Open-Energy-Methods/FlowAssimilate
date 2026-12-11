@@ -128,18 +128,131 @@ def audit(path,expected_sha=SHA256,max_trajectories=8):
                                dataset_license_confirmed=False,external_forecast_ready=False))
 
 
+def vorticity_velocity(field,lx,ly):
+    """Zero-mean velocity reconstruction, not an independently observed velocity."""
+    a=np.asarray(field,float)
+    if a.ndim!=2 or not np.isfinite(a).all():
+        raise ValueError("finite scalar vorticity required")
+    nx,ny=a.shape
+    kx=2*np.pi*np.fft.fftfreq(nx,d=lx/nx)
+    ky=2*np.pi*np.fft.fftfreq(ny,d=ly/ny)
+    # Exclude Nyquist lines from the real-valued derivative inversion.
+    wx=np.fft.fft2(a,norm="forward")
+    w=wx.copy()
+    w[0,0]=0
+    if nx%2==0:w[nx//2,:]=0
+    if ny%2==0:w[:,ny//2]=0
+    x,y=np.meshgrid(kx,ky,indexing="ij")
+    k2=x*x+y*y
+    psi=np.divide(w,k2,out=np.zeros_like(w),where=k2>0)
+    u=1j*y*psi;v=-1j*x*psi
+    velocity=np.stack((np.fft.ifft2(u,norm="forward").real,
+                       np.fft.ifft2(v,norm="forward").real),axis=-1)
+    curl=1j*(x*v-y*u)
+    denom=max(float(np.sum(abs(wx)**2)),1e-30)
+    return velocity,dict(raw_mean_vorticity=float(a.mean()),
+                         raw_vorticity_rms=float(np.sqrt(denom)),
+                         raw_enstrophy=.5*denom,
+                         excluded_vorticity_fraction=float(np.sum(abs(wx-w)**2)/denom),
+                         curl_reconstruction_relative=float(np.linalg.norm(curl-w)/max(np.linalg.norm(w),1e-30)))
+
+
+def audit_scalar(path,expected_sha=SHA256,max_trajectories=8):
+    """Actual PDEInvBench root-array schema; audit only the training file."""
+    path=Path(path);actual=checksum(path)
+    if expected_sha and actual!=expected_sha:raise ValueError("SHA256 mismatch")
+    if max_trajectories<1:raise ValueError("positive sample size required")
+    with h5py.File(path,"r") as f:
+        d=f["solutions"]
+        if d.ndim!=5 or d.shape[-1]!=1 or d.shape[2]!=d.shape[3]:
+            raise ValueError(f"unsupported scalar solutions shape {d.shape}")
+        ntraj,nt,nx,ny,_=d.shape
+        xc=coordinates(f["x-coordinate"][...],nx,"x")
+        yc=coordinates(f["y-coordinate"][...],ny,"y")
+        tc=coordinates(f["t-coordinate"][...],nt,"t")
+        ts=np.asarray(f["t-coordinate"][...]).squeeze()
+        periodic=bool(xc["uniform"] and yc["uniform"] and
+                      np.isclose(xc["periodic_length_candidate"],1,rtol=1e-4) and
+                      np.isclose(yc["periodic_length_candidate"],1,rtol=1e-4))
+        ids=np.linspace(0,ntraj-1,min(ntraj,max_trajectories),dtype=int).tolist()
+        records=[]
+        if periodic:
+            for i in ids:
+                for t in np.linspace(0,nt-1,min(5,nt),dtype=int):
+                    a=d[i,t,:,:,0]
+                    vel,raw=vorticity_velocity(a,1.,1.)
+                    records.append(dict(trajectory=i,step=int(t),time=float(ts[t]),
+                        convention="xy_vorticity_zero_mean_velocity",**raw,**velocity_metrics(vel,1.,1.)))
+        summary={}
+        if records:
+            for k in records[0]:
+                if k in ("trajectory","step","time","convention"):continue
+                v=[r[k] for r in records]
+                summary[k]=dict(min=float(np.min(v)),median=float(np.median(v)),max=float(np.max(v)))
+        return dict(provenance=dict(revision=REVISION,path=RELATIVE,source_url=URL,sha256=actual,
+                                    bytes=path.stat().st_size,checksum_verified=bool(expected_sha)),
+                    h5py_version=h5py.__version__,numpy_version=np.__version__,root_keys=list(f.keys()),
+                    trajectory_count=ntraj,metadata=[dict(shape=list(d.shape),dtype=str(d.dtype),
+                       x=xc,y=yc,t=tc,unit_periodic_grid_candidate=periodic)],
+                    sampled_trajectories=ids,records=records,summary=summary,
+                    gates=dict(all_unit_periodic_grid_candidates=periodic,stored_scalar_vorticity=True,
+                               source_residual_viscosity_rule="0.8 / Re",
+                               candidate_viscosity=0.8/107,
+                               velocity_mean_assumed_zero=True,channel_axis_convention_confirmed=False,
+                               dataset_license_confirmed=False,external_forecast_ready=False))
+
+
+def forecast_pilot(path,ncases=4):
+    """Training-only forward diagnostic from one stored initial vorticity field.
+
+    x'=2*pi*x, t'=t, u'=2*pi*u, omega'=omega, nu'=(2*pi)^2*nu.
+    No data fitting. Both pseudoscalar sign hypotheses are reported.
+    """
+    from .navier_stokes import PeriodicNS
+    from .dynamics_study import trajectory
+    with h5py.File(path,"r") as f:
+        d=f["solutions"];n=d.shape[2]
+        ts=np.asarray(f["t-coordinate"][...],float)
+        xc=coordinates(f["x-coordinate"][...],n,"x")
+        yc=coordinates(f["y-coordinate"][...],n,"y")
+        if not (xc["uniform"] and yc["uniform"] and np.isclose(xc["periodic_length_candidate"],1) and np.isclose(yc["periodic_length_candidate"],1)):
+            return dict(status="blocked_coordinate_domain",records=[])
+        nu=.8/107
+        s=PeriodicNS(n,nu*(2*np.pi)**2)
+        # One interval and four intervals, to avoid a long costly integration.
+        steps=[0,1,4]
+        records=[]
+        for i in np.linspace(0,d.shape[0]-1,min(ncases,d.shape[0]),dtype=int):
+            raw=np.asarray(d[i,steps,:,:,0],float)
+            for sign in (1.,-1.):
+                targets=[s.project(s.fft(sign*a)) for a in raw]
+                pred,_=trajectory(s,targets[0],ts[steps]-ts[0],.0025)
+                for j,step in enumerate(steps[1:],1):
+                    err=np.sqrt(np.sum(abs(pred[j]-targets[j])**2))
+                    persist=np.sqrt(np.sum(abs(targets[0]-targets[j])**2))
+                    total=np.sqrt(np.sum(abs(targets[j])**2))
+                    discarded=float(np.sqrt(np.mean((sign*raw[j]-s.ifft(targets[j]))**2)))
+                    records.append(dict(trajectory=int(i),sign=sign,step=step,elapsed=float(ts[step]-ts[0]),
+                        resolved_vorticity_relative_error=float(err/max(total,1e-15)),
+                        persistence_relative_error=float(persist/max(total,1e-15)),
+                        raw_to_projected_vorticity_rms=discarded))
+        return dict(status="diagnostic_only",source_viscosity=nu,solver_viscosity=nu*(2*np.pi)**2,records=records)
+
+
 def main():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument("file",type=Path);p.add_argument("--output",type=Path,required=True)
     p.add_argument("--max-trajectories",type=int,default=8)
     a=p.parse_args()
-    result=audit(a.file,max_trajectories=a.max_trajectories)
+    result=audit_scalar(a.file,max_trajectories=a.max_trajectories)
+    result["forecast_pilot"]=forecast_pilot(a.file)
     a.output.parent.mkdir(parents=True,exist_ok=True)
     a.output.write_text(json.dumps(result,indent=2,allow_nan=False)+"\n")
     print("PROVENANCE",json.dumps(result["provenance"]))
     print("SCHEMA",json.dumps(dict(trajectory_count=result["trajectory_count"],first=result["metadata"][0],sampled=result["sampled_trajectories"])))
     print("SUMMARY",json.dumps(result["summary"]))
     print("GATES",json.dumps(result["gates"]))
+    print("PILOT",json.dumps(result["forecast_pilot"]))
 
 if __name__=="__main__":
     main()
