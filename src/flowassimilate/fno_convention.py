@@ -51,7 +51,7 @@ def select(raw):
     return winner,ordered
 
 
-def confirm(raw,c):
+def confirm(raw,c,ids=CONFIRM):
     """Confirm on eight disjoint training rows, three consecutive intervals.
 
     Two fixed RK4 steps (not caps) chosen by exact interval subdivision;
@@ -67,7 +67,7 @@ def confirm(raw,c):
             w=s.step(w,h)
         return w
     count=int(np.ceil(dt/.0025))
-    for row,a in zip(CONFIRM,raw):
+    for row,a in zip(ids,raw):
         for t in (0,1,2):
             w0=s.fft(c["sign"]*a[t]);w1=s.fft(c["sign"]*a[t+1])
             initial=s.project(w0);target=s.project(w1)
