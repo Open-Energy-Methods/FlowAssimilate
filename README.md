@@ -34,3 +34,7 @@ At 32 sensors, nominal 90% coverage improves from 43.64% (truncated) to 90.06% (
 ![Discrepancy results](results/discrepancy_32.svg)
 
 [Full numerical outputs and six figures](https://github.com/Open-Energy-Methods/FlowAssimilate/actions/runs/48815035308/artifacts/16536979909) (regenerable; temporary CI artifact).
+
+## G2c adaptive multiband inference
+
+[Fixed protocol and reproduction](docs/HIERARCHICAL_STUDY.md). Finite Gaussian mixture inference over missing-scale bands, amplitudes and sensor noise, using target-sensor evidence and independent training replicates. Exact marginal mixture scores, paired field-level comparisons and calibration plots. Synthetic only.
