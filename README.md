@@ -76,3 +76,9 @@ At 24 sensors, primary ETKF final RMSE 0.2962 vs open-loop 0.3930, but nominal 9
 [Qualification protocol](docs/EXTERNAL_DATA_QUALIFICATION.md). Pinned PDEInvBench training file, checksum verification, raw spectral/finite-difference diagnostics and schema audit; no external forecast or assimilation claim yet. This branch is based on G3b, independent of the G3c calibration experiment.
 
 Actual upstream scalar vorticity layout confirmed by HDF5 inventory; see corrected qualification protocol and Poisson velocity reconstruction / training-only forward diagnostic.
+
+### Measured G4a external qualification
+
+Checksum verified, 192 × 64 × 64 × 64 × 1 scalar vorticity. Stored coordinates are nonuniform. At four stored intervals, nominal positive-sign interpretation gives relative raw vorticity error 0.001146 vs literal stored coordinates 0.009684 and persistence 0.142937. Four training trajectories only; metadata/license readiness remains open. [Results](docs/EXTERNAL_DATA_RESULTS.md).
+
+![External coordinate diagnostic](results/external_coordinate_summary.svg)
