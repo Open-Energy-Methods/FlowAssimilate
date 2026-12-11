@@ -70,3 +70,15 @@ At 24 sensors, primary ETKF final RMSE 0.2962 vs open-loop 0.3930, but nominal 9
 ![Sequential results](results/sequential_summary.svg)
 
 [Full JSON and six scientific figures](https://github.com/Open-Energy-Methods/FlowAssimilate/actions/runs/48826807245/artifacts/16545246492) (temporary, reproducible artifact).
+
+## G3c calibration repair
+
+[Predeclared protocol](docs/CALIBRATION_STUDY.md). Full-rank deterministic simplex Gaussian moment filter, hybrid dynamic/spectral covariance, eight validation candidates and a locked fresh test across 8/24 sensor budgets. Separate training, validation and test trajectories; explicit coverage and predictive-density gates. No performance claim until measured.
+
+### Verified G3c results — scientific gate passed
+
+Locked alpha=0.025, Q multiplier=1. On 24 fresh trajectories at 24 sensors, hybrid RMSE 0.2051, full/resolved coverage 89.49%/89.53%, final NLPD −0.228; ETKF64 RMSE 0.3025 / coverage 47.66%, snapshot 0.2789 / 89.36%. All predeclared gates pass. [Measured results](docs/CALIBRATION_RESULTS.md).
+
+![Calibration repair](results/calibration_summary.svg)
+
+[Full JSON, lock and six figures](https://github.com/Open-Energy-Methods/FlowAssimilate/actions/runs/48837676306/artifacts/16553287462).
