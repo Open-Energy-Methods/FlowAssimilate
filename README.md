@@ -34,3 +34,15 @@ At 32 sensors, nominal 90% coverage improves from 43.64% (truncated) to 90.06% (
 ![Discrepancy results](results/discrepancy_32.svg)
 
 [Full numerical outputs and six figures](https://github.com/Open-Energy-Methods/FlowAssimilate/actions/runs/48815035308/artifacts/16536979909) (regenerable; temporary CI artifact).
+
+## G2c adaptive multiband inference
+
+[Fixed protocol and reproduction](docs/HIERARCHICAL_STUDY.md). Finite Gaussian mixture inference over missing-scale bands, amplitudes and sensor noise, using target-sensor evidence and independent training replicates. Exact marginal mixture scores, paired field-level comparisons and calibration plots. Synthetic only.
+
+### Verified G2c results
+
+At 32 sensors, the adaptive weak prior restores 90% coverage from 69.14% to 90.25% under doubled discrepancy, and reduces shifted-band RMSE from 0.681 to 0.546 (white residual: 0.584). In the nominal case, adaptation has a small accuracy cost. Unknown sensor noise is incompletely identified. See [verified numerical results and limitations](docs/HIERARCHICAL_RESULTS.md).
+
+![Hierarchical results](results/hierarchical_32.svg)
+
+[Full JSON and four scientific figures](https://github.com/Open-Energy-Methods/FlowAssimilate/actions/runs/48817185427/artifacts/16539936680) (temporary, reproducible artifact).
