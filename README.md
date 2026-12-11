@@ -50,3 +50,11 @@ At 32 sensors, the adaptive weak prior restores 90% coverage from 69.14% to 90.2
 ## G3a time-dependent Navier–Stokes benchmark
 
 [Solver formulation, verification gates and forecast protocol](docs/DYNAMICS_STUDY.md). Dealiased periodic 2D vorticity solver, Taylor–Green convergence, direct nonlinear convolution and budget checks, independent fine/coarse integrations. Synthetic unforced viscous flow; not experimental or three-dimensional turbulence validation. Sequential filtering is a separate G3b milestone.
+
+### Verified G3a results
+
+Taylor–Green observed RK4 order 4.017–4.069; 96-to-144-grid final RMS disagreement 0.000382. Across eight trajectories, final sampled velocity RMS is 0.1544 (N=24) and 0.0214 (N=48). The coarse model develops retained-mode errors from nonlinear interactions, not only omitted instantaneous scales. [Results and limitations](docs/DYNAMICS_RESULTS.md).
+
+![Dynamics summary](results/dynamics_summary.svg)
+
+[Full JSON and five scientific figures](https://github.com/Open-Energy-Methods/FlowAssimilate/actions/runs/48821311919/artifacts/16542456743) (temporary, reproducible artifact).
