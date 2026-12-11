@@ -58,3 +58,15 @@ Taylor–Green observed RK4 order 4.017–4.069; 96-to-144-grid final RMS disagr
 ![Dynamics summary](results/dynamics_summary.svg)
 
 [Full JSON and five scientific figures](https://github.com/Open-Energy-Methods/FlowAssimilate/actions/runs/48821311919/artifacts/16542456743) (temporary, reproducible artifact).
+
+## G3b sequential assimilation
+
+[Fixed protocol](docs/SEQUENTIAL_STUDY.md). Deterministic ETKF on real, dealiased Fourier coordinates, training-only observation representativeness and process-error covariance, sparse-sensor initialization, open-loop/persistence/snapshot controls and ablations. Forecast and analysis scored separately at unobserved sites; synthetic numerical truth only.
+
+### Verified G3b results — calibration failure
+
+At 24 sensors, primary ETKF final RMSE 0.2962 vs open-loop 0.3930, but nominal 90% coverage drops to 49.13%. Static snapshot RMSE 0.2811 and coverage 89.24%; 96-member sensitivity RMSE 0.2479 and coverage 63.14%. Mathematical verification passed; sequential scientific calibration did not. [Numerical results and limitations](docs/SEQUENTIAL_RESULTS.md).
+
+![Sequential results](results/sequential_summary.svg)
+
+[Full JSON and six scientific figures](https://github.com/Open-Energy-Methods/FlowAssimilate/actions/runs/48826807245/artifacts/16545246492) (temporary, reproducible artifact).
