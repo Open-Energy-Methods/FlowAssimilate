@@ -70,3 +70,7 @@ At 24 sensors, primary ETKF final RMSE 0.2962 vs open-loop 0.3930, but nominal 9
 ![Sequential results](results/sequential_summary.svg)
 
 [Full JSON and six scientific figures](https://github.com/Open-Energy-Methods/FlowAssimilate/actions/runs/48826807245/artifacts/16545246492) (temporary, reproducible artifact).
+
+## G4a external flow qualification
+
+[Qualification protocol](docs/EXTERNAL_DATA_QUALIFICATION.md). Pinned PDEInvBench training file, checksum verification, raw spectral/finite-difference diagnostics and schema audit; no external forecast or assimilation claim yet. This branch is based on G3b, independent of the G3c calibration experiment.
