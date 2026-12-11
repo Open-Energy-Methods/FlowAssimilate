@@ -1,3 +1,24 @@
 # FlowAssimilate
 
-Research prototype for probabilistic reconstruction of fluid velocity fields from sparse, noisy observations. Initial development is tracked in pull requests. No experimental validation or institutional affiliation is claimed.
+Physics-constrained probabilistic reconstruction of velocity fields from sparse, noisy observations.
+
+**Status:** development prototype, not a validated turbulence model. Initial benchmark is synthetic, steady, two-dimensional and periodic. No DNS, PIV, charge transport or experimental data are used yet. No affiliation with KTH or any other institution is implied.
+
+## Question
+Does enforcing incompressibility improve reconstruction and calibrated uncertainty compared with an otherwise matched unconstrained Gaussian prior? What happens when unresolved spatial scales violate the assumed prior?
+
+## First benchmark
+A finite Fourier streamfunction expansion induces a divergence-free Gaussian velocity field. Conditioning on noisy pointwise velocity measurements yields an exact linear Gaussian posterior. An independent-component baseline has identical component-wise prior covariance but removes cross-component coupling. A zero-observation prior mean is also reported. Both fitted models see identical sensor positions and observations. A second truth adds unresolved high-frequency modes. These are manufactured random fields, not Navier–Stokes solutions.
+
+Run from the repository root:
+```sh
+python -m pip install -e ".[test]"
+python -m pytest -q
+python -m flowassimilate.benchmark --trials 100 --output results/baseline.json
+```
+
+Metrics: held-out velocity RMSE, marginal latent 90% interval coverage and width, Gaussian negative log predictive density, analytic divergence RMS of the posterior mean. Each trial draws an independent truth; nested sensor budgets and shared observations allow paired comparisons. No performance claim until results are generated and reviewed.
+
+See [research plan](docs/RESEARCH_PLAN.md) and [consolidation](docs/CONSOLIDATION.md).
+
+Related project: [ChargeFlowBayes](https://github.com/Open-Energy-Methods/ChargeFlowBayes), focused on inverse charge-transport parameters and experimental design, rather than velocity field reconstruction.
