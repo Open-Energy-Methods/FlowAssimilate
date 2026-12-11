@@ -26,3 +26,11 @@ Related project: [ChargeFlowBayes](https://github.com/Open-Energy-Methods/Charge
 ## G2b discrepancy study
 
 [Protocol and reproduction](docs/DISCREPANCY_STUDY.md). Fit spectral and white residual amplitudes on independent sparse training realizations, freeze estimates, then compare five methods across six test scenarios and three sensor budgets. Full trial records and six figures are produced by CI. The oracle is a diagnostic only; the study includes spectral and amplitude shifts and reports failure cases.
+
+### Verified G2b result
+
+At 32 sensors, nominal 90% coverage improves from 43.64% (truncated) to 90.06% (learned spectral); RMSE drops from 0.698 to 0.516. Under shifted spectral support, the white residual outperforms the frozen spectral prior. See [verified results and limitations](docs/DISCREPANCY_RESULTS.md).
+
+![Discrepancy results](results/discrepancy_32.svg)
+
+[Full numerical outputs and six figures](https://github.com/Open-Energy-Methods/FlowAssimilate/actions/runs/48815035308/artifacts/16536979909) (regenerable; temporary CI artifact).
