@@ -86,3 +86,5 @@ Locked alpha=0.025, Q multiplier=1. On 24 fresh trajectories at 24 sensors, hybr
 ## G4b external forced-flow benchmark
 
 [Fixed physical qualification and held-out protocol](docs/FNO_EXTERNAL_STUDY.md). MIT-licensed FNO-format third-party repack; checksum-pinned Parquet, forced solver and training-only forward gate before locked external assimilation. No external performance claim until measured.
+
+Fixed-hypothesis qualification failed (run 48850952073, max forecast error 16.22%); a separate training-only convention screen and locked eight-row confirmation are implemented, preserving the original negative result. No external test scoring unless confirmation passes.
