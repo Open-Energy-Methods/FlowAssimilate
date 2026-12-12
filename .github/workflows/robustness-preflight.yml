@@ -1,0 +1,32 @@
+name: Robustness training preflight
+on:
+  push:
+    branches: [research/forecast-robustness]
+    paths:
+      - scripts/preflight_robustness.py
+      - .github/workflows/robustness-preflight.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  preflight:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    env:
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install -e .
+      - run: curl --fail --location --retry 2 --max-time 240 -o /tmp/fno.mat https://huggingface.co/datasets/sogeeking/navier-stokes-1e-5/resolve/4ca64e37d8534c9ba51948d0728ad43786335dc1/NavierStokes_V1e-5_N1200_T20.mat
+      - run: python scripts/preflight_robustness.py /tmp/fno.mat --output results/robustness_preflight.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: robustness-preflight
+          path: results/robustness_preflight.json
+          if-no-files-found: error
+      - if: always()
+        run: rm -f /tmp/fno.mat
