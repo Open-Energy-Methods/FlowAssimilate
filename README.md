@@ -90,3 +90,9 @@ Locked alpha=0.025, Q multiplier=1. On 24 fresh trajectories at 24 sensors, hybr
 Fixed-hypothesis qualification failed (run 48850952073, max forecast error 16.22%); a separate training-only convention screen and locked eight-row confirmation are implemented, preserving the original negative result. No external test scoring unless confirmation passes.
 
 The repack convention confirmation also failed (max error 11.08%, genuine temporal refinement 1.48e-12). A separate canonical FNO 1e-5 MATLAB mirror with stored time coordinates is pinned for a fixed source-grounded check; no test tuning.
+
+### Canonical FNO external result: final-analysis gate passed
+
+Canonical 1e-5 mirror physical max forward error 0.841%; 24 external held-out rows, 24 sites: hybrid RMSE 0.01846, full/resolved coverage 93.89%/94.11%, paired improvements over ETKF, snapshot and open loop. Final pre-update coverage 99.08% (overdispersed); no claim of general forecast calibration. [Measured results](docs/FNO_CANONICAL_RESULTS.md).
+
+![Canonical FNO results](results/fno_canonical_summary.svg)
