@@ -18,3 +18,7 @@ OPENBLAS_NUM_THREADS=1 python -m flowassimilate.robustness /tmp/fno.mat --output
 python scripts/plot_robustness.py results/robustness.json results/robustness_figures
 ```
 Original canonical archive from G4b; no raw fields redistributed. Report full outputs, selected settings and failed gates honestly.
+
+## Independent output audit
+
+The standalone `scripts/audit_robustness.py` independently reconstructs validation candidate eligibility, the selected lock hash, complete expected forecast/analysis records, measurement counts and lead times, all summaries/paired bootstrap intervals and the scientific gate. It does not import the assimilation package. It also checks PIT bin counts, monotone central coverage, no observation-conditioned analysis during outages, and no open-loop updates after its shared initial history. Run on the original raw artifact, not the compact log summary. The manual audit workflow accepts the original completed run ID. This is arithmetic and bookkeeping verification, not independently regenerated dynamics. Audit execution is separate from the scientific study.
