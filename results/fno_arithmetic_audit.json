@@ -1,0 +1,31 @@
+{
+  "audit": "PASS",
+  "physics_lock": "08e83df0b70f1424ac58561ef17a4ae417ce249c8616b141a1c077f51cc7f8d6",
+  "assimilation_lock": "903eed7c42e654520a1c69f69f98903af45f518195d31eb890984b89fa1b5bd7",
+  "qualification_records": 24,
+  "splits": {
+    "validation": {
+      "records": 1200,
+      "summary_rows": 100,
+      "paired": 16,
+      "final_full_coverage": 0.9502514367816092,
+      "final_resolved_coverage": 0.9545617816091955,
+      "final_forecast_full_coverage": 0.9947916666666669
+    },
+    "test": {
+      "records": 2400,
+      "summary_rows": 100,
+      "paired": 16,
+      "final_full_coverage": 0.9389367816091955,
+      "final_resolved_coverage": 0.9410919540229884,
+      "final_forecast_full_coverage": 0.9907507183908045
+    }
+  },
+  "gate": {
+    "coverage": true,
+    "improves_open_loop": true,
+    "improves_snapshot_nlpd": true,
+    "passed": true
+  },
+  "limitations": "Arithmetic/protocol audit of archived records, not independent physics regeneration or external custody."
+}

@@ -82,3 +82,17 @@ Locked alpha=0.025, Q multiplier=1. On 24 fresh trajectories at 24 sensors, hybr
 ![Calibration repair](results/calibration_summary.svg)
 
 [Full JSON, lock and six figures](https://github.com/Open-Energy-Methods/FlowAssimilate/actions/runs/48837676306/artifacts/16553287462).
+
+## G4b external forced-flow benchmark
+
+[Fixed physical qualification and held-out protocol](docs/FNO_EXTERNAL_STUDY.md). MIT-licensed FNO-format third-party repack; checksum-pinned Parquet, forced solver and training-only forward gate before locked external assimilation. No external performance claim until measured.
+
+Fixed-hypothesis qualification failed (run 48850952073, max forecast error 16.22%); a separate training-only convention screen and locked eight-row confirmation are implemented, preserving the original negative result. No external test scoring unless confirmation passes.
+
+The repack convention confirmation also failed (max error 11.08%, genuine temporal refinement 1.48e-12). A separate canonical FNO 1e-5 MATLAB mirror with stored time coordinates is pinned for a fixed source-grounded check; no test tuning.
+
+### Canonical FNO external result: final-analysis gate passed
+
+Canonical 1e-5 mirror physical max forward error 0.841%; 24 external held-out rows, 24 sites: hybrid RMSE 0.01846, full/resolved coverage 93.89%/94.11%, paired improvements over ETKF, snapshot and open loop. Final pre-update coverage 99.08% (overdispersed); no claim of general forecast calibration. [Measured results](docs/FNO_CANONICAL_RESULTS.md).
+
+![Canonical FNO results](results/fno_canonical_summary.svg)

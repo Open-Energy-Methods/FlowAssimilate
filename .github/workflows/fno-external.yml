@@ -1,0 +1,46 @@
+name: FNO external benchmark
+on:
+  push:
+    branches: [research/fno-external-assimilation]
+    paths:
+      - src/flowassimilate/fno_external.py
+      - src/flowassimilate/fno_convention.py
+      - tests/test_fno_convention.py
+      - tests/test_fno_external.py
+      - scripts/plot_fno_external.py
+      - scripts/plot_fno_convention.py
+      - .github/workflows/fno-external.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  external:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+      MPLBACKEND: Agg
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install -e ".[external,test]"
+      - run: python -m pytest -q tests/test_fno_external.py tests/test_fno_convention.py
+      - run: curl --fail --location --retry 2 --max-time 240 -o /tmp/fno.parquet https://huggingface.co/datasets/abelsr1710/navier-stokes-2d-fno/resolve/42e044675bced9c4a38c5dad5ac5f255614db316/data/train-00000-of-00001.parquet
+      - run: python -m flowassimilate.fno_external /tmp/fno.parquet --output results/fno_external.json
+      - run: python scripts/plot_fno_external.py results/fno_external.json results/fno_figures
+      - run: python -m flowassimilate.fno_convention /tmp/fno.parquet --output results/fno_convention.json
+      - run: python scripts/plot_fno_convention.py results/fno_convention.json results/convention_figures
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fno-external
+          path: |
+            results/fno_external.json
+            results/fno_figures/*.png
+            results/fno_convention.json
+            results/convention_figures/*.png
+          if-no-files-found: error
+      - if: always()
+        run: rm -f /tmp/fno.parquet
