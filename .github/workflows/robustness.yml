@@ -3,38 +3,94 @@ on:
   push:
     branches: [research/forecast-robustness]
     paths:
-      - src/flowassimilate/robustness.py
-      - tests/test_robustness.py
+      - src/flowassimilate/robustness*.py
+      - tests/test_robustness*.py
       - scripts/plot_robustness.py
+      - scripts/audit_robustness.py
       - .github/workflows/robustness.yml
   workflow_dispatch:
 permissions:
   contents: read
+env:
+  OPENBLAS_NUM_THREADS: "1"
+  OMP_NUM_THREADS: "1"
+  MPLBACKEND: Agg
+  FNO_URL: https://huggingface.co/datasets/sogeeking/navier-stokes-1e-5/resolve/4ca64e37d8534c9ba51948d0728ad43786335dc1/NavierStokes_V1e-5_N1200_T20.mat
 jobs:
-  robustness:
+  validation:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
-    env:
-      OPENBLAS_NUM_THREADS: "1"
-      OMP_NUM_THREADS: "1"
-      MPLBACKEND: Agg
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: python -m pip install -e ".[external,test]"
-      - run: python -m pytest -q tests/test_robustness.py
-      - run: curl --fail --location --retry 2 --max-time 240 -o /tmp/fno.mat https://huggingface.co/datasets/sogeeking/navier-stokes-1e-5/resolve/4ca64e37d8534c9ba51948d0728ad43786335dc1/NavierStokes_V1e-5_N1200_T20.mat
-      - run: python -m flowassimilate.robustness /tmp/fno.mat --output results/robustness.json --lock results/robustness_lock.json
+      - run: python -m pip install -e ".[external,test]" "numpy==2.5.5" "scipy==1.18.1"
+      - run: python -m pytest -q tests/test_robustness.py tests/test_robustness_sharded.py
+      - run: curl --fail --location --retry 2 --max-time 240 -o /tmp/fno.mat "$FNO_URL"
+      - run: python -m flowassimilate.robustness_sharded validate /tmp/fno.mat --original docs/g4c_interrupted_lock.json --folder results/validation
+      - uses: actions/upload-artifact@v4
+        with:
+          name: robustness-validation
+          path: results/validation/*.json
+          if-no-files-found: error
+      - if: always()
+        run: rm -f /tmp/fno.mat
+  test:
+    needs: validation
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5, 6, 7]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install -e . "numpy==2.5.5" "scipy==1.18.1"
+      - uses: actions/download-artifact@v4
+        with:
+          name: robustness-validation
+          path: results/validation
+      - run: curl --fail --location --retry 2 --max-time 240 -o /tmp/fno.mat "$FNO_URL"
+      - run: python -m flowassimilate.robustness_sharded test /tmp/fno.mat --lock results/validation/robustness_lock.json --shard ${{ matrix.shard }} --output results/shard-${{ matrix.shard }}.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: robustness-shard-${{ matrix.shard }}
+          path: results/shard-${{ matrix.shard }}.json
+          if-no-files-found: error
+      - if: always()
+        run: rm -f /tmp/fno.mat
+  aggregate:
+    needs: test
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install -e ".[external,test]" "numpy==2.5.5" "scipy==1.18.1"
+      - uses: actions/download-artifact@v4
+        with:
+          name: robustness-validation
+          path: results/validation
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: robustness-shard-*
+          merge-multiple: true
+          path: results/shards
+      - run: python -m flowassimilate.robustness_sharded assemble --validation-dir results/validation --shard-dir results/shards --output results/robustness.json
+      - run: python scripts/audit_robustness.py results/robustness.json results/validation/robustness_lock.json --output results/robustness_audit.json
       - run: python scripts/plot_robustness.py results/robustness.json results/robustness_figures
       - uses: actions/upload-artifact@v4
         with:
           name: forecast-robustness
           path: |
             results/robustness.json
-            results/robustness_lock.json
+            results/validation/robustness_lock.json
+            results/robustness_audit.json
             results/robustness_figures/*.png
           if-no-files-found: error
-      - if: always()
-        run: rm -f /tmp/fno.mat

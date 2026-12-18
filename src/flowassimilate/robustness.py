@@ -239,8 +239,8 @@ def aggregate(rows,ids):
     return out,pairs
 
 
-def run(path,lock_path):
-    start=time.perf_counter();d=Canonical(path);state=FastState(PHYSICS)
+def prepare(path):
+    d=Canonical(path);state=FastState(PHYSICS)
     assert len(set(TRAIN+VAL+TEST))==len(TRAIN+VAL+TEST)
     assert not set(VAL+TEST).intersection(tuple(range(900,912))+tuple(range(1000,1024)))
     fit,x=fit_prior(state,read(d,TRAIN))
@@ -248,6 +248,10 @@ def run(path,lock_path):
     print("CAP",json.dumps(cap),flush=True)
     if not cap["passed"]:raise RuntimeError("coarse cap verification failed")
     z=[simplex(state.ncoef,SEED+t) for t in range(FRAMES-1)]
+    return d,state,fit,cap,z
+
+
+def validate(d,state,fit,cap,z):
     xv,fv=fields(read(d,VAL),state)
     val=[]
     for case,x,f in zip(VAL,xv,fv):
@@ -263,17 +267,27 @@ def run(path,lock_path):
                   noise_std=fit["sigma"],training_scale=fit["scale"],cap=cap,
                   rule="minimum equally weighted late-time full NLPD across nominal/outage forecast/analysis among coverage-eligible candidates; fallback minimum NLPD")
     lock=dict(manifest=manifest,sha256=hash_manifest(manifest))
-    lock_path=Path(lock_path);lock_path.parent.mkdir(parents=True,exist_ok=True)
-    lock_path.write_text(json.dumps(lock,indent=2,allow_nan=False)+"\n")
-    print("LOCK",json.dumps(lock),flush=True)
-    xt,ft=fields(read(d,TEST),state);records=[]
-    for case,x,f in zip(TEST,xt,ft):
+    return lock,val
+
+
+def evaluate_test(d,state,fit,z,lock,ids):
+    winner=lock["manifest"]["selection"]
+    if not ids or len(set(ids))!=len(ids) or not set(ids)<=set(TEST):
+        raise ValueError("invalid test row subset")
+    xt,ft=fields(read(d,ids),state);records=[]
+    for case,x,f in zip(ids,xt,ft):
         for b in (8,24):
             setup=observation_setup(state,fit,f,case,b)
             for sc in SCENARIOS:
                 for m,c in (("frozen",CANDIDATES[0]),("selected",winner["candidate"]),
                             ("enkf",CANDIDATES[0]),("snapshot",CANDIDATES[0]),("open_loop",CANDIDATES[0])):
                     records.extend(evaluate(state,fit,x,f,case,b,z,sc,m,c,setup))
+        print("TEST_ROW",case,flush=True)
+    return records
+
+
+def finalize(lock,val,records,elapsed):
+    eligible=lock["manifest"]["validation_guardrail"]
     summary=summarize(records,TEST);agg,pairs=aggregate(records,TEST)
     selected=[r for r in agg if r["budget"]==24 and r["model"]=="selected" and r["scenario"] in ("nominal","outage")]
     cov=all(.85<=r[k]<=.95 for r in selected for k in ("full_coverage90","resolved_coverage90"))
@@ -282,16 +296,21 @@ def run(path,lock_path):
               nominal_forecast_nlpd_improves=p["difference"]<0,
               nominal_forecast_nlpd_ci_below_zero=p["ci95"][1]<0)
     gate["passed"]=eligible and cov and gate["nominal_forecast_nlpd_improves"]
-    return dict(lock=lock,config=dict(python=platform.python_version(),numpy=np.__version__,elapsed_seconds=time.perf_counter()-start),
+    return dict(lock=lock,config=dict(python=platform.python_version(),numpy=np.__version__,elapsed_seconds=elapsed),
                 gate=gate,validation_records=val,records=records,summary=summary,aggregate=agg,paired=pairs)
 
 
-def main():
-    p=argparse.ArgumentParser(description=__doc__);p.add_argument("file",type=Path)
-    p.add_argument("--output",type=Path,required=True);p.add_argument("--lock",type=Path,required=True)
-    a=p.parse_args();result=run(a.file,a.lock)
-    a.output.parent.mkdir(parents=True,exist_ok=True)
-    a.output.write_text(json.dumps(result,allow_nan=False)+"\n")
+def run(path,lock_path):
+    start=time.perf_counter();d,state,fit,cap,z=prepare(path)
+    lock,val=validate(d,state,fit,cap,z)
+    lock_path=Path(lock_path);lock_path.parent.mkdir(parents=True,exist_ok=True)
+    lock_path.write_text(json.dumps(lock,indent=2,allow_nan=False)+"\n")
+    print("LOCK",json.dumps(lock),flush=True)
+    records=evaluate_test(d,state,fit,z,lock,TEST)
+    return finalize(lock,val,records,time.perf_counter()-start)
+
+
+def report(result):
     print("CONFIG",json.dumps(result["config"]))
     print("GATE",json.dumps(result["gate"]))
     for r in result["aggregate"]:
@@ -302,6 +321,16 @@ def main():
     for r in result["paired"]:
         if r["reference"] in ("frozen","enkf","snapshot","open_loop") and r["metric"] in ("full_rmse","full_nlpd"):
             print("PAIR",json.dumps(r))
+
+
+def main():
+    p=argparse.ArgumentParser(description=__doc__);p.add_argument("file",type=Path)
+    p.add_argument("--output",type=Path,required=True);p.add_argument("--lock",type=Path,required=True)
+    a=p.parse_args();result=run(a.file,a.lock)
+    a.output.parent.mkdir(parents=True,exist_ok=True)
+    a.output.write_text(json.dumps(result,allow_nan=False)+"\n")
+    report(result)
+
 
 if __name__=="__main__":
     main()
