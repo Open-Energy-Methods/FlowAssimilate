@@ -96,3 +96,7 @@ The repack convention confirmation also failed (max error 11.08%, genuine tempor
 Canonical 1e-5 mirror physical max forward error 0.841%; 24 external held-out rows, 24 sites: hybrid RMSE 0.01846, full/resolved coverage 93.89%/94.11%, paired improvements over ETKF, snapshot and open loop. Final pre-update coverage 99.08% (overdispersed); no claim of general forecast calibration. [Measured results](docs/FNO_CANONICAL_RESULTS.md).
 
 ![Canonical FNO results](results/fno_canonical_summary.svg)
+
+## G4c forecast and sensor robustness
+
+[Predeclared study](docs/ROBUSTNESS_STUDY.md). Twenty external frames, fresh validation and held-out trajectories, nominal/outage/known and unknown noise shifts, separate forecast and actual analysis scores, validation-locked covariance repair. No performance claim until measured.
