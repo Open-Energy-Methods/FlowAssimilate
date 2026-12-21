@@ -12,6 +12,7 @@ from .fno_convention import ConfiguredState,hash_manifest
 from .ensemble import etkf
 from .hybrid import simplex,forecast,condition,marginal_variance
 from .sequential import scores
+from .geometry import sensor_sites, standardized_noise
 
 FRAMES=20
 VAL=tuple(range(912,924))
@@ -78,13 +79,17 @@ def schedule(scenario,t):
     return True,1.,1.
 
 
-def observation_setup(state,fit,full,case,budget):
+def observation_setup(state,fit,full,case,budget,geometry=None,noise_family=None):
     rng=np.random.default_rng(SEED+case)
     # Nested sites and noise draws across budgets, common across all scenarios.
     sites=rng.permutation(state.solver.n**2)[:budget]
+    if geometry is not None:
+        sites=sensor_sites(state.solver.n,budget,geometry,SEED+case)
     obs=(2*sites[:,None]+np.arange(2)).ravel()
     unobs=np.setdiff1d(np.arange(state.H.shape[0]),obs)
     eps=rng.standard_normal((FRAMES,48))[:,:2*budget]
+    if noise_family is not None:
+        eps=standardized_noise(FRAMES,24,noise_family,SEED+case+100000)[:,:2*budget]
     init=fit["mean"][0]+rng.standard_normal((64,state.ncoef))*np.sqrt(fit["var"][0])
     noise=rng.standard_normal((FRAMES-1,64,state.ncoef))*np.sqrt(fit["q"][:,None,:])
     cov=[]
