@@ -2,7 +2,7 @@
 
 Physics-constrained probabilistic reconstruction of velocity fields from sparse, noisy observations.
 
-**Status:** development prototype, not a validated turbulence model. Initial benchmark is synthetic, steady, two-dimensional and periodic. No DNS, PIV, charge transport or experimental data are used yet. No affiliation with KTH or any other institution is implied.
+**Status:** independent development prototype; synthetic periodic fields, verified two-dimensional Navier–Stokes dynamics and external simulated forced-flow benchmarks. No experimental velocity, transformer-oil or charge-transport validation; no institutional affiliation is implied. This consolidation candidate preserves the verified research lineage and limitations.
 
 ## Question
 Does enforcing incompressibility improve reconstruction and calibrated uncertainty compared with an otherwise matched unconstrained Gaussian prior? What happens when unresolved spatial scales violate the assumed prior?
@@ -17,7 +17,7 @@ python -m pytest -q
 python -m flowassimilate.benchmark --trials 100 --output results/baseline.json
 ```
 
-Metrics: held-out velocity RMSE, marginal latent 90% interval coverage and width, Gaussian negative log predictive density, analytic divergence RMS of the posterior mean. Each trial draws an independent truth; nested sensor budgets and shared observations allow paired comparisons. No performance claim until results are generated and reviewed.
+Metrics: held-out velocity RMSE, marginal latent 90% interval coverage and width, Gaussian negative log predictive density, analytic divergence RMS of the posterior mean. Each trial draws an independent truth; nested sensor budgets and shared observations allow paired comparisons. The first study and later stages are documented below.
 
 See [research plan](docs/RESEARCH_PLAN.md) and [consolidation](docs/CONSOLIDATION.md).
 
@@ -100,3 +100,7 @@ Canonical 1e-5 mirror physical max forward error 0.841%; 24 external held-out ro
 ## G4c forecast and sensor robustness
 
 [Predeclared study](docs/ROBUSTNESS_STUDY.md). Twenty external frames, fresh validation and held-out trajectories, nominal/outage/known and unknown noise shifts, separate forecast and actual analysis scores, validation-locked covariance repair. No performance claim until measured.
+
+### Completed G4c result
+
+The recovered scientific run and arithmetic audit passed all declared gates (24 held-out numerical trajectories). At 24 sites, nominal forecast RMSE is 0.04590 versus 0.04858 frozen, while outage forecast RMSE is 0.05371 versus 0.05200 frozen. The calibration benefit is not a universal point-estimate improvement. [Results and compact archive](docs/G4C_RESULTS.md) · [Road to v0.5.0](docs/V05_ROADMAP.md). Full raw artifact archiving and consolidation review remain outstanding.
