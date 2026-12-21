@@ -1,0 +1,3944 @@
+[
+  {
+    "budget": 8,
+    "scenario": "nominal",
+    "phase": "forecast",
+    "reference": "frozen",
+    "metric": "full_rmse",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.004585792970043664,
+    "ci95": [
+      -0.005765533483631636,
+      -0.0034759665860022828
+    ]
+  },
+  {
+    "budget": 8,
+    "scenario": "nominal",
+    "phase": "forecast",
+    "reference": "frozen",
+    "metric": "full_nlpd",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.16120931568174884,
+    "ci95": [
+      -0.21302001557287217,
+      -0.10774009486142684
+    ]
+  },
+  {
+    "budget": 8,
+    "scenario": "nominal",
+    "phase": "forecast",
+    "reference": "frozen",
+    "metric": "resolved_nlpd",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.18077901290819917,
+    "ci95": [
+      -0.23345216878184707,
+      -0.12633821207816096
+    ]
+  },
+  {
+    "budget": 8,
+    "scenario": "nominal",
+    "phase": "forecast",
+    "reference": "enkf",
+    "metric": "full_rmse",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.00705320429135755,
+    "ci95": [
+      -0.008487198443990714,
+      -0.0057052973756966715
+    ]
+  },
+  {
+    "budget": 8,
+    "scenario": "nominal",
+    "phase": "forecast",
+    "reference": "enkf",
+    "metric": "full_nlpd",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.3064940675147909,
+    "ci95": [
+      -0.37939477525767085,
+      -0.23610342247940527
+    ]
+  },
+  {
+    "budget": 8,
+    "scenario": "nominal",
+    "phase": "forecast",
+    "reference": "enkf",
+    "metric": "resolved_nlpd",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.3489901734013398,
+    "ci95": [
+      -0.4325054835982494,
+      -0.27023866740843905
+    ]
+  },
+  {
+    "budget": 8,
+    "scenario": "nominal",
+    "phase": "forecast",
+    "reference": "open_loop",
+    "metric": "full_rmse",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.04194980377070176,
+    "ci95": [
+      -0.0524034201089379,
+      -0.03214851297232519
+    ]
+  },
+  {
+    "budget": 8,
+    "scenario": "nominal",
+    "phase": "forecast",
+    "reference": "open_loop",
+    "metric": "full_nlpd",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.6905140077270918,
+    "ci95": [
+      -0.7743296634244009,
+      -0.6083102342019152
+    ]
+  },
+  {
+    "budget": 8,
+    "scenario": "nominal",
+    "phase": "forecast",
+    "reference": "open_loop",
+    "metric": "resolved_nlpd",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.7255323938920606,
+    "ci95": [
+      -0.8096448474541067,
+      -0.6421183472956188
+    ]
+  },
+  {
+    "budget": 8,
+    "scenario": "nominal",
+    "phase": "analysis",
+    "reference": "frozen",
+    "metric": "full_rmse",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.005466188743068164,
+    "ci95": [
+      -0.006544307140599891,
+      -0.004471367467188476
+    ]
+  },
+  {
+    "budget": 8,
+    "scenario": "nominal",
+    "phase": "analysis",
+    "reference": "frozen",
+    "metric": "full_nlpd",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.10143480798742306,
+    "ci95": [
+      -0.1387240439769123,
+      -0.06055380320075409
+    ]
+  },
+  {
+    "budget": 8,
+    "scenario": "nominal",
+    "phase": "analysis",
+    "reference": "frozen",
+    "metric": "resolved_nlpd",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.11697435183312743,
+    "ci95": [
+      -0.15626904566189403,
+      -0.07454887735636893
+    ]
+  },
+  {
+    "budget": 8,
+    "scenario": "nominal",
+    "phase": "analysis",
+    "reference": "enkf",
+    "metric": "full_rmse",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.00884341538488015,
+    "ci95": [
+      -0.010336390089796737,
+      -0.007481876745901954
+    ]
+  },
+  {
+    "budget": 8,
+    "scenario": "nominal",
+    "phase": "analysis",
+    "reference": "enkf",
+    "metric": "full_nlpd",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.41653365772920936,
+    "ci95": [
+      -0.5115951753749545,
+      -0.3298425658892593
+    ]
+  },
+  {
+    "budget": 8,
+    "scenario": "nominal",
+    "phase": "analysis",
+    "reference": "enkf",
+    "metric": "resolved_nlpd",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.4968365154234742,
+    "ci95": [
+      -0.6085178878586849,
+      -0.3923239953531146
+    ]
+  },
+  {
+    "budget": 8,
+    "scenario": "nominal",
+    "phase": "analysis",
+    "reference": "snapshot",
+    "metric": "full_rmse",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.07072801753468283,
+    "ci95": [
+      -0.07698101195366926,
+      -0.0652908801346755
+    ]
+  },
+  {
+    "budget": 8,
+    "scenario": "nominal",
+    "phase": "analysis",
+    "reference": "snapshot",
+    "metric": "full_nlpd",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.9054657166691399,
+    "ci95": [
+      -0.9657788508875155,
+      -0.8539542237782503
+    ]
+  },
+  {
+    "budget": 8,
+    "scenario": "nominal",
+    "phase": "analysis",
+    "reference": "snapshot",
+    "metric": "resolved_nlpd",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.9481089191146923,
+    "ci95": [
+      -1.0091876272428026,
+      -0.8963606175635644
+    ]
+  },
+  {
+    "budget": 8,
+    "scenario": "outage",
+    "phase": "forecast",
+    "reference": "frozen",
+    "metric": "full_rmse",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.0008676048255454198,
+    "ci95": [
+      -0.00294441353784549,
+      0.0012737851974768885
+    ]
+  },
+  {
+    "budget": 8,
+    "scenario": "outage",
+    "phase": "forecast",
+    "reference": "frozen",
+    "metric": "full_nlpd",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.2150428687740683,
+    "ci95": [
+      -0.2721025529360488,
+      -0.15511231327272262
+    ]
+  },
+  {
+    "budget": 8,
+    "scenario": "outage",
+    "phase": "forecast",
+    "reference": "frozen",
+    "metric": "resolved_nlpd",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.23393597974716743,
+    "ci95": [
+      -0.29162997297734783,
+      -0.17241522667241171
+    ]
+  },
+  {
+    "budget": 8,
+    "scenario": "outage",
+    "phase": "forecast",
+    "reference": "enkf",
+    "metric": "full_rmse",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.005443338805564721,
+    "ci95": [
+      -0.007393563522731594,
+      -0.0034585957222007953
+    ]
+  },
+  {
+    "budget": 8,
+    "scenario": "outage",
+    "phase": "forecast",
+    "reference": "enkf",
+    "metric": "full_nlpd",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.22263880517569531,
+    "ci95": [
+      -0.2871131204565308,
+      -0.15960023969333248
+    ]
+  },
+  {
+    "budget": 8,
+    "scenario": "outage",
+    "phase": "forecast",
+    "reference": "enkf",
+    "metric": "resolved_nlpd",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.24271123019580212,
+    "ci95": [
+      -0.31311718210389644,
+      -0.1746749602763615
+    ]
+  },
+  {
+    "budget": 8,
+    "scenario": "outage",
+    "phase": "forecast",
+    "reference": "open_loop",
+    "metric": "full_rmse",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.035275222642612805,
+    "ci95": [
+      -0.045355035189554235,
+      -0.02585370959079974
+    ]
+  },
+  {
+    "budget": 8,
+    "scenario": "outage",
+    "phase": "forecast",
+    "reference": "open_loop",
+    "metric": "full_nlpd",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.6247647952982567,
+    "ci95": [
+      -0.7050750830272792,
+      -0.5473328204286184
+    ]
+  },
+  {
+    "budget": 8,
+    "scenario": "outage",
+    "phase": "forecast",
+    "reference": "open_loop",
+    "metric": "resolved_nlpd",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.6528006293950599,
+    "ci95": [
+      -0.7333550271253062,
+      -0.574519898389427
+    ]
+  },
+  {
+    "budget": 8,
+    "scenario": "outage",
+    "phase": "analysis",
+    "reference": "frozen",
+    "metric": "full_rmse",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      17,
+      18,
+      19
+    ],
+    "difference": 0.00045904905132324557,
+    "ci95": [
+      -0.0012373348875831995,
+      0.0022543002791832315
+    ]
+  },
+  {
+    "budget": 8,
+    "scenario": "outage",
+    "phase": "analysis",
+    "reference": "frozen",
+    "metric": "full_nlpd",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.10044250859366888,
+    "ci95": [
+      -0.13542409649711987,
+      -0.0633478838070291
+    ]
+  },
+  {
+    "budget": 8,
+    "scenario": "outage",
+    "phase": "analysis",
+    "reference": "frozen",
+    "metric": "resolved_nlpd",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.11216896147529935,
+    "ci95": [
+      -0.14797668278323564,
+      -0.07354085297814904
+    ]
+  },
+  {
+    "budget": 8,
+    "scenario": "outage",
+    "phase": "analysis",
+    "reference": "enkf",
+    "metric": "full_rmse",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.009286380420713124,
+    "ci95": [
+      -0.010860298055691464,
+      -0.007800629074661435
+    ]
+  },
+  {
+    "budget": 8,
+    "scenario": "outage",
+    "phase": "analysis",
+    "reference": "enkf",
+    "metric": "full_nlpd",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.33491527083460065,
+    "ci95": [
+      -0.4042986683764092,
+      -0.2689819446079715
+    ]
+  },
+  {
+    "budget": 8,
+    "scenario": "outage",
+    "phase": "analysis",
+    "reference": "enkf",
+    "metric": "resolved_nlpd",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.3810234876855434,
+    "ci95": [
+      -0.4584897836778095,
+      -0.3079239919980295
+    ]
+  },
+  {
+    "budget": 8,
+    "scenario": "outage",
+    "phase": "analysis",
+    "reference": "snapshot",
+    "metric": "full_rmse",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.059119905134455975,
+    "ci95": [
+      -0.06521286569219441,
+      -0.05378719444464484
+    ]
+  },
+  {
+    "budget": 8,
+    "scenario": "outage",
+    "phase": "analysis",
+    "reference": "snapshot",
+    "metric": "full_nlpd",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.8665628279791028,
+    "ci95": [
+      -0.9412423833946337,
+      -0.7975013889005912
+    ]
+  },
+  {
+    "budget": 8,
+    "scenario": "outage",
+    "phase": "analysis",
+    "reference": "snapshot",
+    "metric": "resolved_nlpd",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.8978819361601266,
+    "ci95": [
+      -0.9736759501417218,
+      -0.8267476695847363
+    ]
+  },
+  {
+    "budget": 8,
+    "scenario": "known_noise",
+    "phase": "forecast",
+    "reference": "frozen",
+    "metric": "full_rmse",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.00466535807661957,
+    "ci95": [
+      -0.005938289824937992,
+      -0.0034754119842016103
+    ]
+  },
+  {
+    "budget": 8,
+    "scenario": "known_noise",
+    "phase": "forecast",
+    "reference": "frozen",
+    "metric": "full_nlpd",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.16747138046744045,
+    "ci95": [
+      -0.21526702757228042,
+      -0.11556909866528124
+    ]
+  },
+  {
+    "budget": 8,
+    "scenario": "known_noise",
+    "phase": "forecast",
+    "reference": "frozen",
+    "metric": "resolved_nlpd",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.18353510626701644,
+    "ci95": [
+      -0.23199024416574565,
+      -0.13056484874309607
+    ]
+  },
+  {
+    "budget": 8,
+    "scenario": "known_noise",
+    "phase": "forecast",
+    "reference": "enkf",
+    "metric": "full_rmse",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.0059381816994088414,
+    "ci95": [
+      -0.007287449561643721,
+      -0.004612911010237896
+    ]
+  },
+  {
+    "budget": 8,
+    "scenario": "known_noise",
+    "phase": "forecast",
+    "reference": "enkf",
+    "metric": "full_nlpd",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.22274411326831503,
+    "ci95": [
+      -0.2800794939577045,
+      -0.1689312893743113
+    ]
+  },
+  {
+    "budget": 8,
+    "scenario": "known_noise",
+    "phase": "forecast",
+    "reference": "enkf",
+    "metric": "resolved_nlpd",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.24404921501933408,
+    "ci95": [
+      -0.30612422448625254,
+      -0.18528287738092733
+    ]
+  },
+  {
+    "budget": 8,
+    "scenario": "known_noise",
+    "phase": "forecast",
+    "reference": "open_loop",
+    "metric": "full_rmse",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.0375597908166997,
+    "ci95": [
+      -0.04773180630438501,
+      -0.02814900076895415
+    ]
+  },
+  {
+    "budget": 8,
+    "scenario": "known_noise",
+    "phase": "forecast",
+    "reference": "open_loop",
+    "metric": "full_nlpd",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.6250328155486358,
+    "ci95": [
+      -0.7010444942153572,
+      -0.5473880887049779
+    ]
+  },
+  {
+    "budget": 8,
+    "scenario": "known_noise",
+    "phase": "forecast",
+    "reference": "open_loop",
+    "metric": "resolved_nlpd",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.6535099665806039,
+    "ci95": [
+      -0.7289253676239503,
+      -0.5755718475910028
+    ]
+  },
+  {
+    "budget": 8,
+    "scenario": "known_noise",
+    "phase": "analysis",
+    "reference": "frozen",
+    "metric": "full_rmse",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.005437170204789127,
+    "ci95": [
+      -0.006472201349803906,
+      -0.004430320692607142
+    ]
+  },
+  {
+    "budget": 8,
+    "scenario": "known_noise",
+    "phase": "analysis",
+    "reference": "frozen",
+    "metric": "full_nlpd",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.11902466533118533,
+    "ci95": [
+      -0.15562027976310536,
+      -0.07760085251057662
+    ]
+  },
+  {
+    "budget": 8,
+    "scenario": "known_noise",
+    "phase": "analysis",
+    "reference": "frozen",
+    "metric": "resolved_nlpd",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.13277925538075258,
+    "ci95": [
+      -0.16990602617075115,
+      -0.09013300692236215
+    ]
+  },
+  {
+    "budget": 8,
+    "scenario": "known_noise",
+    "phase": "analysis",
+    "reference": "enkf",
+    "metric": "full_rmse",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.00698717476431666,
+    "ci95": [
+      -0.008346219942599362,
+      -0.005686017253801603
+    ]
+  },
+  {
+    "budget": 8,
+    "scenario": "known_noise",
+    "phase": "analysis",
+    "reference": "enkf",
+    "metric": "full_nlpd",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.2736357791720254,
+    "ci95": [
+      -0.3382792971371974,
+      -0.21353980305923664
+    ]
+  },
+  {
+    "budget": 8,
+    "scenario": "known_noise",
+    "phase": "analysis",
+    "reference": "enkf",
+    "metric": "resolved_nlpd",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.3075637708641778,
+    "ci95": [
+      -0.37968407850613134,
+      -0.24113954232589205
+    ]
+  },
+  {
+    "budget": 8,
+    "scenario": "known_noise",
+    "phase": "analysis",
+    "reference": "snapshot",
+    "metric": "full_rmse",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.07760768867588531,
+    "ci95": [
+      -0.08419928279981378,
+      -0.07218983228290599
+    ]
+  },
+  {
+    "budget": 8,
+    "scenario": "known_noise",
+    "phase": "analysis",
+    "reference": "snapshot",
+    "metric": "full_nlpd",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.9305744831897638,
+    "ci95": [
+      -0.9935112506874033,
+      -0.8770475233376445
+    ]
+  },
+  {
+    "budget": 8,
+    "scenario": "known_noise",
+    "phase": "analysis",
+    "reference": "snapshot",
+    "metric": "resolved_nlpd",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.9653458498200621,
+    "ci95": [
+      -1.0301932828060425,
+      -0.9103630401666133
+    ]
+  },
+  {
+    "budget": 8,
+    "scenario": "unknown_noise",
+    "phase": "forecast",
+    "reference": "frozen",
+    "metric": "full_rmse",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.00941233393606824,
+    "ci95": [
+      -0.010855187300670876,
+      -0.008031774077928803
+    ]
+  },
+  {
+    "budget": 8,
+    "scenario": "unknown_noise",
+    "phase": "forecast",
+    "reference": "frozen",
+    "metric": "full_nlpd",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.09603607398158116,
+    "ci95": [
+      -0.148476339093735,
+      -0.038633918695294554
+    ]
+  },
+  {
+    "budget": 8,
+    "scenario": "unknown_noise",
+    "phase": "forecast",
+    "reference": "frozen",
+    "metric": "resolved_nlpd",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.1030644124969126,
+    "ci95": [
+      -0.15726552534430696,
+      -0.04426140707520694
+    ]
+  },
+  {
+    "budget": 8,
+    "scenario": "unknown_noise",
+    "phase": "forecast",
+    "reference": "enkf",
+    "metric": "full_rmse",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.00791017397284576,
+    "ci95": [
+      -0.009533198904770855,
+      -0.006280890800754585
+    ]
+  },
+  {
+    "budget": 8,
+    "scenario": "unknown_noise",
+    "phase": "forecast",
+    "reference": "enkf",
+    "metric": "full_nlpd",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.40505110842921477,
+    "ci95": [
+      -0.4917894024836918,
+      -0.32557452248861335
+    ]
+  },
+  {
+    "budget": 8,
+    "scenario": "unknown_noise",
+    "phase": "forecast",
+    "reference": "enkf",
+    "metric": "resolved_nlpd",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.471048832426565,
+    "ci95": [
+      -0.5697425659793243,
+      -0.3803728194175675
+    ]
+  },
+  {
+    "budget": 8,
+    "scenario": "unknown_noise",
+    "phase": "forecast",
+    "reference": "open_loop",
+    "metric": "full_rmse",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.034478221321410686,
+    "ci95": [
+      -0.044688147455153725,
+      -0.024950249566923516
+    ]
+  },
+  {
+    "budget": 8,
+    "scenario": "unknown_noise",
+    "phase": "forecast",
+    "reference": "open_loop",
+    "metric": "full_nlpd",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.5041565119786191,
+    "ci95": [
+      -0.5916872978549063,
+      -0.42054194793749455
+    ]
+  },
+  {
+    "budget": 8,
+    "scenario": "unknown_noise",
+    "phase": "forecast",
+    "reference": "open_loop",
+    "metric": "resolved_nlpd",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.5237451634511313,
+    "ci95": [
+      -0.6122498871380536,
+      -0.43772894312295396
+    ]
+  },
+  {
+    "budget": 8,
+    "scenario": "unknown_noise",
+    "phase": "analysis",
+    "reference": "frozen",
+    "metric": "full_rmse",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.010520921392099583,
+    "ci95": [
+      -0.011893003479236762,
+      -0.0092399342051359
+    ]
+  },
+  {
+    "budget": 8,
+    "scenario": "unknown_noise",
+    "phase": "analysis",
+    "reference": "frozen",
+    "metric": "full_nlpd",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.1289130527384356,
+    "ci95": [
+      -0.16979981017604936,
+      -0.08652185825143525
+    ]
+  },
+  {
+    "budget": 8,
+    "scenario": "unknown_noise",
+    "phase": "analysis",
+    "reference": "frozen",
+    "metric": "resolved_nlpd",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.13469066528963217,
+    "ci95": [
+      -0.17718315767148893,
+      -0.08946457118368185
+    ]
+  },
+  {
+    "budget": 8,
+    "scenario": "unknown_noise",
+    "phase": "analysis",
+    "reference": "enkf",
+    "metric": "full_rmse",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.010040708416132428,
+    "ci95": [
+      -0.011831118699153665,
+      -0.008447562579489726
+    ]
+  },
+  {
+    "budget": 8,
+    "scenario": "unknown_noise",
+    "phase": "analysis",
+    "reference": "enkf",
+    "metric": "full_nlpd",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.5625350827350364,
+    "ci95": [
+      -0.6724409362350177,
+      -0.46245928004114917
+    ]
+  },
+  {
+    "budget": 8,
+    "scenario": "unknown_noise",
+    "phase": "analysis",
+    "reference": "enkf",
+    "metric": "resolved_nlpd",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.6845809952321172,
+    "ci95": [
+      -0.8156298956072066,
+      -0.5648441979388062
+    ]
+  },
+  {
+    "budget": 8,
+    "scenario": "unknown_noise",
+    "phase": "analysis",
+    "reference": "snapshot",
+    "metric": "full_rmse",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.07576793169433411,
+    "ci95": [
+      -0.0823224764221636,
+      -0.07009425086431358
+    ]
+  },
+  {
+    "budget": 8,
+    "scenario": "unknown_noise",
+    "phase": "analysis",
+    "reference": "snapshot",
+    "metric": "full_nlpd",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.8881764260944367,
+    "ci95": [
+      -0.9636711623609864,
+      -0.8209058521109572
+    ]
+  },
+  {
+    "budget": 8,
+    "scenario": "unknown_noise",
+    "phase": "analysis",
+    "reference": "snapshot",
+    "metric": "resolved_nlpd",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.9118723086612622,
+    "ci95": [
+      -0.9889114311426023,
+      -0.8419051411540716
+    ]
+  },
+  {
+    "budget": 24,
+    "scenario": "nominal",
+    "phase": "forecast",
+    "reference": "frozen",
+    "metric": "full_rmse",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.0026896833086881553,
+    "ci95": [
+      -0.0031808000945262762,
+      -0.002213145654957701
+    ]
+  },
+  {
+    "budget": 24,
+    "scenario": "nominal",
+    "phase": "forecast",
+    "reference": "frozen",
+    "metric": "full_nlpd",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.20704625022392986,
+    "ci95": [
+      -0.26472172852562104,
+      -0.15076835956784834
+    ]
+  },
+  {
+    "budget": 24,
+    "scenario": "nominal",
+    "phase": "forecast",
+    "reference": "frozen",
+    "metric": "resolved_nlpd",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.24647650256912598,
+    "ci95": [
+      -0.30425048868232574,
+      -0.18920282879391292
+    ]
+  },
+  {
+    "budget": 24,
+    "scenario": "nominal",
+    "phase": "forecast",
+    "reference": "enkf",
+    "metric": "full_rmse",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.009073782722131017,
+    "ci95": [
+      -0.010607097390998169,
+      -0.007587073955674671
+    ]
+  },
+  {
+    "budget": 24,
+    "scenario": "nominal",
+    "phase": "forecast",
+    "reference": "enkf",
+    "metric": "full_nlpd",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.4917090871802337,
+    "ci95": [
+      -0.5955144119024396,
+      -0.3938736598839426
+    ]
+  },
+  {
+    "budget": 24,
+    "scenario": "nominal",
+    "phase": "forecast",
+    "reference": "enkf",
+    "metric": "resolved_nlpd",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.6039130148931747,
+    "ci95": [
+      -0.7324651927613453,
+      -0.48355453615456345
+    ]
+  },
+  {
+    "budget": 24,
+    "scenario": "nominal",
+    "phase": "forecast",
+    "reference": "open_loop",
+    "metric": "full_rmse",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.039015722842256205,
+    "ci95": [
+      -0.04727886328012751,
+      -0.03146610061595998
+    ]
+  },
+  {
+    "budget": 24,
+    "scenario": "nominal",
+    "phase": "forecast",
+    "reference": "open_loop",
+    "metric": "full_nlpd",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.8175126034766903,
+    "ci95": [
+      -0.9096499537844382,
+      -0.7295497635237397
+    ]
+  },
+  {
+    "budget": 24,
+    "scenario": "nominal",
+    "phase": "forecast",
+    "reference": "open_loop",
+    "metric": "resolved_nlpd",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.8809170415934308,
+    "ci95": [
+      -0.9720078504458523,
+      -0.7935522481965228
+    ]
+  },
+  {
+    "budget": 24,
+    "scenario": "nominal",
+    "phase": "analysis",
+    "reference": "frozen",
+    "metric": "full_rmse",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.0037780511364319987,
+    "ci95": [
+      -0.004158328891378567,
+      -0.0033955144499367203
+    ]
+  },
+  {
+    "budget": 24,
+    "scenario": "nominal",
+    "phase": "analysis",
+    "reference": "frozen",
+    "metric": "full_nlpd",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.09033497214178793,
+    "ci95": [
+      -0.11811471679186729,
+      -0.0632316262455078
+    ]
+  },
+  {
+    "budget": 24,
+    "scenario": "nominal",
+    "phase": "analysis",
+    "reference": "frozen",
+    "metric": "resolved_nlpd",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.11301469556857258,
+    "ci95": [
+      -0.14263754519680755,
+      -0.083974777179785
+    ]
+  },
+  {
+    "budget": 24,
+    "scenario": "nominal",
+    "phase": "analysis",
+    "reference": "enkf",
+    "metric": "full_rmse",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.01160212885579999,
+    "ci95": [
+      -0.013217105736481266,
+      -0.01006442487339291
+    ]
+  },
+  {
+    "budget": 24,
+    "scenario": "nominal",
+    "phase": "analysis",
+    "reference": "enkf",
+    "metric": "full_nlpd",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.7508577092762326,
+    "ci95": [
+      -0.8935189434899568,
+      -0.6142822485193178
+    ]
+  },
+  {
+    "budget": 24,
+    "scenario": "nominal",
+    "phase": "analysis",
+    "reference": "enkf",
+    "metric": "resolved_nlpd",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "difference": -1.0535899795327546,
+    "ci95": [
+      -1.2587075730757042,
+      -0.858265931419158
+    ]
+  },
+  {
+    "budget": 24,
+    "scenario": "nominal",
+    "phase": "analysis",
+    "reference": "snapshot",
+    "metric": "full_rmse",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.027021471423584766,
+    "ci95": [
+      -0.028917962095875046,
+      -0.0253930534213531
+    ]
+  },
+  {
+    "budget": 24,
+    "scenario": "nominal",
+    "phase": "analysis",
+    "reference": "snapshot",
+    "metric": "full_nlpd",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.5643470944606761,
+    "ci95": [
+      -0.6027983343851172,
+      -0.5270292124190875
+    ]
+  },
+  {
+    "budget": 24,
+    "scenario": "nominal",
+    "phase": "analysis",
+    "reference": "snapshot",
+    "metric": "resolved_nlpd",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.627819719729271,
+    "ci95": [
+      -0.6679100337703338,
+      -0.5884150493192478
+    ]
+  },
+  {
+    "budget": 24,
+    "scenario": "outage",
+    "phase": "forecast",
+    "reference": "frozen",
+    "metric": "full_rmse",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "difference": 0.0017156761312801206,
+    "ci95": [
+      0.0006074489676566854,
+      0.0028686427952230335
+    ]
+  },
+  {
+    "budget": 24,
+    "scenario": "outage",
+    "phase": "forecast",
+    "reference": "frozen",
+    "metric": "full_nlpd",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.25734263379513056,
+    "ci95": [
+      -0.324477719995091,
+      -0.1903289606570616
+    ]
+  },
+  {
+    "budget": 24,
+    "scenario": "outage",
+    "phase": "forecast",
+    "reference": "frozen",
+    "metric": "resolved_nlpd",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.29219380219206076,
+    "ci95": [
+      -0.358654196269484,
+      -0.22600284807938695
+    ]
+  },
+  {
+    "budget": 24,
+    "scenario": "outage",
+    "phase": "forecast",
+    "reference": "enkf",
+    "metric": "full_rmse",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.008168509128915325,
+    "ci95": [
+      -0.0095452311267192,
+      -0.006737188997231404
+    ]
+  },
+  {
+    "budget": 24,
+    "scenario": "outage",
+    "phase": "forecast",
+    "reference": "enkf",
+    "metric": "full_nlpd",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.42304861570932273,
+    "ci95": [
+      -0.5113646229125389,
+      -0.33567827273582196
+    ]
+  },
+  {
+    "budget": 24,
+    "scenario": "outage",
+    "phase": "forecast",
+    "reference": "enkf",
+    "metric": "resolved_nlpd",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.496909670645431,
+    "ci95": [
+      -0.5999005772365105,
+      -0.3950868420861266
+    ]
+  },
+  {
+    "budget": 24,
+    "scenario": "outage",
+    "phase": "forecast",
+    "reference": "open_loop",
+    "metric": "full_rmse",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.03119652039963237,
+    "ci95": [
+      -0.03953951391286408,
+      -0.023424938355405264
+    ]
+  },
+  {
+    "budget": 24,
+    "scenario": "outage",
+    "phase": "forecast",
+    "reference": "open_loop",
+    "metric": "full_nlpd",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.723585055243376,
+    "ci95": [
+      -0.8135392641717586,
+      -0.6330651303630958
+    ]
+  },
+  {
+    "budget": 24,
+    "scenario": "outage",
+    "phase": "forecast",
+    "reference": "open_loop",
+    "metric": "resolved_nlpd",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.772911468252521,
+    "ci95": [
+      -0.8626115346034232,
+      -0.6827881242910752
+    ]
+  },
+  {
+    "budget": 24,
+    "scenario": "outage",
+    "phase": "analysis",
+    "reference": "frozen",
+    "metric": "full_rmse",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      17,
+      18,
+      19
+    ],
+    "difference": 0.00015662818293002553,
+    "ci95": [
+      -0.0006642798688556959,
+      0.0010228159214800592
+    ]
+  },
+  {
+    "budget": 24,
+    "scenario": "outage",
+    "phase": "analysis",
+    "reference": "frozen",
+    "metric": "full_nlpd",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.07615204332948718,
+    "ci95": [
+      -0.10420272420131035,
+      -0.04689445592883436
+    ]
+  },
+  {
+    "budget": 24,
+    "scenario": "outage",
+    "phase": "analysis",
+    "reference": "frozen",
+    "metric": "resolved_nlpd",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.09275803308444892,
+    "ci95": [
+      -0.12250475177859764,
+      -0.0607851979416703
+    ]
+  },
+  {
+    "budget": 24,
+    "scenario": "outage",
+    "phase": "analysis",
+    "reference": "enkf",
+    "metric": "full_rmse",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.013816174669550582,
+    "ci95": [
+      -0.01615359493320001,
+      -0.011771048074831944
+    ]
+  },
+  {
+    "budget": 24,
+    "scenario": "outage",
+    "phase": "analysis",
+    "reference": "enkf",
+    "metric": "full_nlpd",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.7466980250083474,
+    "ci95": [
+      -0.893296481333532,
+      -0.612691298880267
+    ]
+  },
+  {
+    "budget": 24,
+    "scenario": "outage",
+    "phase": "analysis",
+    "reference": "enkf",
+    "metric": "resolved_nlpd",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      17,
+      18,
+      19
+    ],
+    "difference": -1.0180624829645553,
+    "ci95": [
+      -1.2254774493213554,
+      -0.8314177737010419
+    ]
+  },
+  {
+    "budget": 24,
+    "scenario": "outage",
+    "phase": "analysis",
+    "reference": "snapshot",
+    "metric": "full_rmse",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.022131085925711086,
+    "ci95": [
+      -0.023959247051456762,
+      -0.02041628498245204
+    ]
+  },
+  {
+    "budget": 24,
+    "scenario": "outage",
+    "phase": "analysis",
+    "reference": "snapshot",
+    "metric": "full_nlpd",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.5780348983038768,
+    "ci95": [
+      -0.6212455879589768,
+      -0.5297316566841328
+    ]
+  },
+  {
+    "budget": 24,
+    "scenario": "outage",
+    "phase": "analysis",
+    "reference": "snapshot",
+    "metric": "resolved_nlpd",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.627070168055691,
+    "ci95": [
+      -0.6729942082456933,
+      -0.5772418372463509
+    ]
+  },
+  {
+    "budget": 24,
+    "scenario": "known_noise",
+    "phase": "forecast",
+    "reference": "frozen",
+    "metric": "full_rmse",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.003239376792913395,
+    "ci95": [
+      -0.003933731840683037,
+      -0.002566024771801936
+    ]
+  },
+  {
+    "budget": 24,
+    "scenario": "known_noise",
+    "phase": "forecast",
+    "reference": "frozen",
+    "metric": "full_nlpd",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.20203977794017,
+    "ci95": [
+      -0.25433777690105164,
+      -0.14858688421717872
+    ]
+  },
+  {
+    "budget": 24,
+    "scenario": "known_noise",
+    "phase": "forecast",
+    "reference": "frozen",
+    "metric": "resolved_nlpd",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.23271120169281145,
+    "ci95": [
+      -0.2855482067842908,
+      -0.17911620459216218
+    ]
+  },
+  {
+    "budget": 24,
+    "scenario": "known_noise",
+    "phase": "forecast",
+    "reference": "enkf",
+    "metric": "full_rmse",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.007351617005707055,
+    "ci95": [
+      -0.008812657236822815,
+      -0.005890466451269813
+    ]
+  },
+  {
+    "budget": 24,
+    "scenario": "known_noise",
+    "phase": "forecast",
+    "reference": "enkf",
+    "metric": "full_nlpd",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.37005736727029576,
+    "ci95": [
+      -0.446726144783068,
+      -0.29637561563200676
+    ]
+  },
+  {
+    "budget": 24,
+    "scenario": "known_noise",
+    "phase": "forecast",
+    "reference": "enkf",
+    "metric": "resolved_nlpd",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.4317080573277625,
+    "ci95": [
+      -0.5210009158822606,
+      -0.34718735511545407
+    ]
+  },
+  {
+    "budget": 24,
+    "scenario": "known_noise",
+    "phase": "forecast",
+    "reference": "open_loop",
+    "metric": "full_rmse",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.03400430472436503,
+    "ci95": [
+      -0.042262141163548074,
+      -0.02640516970137861
+    ]
+  },
+  {
+    "budget": 24,
+    "scenario": "known_noise",
+    "phase": "forecast",
+    "reference": "open_loop",
+    "metric": "full_nlpd",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.7346879058591821,
+    "ci95": [
+      -0.8206156390623162,
+      -0.651752785994796
+    ]
+  },
+  {
+    "budget": 24,
+    "scenario": "known_noise",
+    "phase": "forecast",
+    "reference": "open_loop",
+    "metric": "resolved_nlpd",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.7846690529807407,
+    "ci95": [
+      -0.8699122358561475,
+      -0.70086822174982
+    ]
+  },
+  {
+    "budget": 24,
+    "scenario": "known_noise",
+    "phase": "analysis",
+    "reference": "frozen",
+    "metric": "full_rmse",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.004381128643875933,
+    "ci95": [
+      -0.004974283959466802,
+      -0.0037900562794702564
+    ]
+  },
+  {
+    "budget": 24,
+    "scenario": "known_noise",
+    "phase": "analysis",
+    "reference": "frozen",
+    "metric": "full_nlpd",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.1121544317815868,
+    "ci95": [
+      -0.14587029796084863,
+      -0.07676865085692644
+    ]
+  },
+  {
+    "budget": 24,
+    "scenario": "known_noise",
+    "phase": "analysis",
+    "reference": "frozen",
+    "metric": "resolved_nlpd",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.13273214676762998,
+    "ci95": [
+      -0.16725605369189114,
+      -0.09666990553682651
+    ]
+  },
+  {
+    "budget": 24,
+    "scenario": "known_noise",
+    "phase": "analysis",
+    "reference": "enkf",
+    "metric": "full_rmse",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.008868716153926239,
+    "ci95": [
+      -0.010303821496985503,
+      -0.007553019252181351
+    ]
+  },
+  {
+    "budget": 24,
+    "scenario": "known_noise",
+    "phase": "analysis",
+    "reference": "enkf",
+    "metric": "full_nlpd",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.47867687788050456,
+    "ci95": [
+      -0.5688625806735567,
+      -0.39133266842786796
+    ]
+  },
+  {
+    "budget": 24,
+    "scenario": "known_noise",
+    "phase": "analysis",
+    "reference": "enkf",
+    "metric": "resolved_nlpd",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.5954973444213734,
+    "ci95": [
+      -0.7088066713426266,
+      -0.4884015641980081
+    ]
+  },
+  {
+    "budget": 24,
+    "scenario": "known_noise",
+    "phase": "analysis",
+    "reference": "snapshot",
+    "metric": "full_rmse",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.035032978104785686,
+    "ci95": [
+      -0.037383634081359765,
+      -0.03305563487284682
+    ]
+  },
+  {
+    "budget": 24,
+    "scenario": "known_noise",
+    "phase": "analysis",
+    "reference": "snapshot",
+    "metric": "full_nlpd",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.6538891322078408,
+    "ci95": [
+      -0.6952642109400249,
+      -0.6116654746291191
+    ]
+  },
+  {
+    "budget": 24,
+    "scenario": "known_noise",
+    "phase": "analysis",
+    "reference": "snapshot",
+    "metric": "resolved_nlpd",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.7043547443108945,
+    "ci95": [
+      -0.7468439826096052,
+      -0.6613557105228355
+    ]
+  },
+  {
+    "budget": 24,
+    "scenario": "unknown_noise",
+    "phase": "forecast",
+    "reference": "frozen",
+    "metric": "full_rmse",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.006613181182640812,
+    "ci95": [
+      -0.007372350580942921,
+      -0.005891514136091009
+    ]
+  },
+  {
+    "budget": 24,
+    "scenario": "unknown_noise",
+    "phase": "forecast",
+    "reference": "frozen",
+    "metric": "full_nlpd",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.12494922655693101,
+    "ci95": [
+      -0.18828183471877014,
+      -0.06432712165646383
+    ]
+  },
+  {
+    "budget": 24,
+    "scenario": "unknown_noise",
+    "phase": "forecast",
+    "reference": "frozen",
+    "metric": "resolved_nlpd",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.14197724280089746,
+    "ci95": [
+      -0.2068844633077555,
+      -0.07773178512153016
+    ]
+  },
+  {
+    "budget": 24,
+    "scenario": "unknown_noise",
+    "phase": "forecast",
+    "reference": "enkf",
+    "metric": "full_rmse",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.009280372019666363,
+    "ci95": [
+      -0.01109206502328857,
+      -0.007554644629212704
+    ]
+  },
+  {
+    "budget": 24,
+    "scenario": "unknown_noise",
+    "phase": "forecast",
+    "reference": "enkf",
+    "metric": "full_nlpd",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.6014037261558359,
+    "ci95": [
+      -0.7137259180045,
+      -0.4968756014360533
+    ]
+  },
+  {
+    "budget": 24,
+    "scenario": "unknown_noise",
+    "phase": "forecast",
+    "reference": "enkf",
+    "metric": "resolved_nlpd",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.7582846280869012,
+    "ci95": [
+      -0.8964297757376762,
+      -0.6301250773551365
+    ]
+  },
+  {
+    "budget": 24,
+    "scenario": "unknown_noise",
+    "phase": "forecast",
+    "reference": "open_loop",
+    "metric": "full_rmse",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.03263228795004458,
+    "ci95": [
+      -0.040924207679328674,
+      -0.024941527284486485
+    ]
+  },
+  {
+    "budget": 24,
+    "scenario": "unknown_noise",
+    "phase": "forecast",
+    "reference": "open_loop",
+    "metric": "full_nlpd",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.6316735300694013,
+    "ci95": [
+      -0.7302032378632644,
+      -0.5363022349536224
+    ]
+  },
+  {
+    "budget": 24,
+    "scenario": "unknown_noise",
+    "phase": "forecast",
+    "reference": "open_loop",
+    "metric": "resolved_nlpd",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.6690189326999217,
+    "ci95": [
+      -0.7685015607901582,
+      -0.5714532270173394
+    ]
+  },
+  {
+    "budget": 24,
+    "scenario": "unknown_noise",
+    "phase": "analysis",
+    "reference": "frozen",
+    "metric": "full_rmse",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.008075500174742596,
+    "ci95": [
+      -0.008643285647398235,
+      -0.0075304310366685265
+    ]
+  },
+  {
+    "budget": 24,
+    "scenario": "unknown_noise",
+    "phase": "analysis",
+    "reference": "frozen",
+    "metric": "full_nlpd",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.18277560381224733,
+    "ci95": [
+      -0.21482382051902066,
+      -0.15128519546611932
+    ]
+  },
+  {
+    "budget": 24,
+    "scenario": "unknown_noise",
+    "phase": "analysis",
+    "reference": "frozen",
+    "metric": "resolved_nlpd",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.1963002351352201,
+    "ci95": [
+      -0.2304656652931509,
+      -0.1621369119372223
+    ]
+  },
+  {
+    "budget": 24,
+    "scenario": "unknown_noise",
+    "phase": "analysis",
+    "reference": "enkf",
+    "metric": "full_rmse",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.011775985745999517,
+    "ci95": [
+      -0.013593543544042899,
+      -0.010078390406230665
+    ]
+  },
+  {
+    "budget": 24,
+    "scenario": "unknown_noise",
+    "phase": "analysis",
+    "reference": "enkf",
+    "metric": "full_nlpd",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.9440001243568915,
+    "ci95": [
+      -1.0997441149030291,
+      -0.796625878611473
+    ]
+  },
+  {
+    "budget": 24,
+    "scenario": "unknown_noise",
+    "phase": "analysis",
+    "reference": "enkf",
+    "metric": "resolved_nlpd",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "difference": -1.369956448978505,
+    "ci95": [
+      -1.594208720901212,
+      -1.1569139678168552
+    ]
+  },
+  {
+    "budget": 24,
+    "scenario": "unknown_noise",
+    "phase": "analysis",
+    "reference": "snapshot",
+    "metric": "full_rmse",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.03542704268752136,
+    "ci95": [
+      -0.03737941746436786,
+      -0.033688281305233395
+    ]
+  },
+  {
+    "budget": 24,
+    "scenario": "unknown_noise",
+    "phase": "analysis",
+    "reference": "snapshot",
+    "metric": "full_nlpd",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.7087663288342618,
+    "ci95": [
+      -0.7603811902324507,
+      -0.6597843497366607
+    ]
+  },
+  {
+    "budget": 24,
+    "scenario": "unknown_noise",
+    "phase": "analysis",
+    "reference": "snapshot",
+    "metric": "resolved_nlpd",
+    "steps": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "difference": -0.745708133137704,
+    "ci95": [
+      -0.8008178569298456,
+      -0.6937670968009159
+    ]
+  }
+]

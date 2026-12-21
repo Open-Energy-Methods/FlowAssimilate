@@ -1,0 +1,512 @@
+{
+  "run": 48821311919,
+  "commit": "d3947cc4c829f50a985d730f18f50649457d3c9d",
+  "config": {
+    "nu": 0.01,
+    "domain": "0..2pi periodic",
+    "trials": 8,
+    "seed": 20261214,
+    "python": "3.12.16",
+    "numpy": "2.5.5",
+    "elapsed_seconds": 26.780176649000005
+  },
+  "verification": {
+    "taylor_green": [
+      {
+        "n": 24,
+        "dt": 0.08,
+        "velocity_rms_error": 4.159186128279833e-7,
+        "vorticity_rms_error": 0.0000017645932293142153,
+        "energy_relative_error": 0.000003722725351478352,
+        "enstrophy_relative_error": 0.000003722725351509235,
+        "divergence_rms": 2.8855439897487293e-33,
+        "steps": 10,
+        "min_dt": 0.08,
+        "max_dt": 0.08
+      },
+      {
+        "n": 24,
+        "dt": 0.04,
+        "velocity_rms_error": 2.477418242352335e-8,
+        "vorticity_rms_error": 1.0510795434015563e-7,
+        "energy_relative_error": 2.217438541486682e-7,
+        "enstrophy_relative_error": 2.217438542104346e-7,
+        "divergence_rms": 8.48084912205576e-34,
+        "steps": 20,
+        "min_dt": 0.039999999999999925,
+        "max_dt": 0.04
+      },
+      {
+        "n": 24,
+        "dt": 0.02,
+        "velocity_rms_error": 1.5116302884144508e-9,
+        "vorticity_rms_error": 6.41330416550901e-9,
+        "energy_relative_error": 1.353000077273626e-8,
+        "enstrophy_relative_error": 1.3530000849944247e-8,
+        "divergence_rms": 3.8669597879911254e-33,
+        "steps": 40,
+        "min_dt": 0.019999999999999685,
+        "max_dt": 0.02
+      },
+      {
+        "n": 24,
+        "dt": 0.01,
+        "velocity_rms_error": 9.334933685101177e-11,
+        "vorticity_rms_error": 3.960476946397364e-10,
+        "energy_relative_error": 8.35532703136739e-10,
+        "enstrophy_relative_error": 8.355327185783362e-10,
+        "divergence_rms": 1.8730363476899738e-33,
+        "steps": 80,
+        "min_dt": 0.009999999999999565,
+        "max_dt": 0.01
+      },
+      {
+        "n": 48,
+        "dt": 0.08,
+        "velocity_rms_error": 4.1591861277564695e-7,
+        "vorticity_rms_error": 0.0000017645932290921706,
+        "energy_relative_error": 0.0000037227253510614316,
+        "enstrophy_relative_error": 0.0000037227253511386395,
+        "divergence_rms": 4.78873896220153e-33,
+        "steps": 10,
+        "min_dt": 0.08,
+        "max_dt": 0.08
+      },
+      {
+        "n": 48,
+        "dt": 0.04,
+        "velocity_rms_error": 2.4774182488943865e-8,
+        "vorticity_rms_error": 1.0510795461771139e-7,
+        "energy_relative_error": 2.2174385470456587e-7,
+        "enstrophy_relative_error": 2.2174385482809864e-7,
+        "divergence_rms": 5.601006107248228e-33,
+        "steps": 20,
+        "min_dt": 0.039999999999999925,
+        "max_dt": 0.04
+      },
+      {
+        "n": 48,
+        "dt": 0.02,
+        "velocity_rms_error": 1.5116302099098317e-9,
+        "vorticity_rms_error": 6.413303832442146e-9,
+        "energy_relative_error": 1.3530000077864396e-8,
+        "enstrophy_relative_error": 1.3530000232280369e-8,
+        "divergence_rms": 5.491143538705362e-33,
+        "steps": 40,
+        "min_dt": 0.019999999999999685,
+        "max_dt": 0.02
+      },
+      {
+        "n": 48,
+        "dt": 0.01,
+        "velocity_rms_error": 9.334934993518193e-11,
+        "vorticity_rms_error": 3.960477501515799e-10,
+        "energy_relative_error": 8.355328421111144e-10,
+        "enstrophy_relative_error": 8.355329656438921e-10,
+        "divergence_rms": 2.927076132620999e-33,
+        "steps": 80,
+        "min_dt": 0.009999999999999565,
+        "max_dt": 0.01
+      }
+    ],
+    "temporal_orders": [
+      {
+        "n": 24,
+        "orders": [
+          4.069391895946005,
+          4.034660211326656,
+          4.0173217472843294
+        ]
+      },
+      {
+        "n": 48,
+        "orders": [
+          4.06939189195478,
+          4.034660290060898,
+          4.017321470146596
+        ]
+      }
+    ],
+    "instantaneous_checks": {
+      "curl_relative": 7.832395996885041e-17,
+      "divergence_rms": 7.0106226115161e-17,
+      "zero_mode": 0,
+      "nonlinear_outside_mask": 0,
+      "nonlinear_energy_rate": -2.7755575615628914e-17,
+      "nonlinear_enstrophy_rate": -1.3322676295501878e-15,
+      "energy_budget_residual": -8.326672684688674e-17,
+      "enstrophy_budget_residual": -1.7763568394002505e-15,
+      "initial_energy": 0.545,
+      "initial_enstrophy": 6.579932614091338
+    }
+  },
+  "convergence_gate": {
+    "max_96_vs_144_sampled": 0.0003818316394405865,
+    "max_96_time_refinement": 1.696261953577168e-7,
+    "passed": true
+  },
+  "forecast_summary": [
+    {
+      "n": 24,
+      "time": 0,
+      "sampled_velocity_rms_error": 0.29999999999999993,
+      "sampled_velocity_rms_error_ci95": [
+        0.29999999999999993,
+        0.30000000000000004
+      ],
+      "resolved_velocity_rms_error": 0,
+      "resolved_velocity_rms_error_ci95": [
+        0,
+        0
+      ],
+      "omitted_velocity_rms": 0.2999999999999999,
+      "omitted_velocity_rms_ci95": [
+        0.2999999999999997,
+        0.3
+      ],
+      "persistence_velocity_rms_error": 0.29999999999999993,
+      "persistence_velocity_rms_error_ci95": [
+        0.29999999999999993,
+        0.30000000000000004
+      ],
+      "energy": 0.5,
+      "energy_ci95": [
+        0.4999999999999999,
+        0.5000000000000001
+      ],
+      "truth_energy": 0.5449999999999999,
+      "truth_energy_ci95": [
+        0.5449999999999999,
+        0.545
+      ],
+      "projected_truth_energy": 0.5,
+      "projected_truth_energy_ci95": [
+        0.4999999999999999,
+        0.5000000000000001
+      ],
+      "enstrophy": 1.9107520628927457,
+      "enstrophy_ci95": [
+        1.610015878608071,
+        2.234648474263734
+      ],
+      "truth_enstrophy": 6.845074239807948,
+      "truth_enstrophy_ci95": [
+        6.52799888117908,
+        7.175664052975031
+      ],
+      "projected_truth_enstrophy": 1.9107520628927457,
+      "projected_truth_enstrophy_ci95": [
+        1.610015878608071,
+        2.234648474263734
+      ],
+      "divergence_rms": 0,
+      "divergence_rms_ci95": [
+        0,
+        0
+      ]
+    },
+    {
+      "n": 24,
+      "time": 0.5,
+      "sampled_velocity_rms_error": 0.18848575124948488,
+      "sampled_velocity_rms_error_ci95": [
+        0.18476314502379754,
+        0.19201826363358498
+      ],
+      "resolved_velocity_rms_error": 0.13231739753404342,
+      "resolved_velocity_rms_error_ci95": [
+        0.12676647829754945,
+        0.13767221640796712
+      ],
+      "omitted_velocity_rms": 0.13343572860694042,
+      "omitted_velocity_rms_ci95": [
+        0.12976954159046905,
+        0.13712089873957728
+      ],
+      "persistence_velocity_rms_error": 0.4317936608190842,
+      "persistence_velocity_rms_error_ci95": [
+        0.4038624390553846,
+        0.4636896894607838
+      ],
+      "energy": 0.48178757040602127,
+      "energy_ci95": [
+        0.47874619019413567,
+        0.48461219353491003
+      ],
+      "truth_energy": 0.49818901415956174,
+      "truth_energy_ci95": [
+        0.49519512422181666,
+        0.5009472497378153
+      ],
+      "projected_truth_energy": 0.48927156118003645,
+      "projected_truth_energy_ci95": [
+        0.4866940179795768,
+        0.4916652559001696
+      ],
+      "enstrophy": 1.7330892277070653,
+      "enstrophy_ci95": [
+        1.4678517891031706,
+        2.0185454783052807
+      ],
+      "truth_enstrophy": 3.1902587236741526,
+      "truth_enstrophy_ci95": [
+        2.9448320954645406,
+        3.4516223388119367
+      ],
+      "projected_truth_enstrophy": 2.1323369873409694,
+      "projected_truth_enstrophy_ci95": [
+        1.860957348269602,
+        2.416321607816534
+      ],
+      "divergence_rms": 1.0647190415397237e-17,
+      "divergence_rms_ci95": [
+        7.792929532118043e-18,
+        1.4322260232116202e-17
+      ]
+    },
+    {
+      "n": 24,
+      "time": 1,
+      "sampled_velocity_rms_error": 0.15441029699684455,
+      "sampled_velocity_rms_error_ci95": [
+        0.14871457176467862,
+        0.1592954821142179
+      ],
+      "resolved_velocity_rms_error": 0.13689105981092176,
+      "resolved_velocity_rms_error_ci95": [
+        0.13057776965592305,
+        0.14210394434552553
+      ],
+      "omitted_velocity_rms": 0.07088630573600657,
+      "omitted_velocity_rms_ci95": [
+        0.06861136233968904,
+        0.07321250916678386
+      ],
+      "persistence_velocity_rms_error": 0.6034711941329673,
+      "persistence_velocity_rms_error_ci95": [
+        0.5454782727836566,
+        0.6621971017484111
+      ],
+      "energy": 0.4653415539473424,
+      "energy_ci95": [
+        0.4596407547733706,
+        0.4706536282476647
+      ],
+      "truth_energy": 0.4730376092745559,
+      "truth_energy_ci95": [
+        0.4676600938111712,
+        0.47809739062646733
+      ],
+      "projected_truth_energy": 0.47051954093913717,
+      "projected_truth_energy_ci95": [
+        0.4651660150742382,
+        0.47556417590940003
+      ],
+      "enstrophy": 1.5559943822924913,
+      "enstrophy_ci95": [
+        1.3239546436978376,
+        1.804279096880609
+      ],
+      "truth_enstrophy": 2.052544669923833,
+      "truth_enstrophy_ci95": [
+        1.8381063142793415,
+        2.2843711632865142
+      ],
+      "projected_truth_enstrophy": 1.7791165846232795,
+      "projected_truth_enstrophy_ci95": [
+        1.5616721908405171,
+        2.0113328372910924
+      ],
+      "divergence_rms": 1.1225014262706273e-17,
+      "divergence_rms_ci95": [
+        1.0021343312534115e-17,
+        1.2776658322375706e-17
+      ]
+    },
+    {
+      "n": 48,
+      "time": 0,
+      "sampled_velocity_rms_error": 1.789909320064134e-16,
+      "sampled_velocity_rms_error_ci95": [
+        1.7329417700112206e-16,
+        1.8470230722634672e-16
+      ],
+      "resolved_velocity_rms_error": 0,
+      "resolved_velocity_rms_error_ci95": [
+        0,
+        0
+      ],
+      "omitted_velocity_rms": 0,
+      "omitted_velocity_rms_ci95": [
+        0,
+        0
+      ],
+      "persistence_velocity_rms_error": 1.789909320064134e-16,
+      "persistence_velocity_rms_error_ci95": [
+        1.7329417700112206e-16,
+        1.8470230722634672e-16
+      ],
+      "energy": 0.5449999999999999,
+      "energy_ci95": [
+        0.5449999999999999,
+        0.5450000000000002
+      ],
+      "truth_energy": 0.5449999999999999,
+      "truth_energy_ci95": [
+        0.5449999999999999,
+        0.545
+      ],
+      "projected_truth_energy": 0.5449999999999999,
+      "projected_truth_energy_ci95": [
+        0.5449999999999999,
+        0.5450000000000002
+      ],
+      "enstrophy": 6.845074239807948,
+      "enstrophy_ci95": [
+        6.52799888117908,
+        7.175664052975031
+      ],
+      "truth_enstrophy": 6.845074239807948,
+      "truth_enstrophy_ci95": [
+        6.52799888117908,
+        7.175664052975031
+      ],
+      "projected_truth_enstrophy": 6.845074239807948,
+      "projected_truth_enstrophy_ci95": [
+        6.52799888117908,
+        7.175664052975031
+      ],
+      "divergence_rms": 7.421329334534055e-17,
+      "divergence_rms_ci95": [
+        6.838478150796436e-17,
+        8.135631076002646e-17
+      ]
+    },
+    {
+      "n": 48,
+      "time": 0.5,
+      "sampled_velocity_rms_error": 0.027773276129023104,
+      "sampled_velocity_rms_error_ci95": [
+        0.024059859637146696,
+        0.031232229297429713
+      ],
+      "resolved_velocity_rms_error": 0.02016064433055812,
+      "resolved_velocity_rms_error_ci95": [
+        0.016600154533196992,
+        0.02359729654345559
+      ],
+      "omitted_velocity_rms": 0.019277100181520467,
+      "omitted_velocity_rms_ci95": [
+        0.017267256906037958,
+        0.021085723559584008
+      ],
+      "persistence_velocity_rms_error": 0.5207059415470039,
+      "persistence_velocity_rms_error_ci95": [
+        0.49672120547548676,
+        0.54775822671349
+      ],
+      "energy": 0.49811522851940027,
+      "energy_ci95": [
+        0.4951003687191138,
+        0.5008861499139644
+      ],
+      "truth_energy": 0.49818901415956174,
+      "truth_energy_ci95": [
+        0.49519512422181666,
+        0.5009472497378153
+      ],
+      "projected_truth_energy": 0.49799930181429164,
+      "projected_truth_energy_ci95": [
+        0.49497480400828464,
+        0.5007814016213916
+      ],
+      "enstrophy": 3.209596285689081,
+      "enstrophy_ci95": [
+        2.95941191910078,
+        3.4763597767773944
+      ],
+      "truth_enstrophy": 3.1902587236741526,
+      "truth_enstrophy_ci95": [
+        2.9448320954645406,
+        3.4516223388119367
+      ],
+      "projected_truth_enstrophy": 3.1254359629057955,
+      "projected_truth_enstrophy_ci95": [
+        2.8926415767566094,
+        3.373304478191081
+      ],
+      "divergence_rms": 4.248626392355133e-17,
+      "divergence_rms_ci95": [
+        4.111654376782216e-17,
+        4.3732195544558914e-17
+      ]
+    },
+    {
+      "n": 48,
+      "time": 1,
+      "sampled_velocity_rms_error": 0.0214051027193067,
+      "sampled_velocity_rms_error_ci95": [
+        0.0187356921636395,
+        0.02404691810955082
+      ],
+      "resolved_velocity_rms_error": 0.019480941890916294,
+      "resolved_velocity_rms_error_ci95": [
+        0.016763378579080897,
+        0.022080280108690318
+      ],
+      "omitted_velocity_rms": 0.00929338982934355,
+      "omitted_velocity_rms_ci95": [
+        0.008677089417592602,
+        0.009859043009049247
+      ],
+      "persistence_velocity_rms_error": 0.6746616945327041,
+      "persistence_velocity_rms_error_ci95": [
+        0.6238014078005917,
+        0.7273842753712555
+      ],
+      "energy": 0.47277508545101843,
+      "energy_ci95": [
+        0.4673061050056001,
+        0.4778953118651323
+      ],
+      "truth_energy": 0.4730376092745559,
+      "truth_energy_ci95": [
+        0.4676600938111712,
+        0.47809739062646733
+      ],
+      "projected_truth_energy": 0.4729940490335244,
+      "projected_truth_energy_ci95": [
+        0.4676134397628882,
+        0.4780560117962553
+      ],
+      "enstrophy": 2.065355027139697,
+      "enstrophy_ci95": [
+        1.8476231490092112,
+        2.3010132045605736
+      ],
+      "truth_enstrophy": 2.052544669923833,
+      "truth_enstrophy_ci95": [
+        1.8381063142793415,
+        2.2843711632865142
+      ],
+      "projected_truth_enstrophy": 2.0373773387969827,
+      "projected_truth_enstrophy_ci95": [
+        1.8257651219144004,
+        2.267913159236123
+      ],
+      "divergence_rms": 2.3565738033728445e-17,
+      "divergence_rms_ci95": [
+        2.0667715155432944e-17,
+        2.6178862951213994e-17
+      ]
+    }
+  ],
+  "paired_final": {
+    "time": 1,
+    "coarse_minus_medium": 0.13300519427753787,
+    "ci95": [
+      0.12622805492400233,
+      0.13921703182435322
+    ]
+  }
+}

@@ -1,0 +1,204 @@
+{
+  "manifest": {
+    "train_seeds": [
+      31000,
+      31001,
+      31002,
+      31003,
+      31004,
+      31005,
+      31006,
+      31007,
+      31008,
+      31009,
+      31010,
+      31011,
+      31012,
+      31013,
+      31014,
+      31015,
+      31016,
+      31017,
+      31018,
+      31019,
+      31020,
+      31021,
+      31022,
+      31023
+    ],
+    "validation_seeds": [
+      33000,
+      33001,
+      33002,
+      33003,
+      33004,
+      33005,
+      33006,
+      33007,
+      33008,
+      33009,
+      33010,
+      33011
+    ],
+    "test_seeds": [
+      34000,
+      34001,
+      34002,
+      34003,
+      34004,
+      34005,
+      34006,
+      34007,
+      34008,
+      34009,
+      34010,
+      34011,
+      34012,
+      34013,
+      34014,
+      34015,
+      34016,
+      34017,
+      34018,
+      34019,
+      34020,
+      34021,
+      34022,
+      34023
+    ],
+    "budgets": [
+      8,
+      24
+    ],
+    "candidates": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0.025,
+        1
+      ],
+      [
+        0.05,
+        1
+      ],
+      [
+        0.1,
+        1
+      ],
+      [
+        0.2,
+        1
+      ],
+      [
+        0.05,
+        0
+      ],
+      [
+        0.1,
+        0
+      ]
+    ],
+    "selection": {
+      "name": "a0.025_q1",
+      "alpha": 0.025,
+      "gamma": 1,
+      "mean_nlpd": 0.17955700367899455,
+      "final_full_coverage": 0.8731884057971014,
+      "final_resolved_coverage": 0.8728864734299518,
+      "final_rmse": 0.2329727842011425,
+      "eligible": true
+    },
+    "guardrail_met": true,
+    "validation_table": [
+      {
+        "name": "a0_q0",
+        "alpha": 0,
+        "gamma": 0,
+        "mean_nlpd": 0.2797862269710997,
+        "final_full_coverage": 0.7097675120772946,
+        "final_resolved_coverage": 0.6765549516908212,
+        "final_rmse": 0.23355435612152134,
+        "eligible": false
+      },
+      {
+        "name": "a0_q1",
+        "alpha": 0,
+        "gamma": 1,
+        "mean_nlpd": 0.20134362802896855,
+        "final_full_coverage": 0.7832880434782608,
+        "final_resolved_coverage": 0.7711352657004831,
+        "final_rmse": 0.22564925374809652,
+        "eligible": false
+      },
+      {
+        "name": "a0.025_q1",
+        "alpha": 0.025,
+        "gamma": 1,
+        "mean_nlpd": 0.17955700367899455,
+        "final_full_coverage": 0.8731884057971014,
+        "final_resolved_coverage": 0.8728864734299518,
+        "final_rmse": 0.2329727842011425,
+        "eligible": true
+      },
+      {
+        "name": "a0.05_q1",
+        "alpha": 0.05,
+        "gamma": 1,
+        "mean_nlpd": 0.18880103580553265,
+        "final_full_coverage": 0.8914553140096618,
+        "final_resolved_coverage": 0.8945501207729469,
+        "final_rmse": 0.23925375528938087,
+        "eligible": true
+      },
+      {
+        "name": "a0.1_q1",
+        "alpha": 0.1,
+        "gamma": 1,
+        "mean_nlpd": 0.20499479837781523,
+        "final_full_coverage": 0.9053442028985507,
+        "final_resolved_coverage": 0.9077596618357489,
+        "final_rmse": 0.24770703407747272,
+        "eligible": true
+      },
+      {
+        "name": "a0.2_q1",
+        "alpha": 0.2,
+        "gamma": 1,
+        "mean_nlpd": 0.22776751679133173,
+        "final_full_coverage": 0.9132699275362318,
+        "final_resolved_coverage": 0.9190066425120773,
+        "final_rmse": 0.25837959707284497,
+        "eligible": true
+      },
+      {
+        "name": "a0.05_q0",
+        "alpha": 0.05,
+        "gamma": 0,
+        "mean_nlpd": 0.20614403514039262,
+        "final_full_coverage": 0.8725845410628019,
+        "final_resolved_coverage": 0.8711503623188405,
+        "final_rmse": 0.2426208353242336,
+        "eligible": true
+      },
+      {
+        "name": "a0.1_q0",
+        "alpha": 0.1,
+        "gamma": 0,
+        "mean_nlpd": 0.2152680727436442,
+        "final_full_coverage": 0.8962107487922705,
+        "final_resolved_coverage": 0.8976449275362319,
+        "final_rmse": 0.25015062275572947,
+        "eligible": true
+      }
+    ],
+    "rule": "minimum time-mean full NLPD among final full/resolved coverage 0.85–0.95; fallback minimum NLPD",
+    "seed": 20261216
+  },
+  "sha256": "614e4a2cff29e3f5bbe655834e644637d2c47eb67c22e00d79dfc0bea1eb2aa6"
+}

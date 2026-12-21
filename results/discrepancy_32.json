@@ -1,0 +1,414 @@
+{
+  "run": 48815035308,
+  "commit": "3ef0c7e8aa7c6faffbac3f2d1f0f51e12a4a119c",
+  "fit": {
+    "spectral_std": 1,
+    "white_std": 0.375
+  },
+  "summary": [
+    {
+      "scenario": "in_distribution",
+      "model": "truncated",
+      "rmse": 0.6978377210409841,
+      "coverage90": 0.4363511029411765,
+      "width90": 0.7688236378498589,
+      "nlpd": 4.036516890558572,
+      "divergence_rms": 0
+    },
+    {
+      "scenario": "in_distribution",
+      "model": "independent",
+      "rmse": 0.7490039556338188,
+      "coverage90": 0.6090992647058824,
+      "width90": 1.270673360460794,
+      "nlpd": 1.9900784774496076,
+      "divergence_rms": 7.1862280312583735
+    },
+    {
+      "scenario": "in_distribution",
+      "model": "white_residual",
+      "rmse": 0.5920779912651335,
+      "coverage90": 0.8923345588235293,
+      "width90": 1.8679346134318189,
+      "nlpd": 0.8683894918876964,
+      "divergence_rms": null
+    },
+    {
+      "scenario": "in_distribution",
+      "model": "spectral_learned",
+      "rmse": 0.5162679470465688,
+      "coverage90": 0.9006341911764708,
+      "width90": 1.637343651275038,
+      "nlpd": 0.6644132865661674,
+      "divergence_rms": 1.966746555883428e-16
+    },
+    {
+      "scenario": "in_distribution",
+      "model": "oracle",
+      "rmse": 0.5162679470465688,
+      "coverage90": 0.9006341911764708,
+      "width90": 1.637343651275038,
+      "nlpd": 0.6644132865661674,
+      "divergence_rms": 1.966746555883428e-16
+    },
+    {
+      "scenario": "low_noise",
+      "model": "truncated",
+      "rmse": 0.9399176959155787,
+      "coverage90": 0.16198529411764706,
+      "width90": 0.3487150152655165,
+      "nlpd": 36.68229133025551,
+      "divergence_rms": 0
+    },
+    {
+      "scenario": "low_noise",
+      "model": "independent",
+      "rmse": 0.9091776093062262,
+      "coverage90": 0.4356985294117648,
+      "width90": 1.0309561765149757,
+      "nlpd": 5.70027348428619,
+      "divergence_rms": 10.460543923121392
+    },
+    {
+      "scenario": "low_noise",
+      "model": "white_residual",
+      "rmse": 0.5828094243300794,
+      "coverage90": 0.8910937499999999,
+      "width90": 1.8324220128799715,
+      "nlpd": 0.8509181587443179,
+      "divergence_rms": null
+    },
+    {
+      "scenario": "low_noise",
+      "model": "spectral_learned",
+      "rmse": 0.48465968008153104,
+      "coverage90": 0.9030974264705884,
+      "width90": 1.522057606075009,
+      "nlpd": 0.5575106721292472,
+      "divergence_rms": 2.236012856979553e-16
+    },
+    {
+      "scenario": "low_noise",
+      "model": "oracle",
+      "rmse": 0.48465968008153104,
+      "coverage90": 0.9030974264705884,
+      "width90": 1.522057606075009,
+      "nlpd": 0.5575106721292472,
+      "divergence_rms": 2.236012856979553e-16
+    },
+    {
+      "scenario": "high_noise",
+      "model": "truncated",
+      "rmse": 0.651609987856364,
+      "coverage90": 0.6430974264705882,
+      "width90": 1.1739416420161501,
+      "nlpd": 1.5402125847499604,
+      "divergence_rms": 0
+    },
+    {
+      "scenario": "high_noise",
+      "model": "independent",
+      "rmse": 0.7169384192672471,
+      "coverage90": 0.7281893382352941,
+      "width90": 1.557760268144022,
+      "nlpd": 1.2964299529091445,
+      "divergence_rms": 5.792534124488032
+    },
+    {
+      "scenario": "high_noise",
+      "model": "white_residual",
+      "rmse": 0.6191393104845411,
+      "coverage90": 0.8937775735294118,
+      "width90": 1.969249043205655,
+      "nlpd": 0.9166551905289826,
+      "divergence_rms": null
+    },
+    {
+      "scenario": "high_noise",
+      "model": "spectral_learned",
+      "rmse": 0.5709451441929353,
+      "coverage90": 0.8989338235294118,
+      "width90": 1.8314118963592958,
+      "nlpd": 0.803571275993416,
+      "divergence_rms": 1.6356806619102307e-16
+    },
+    {
+      "scenario": "high_noise",
+      "model": "oracle",
+      "rmse": 0.5709451441929353,
+      "coverage90": 0.8989338235294118,
+      "width90": 1.8314118963592958,
+      "nlpd": 0.803571275993416,
+      "divergence_rms": 1.6356806619102307e-16
+    },
+    {
+      "scenario": "no_discrepancy",
+      "model": "truncated",
+      "rmse": 0.24560305280531086,
+      "coverage90": 0.9016544117647061,
+      "width90": 0.7688236378498589,
+      "nlpd": -0.1103303092148658,
+      "divergence_rms": 0
+    },
+    {
+      "scenario": "no_discrepancy",
+      "model": "independent",
+      "rmse": 0.40679739514645263,
+      "coverage90": 0.901985294117647,
+      "width90": 1.270673360460794,
+      "nlpd": 0.37024459591116915,
+      "divergence_rms": 4.283694013389765
+    },
+    {
+      "scenario": "no_discrepancy",
+      "model": "white_residual",
+      "rmse": 0.31135346006177417,
+      "coverage90": 0.9953860294117647,
+      "width90": 1.8679346134318189,
+      "nlpd": 0.4820703671315503,
+      "divergence_rms": null
+    },
+    {
+      "scenario": "no_discrepancy",
+      "model": "spectral_learned",
+      "rmse": 0.3430002554864911,
+      "coverage90": 0.9860018382352941,
+      "width90": 1.637343651275038,
+      "nlpd": 0.3843999227336621,
+      "divergence_rms": 1.2348213405210044e-16
+    },
+    {
+      "scenario": "no_discrepancy",
+      "model": "oracle",
+      "rmse": 0.24560305280531086,
+      "coverage90": 0.9016544117647061,
+      "width90": 0.7688236378498589,
+      "nlpd": -0.1103303092148658,
+      "divergence_rms": 0
+    },
+    {
+      "scenario": "strong_discrepancy",
+      "model": "truncated",
+      "rmse": 1.3270264419858093,
+      "coverage90": 0.24206801470588235,
+      "width90": 0.7688236378498589,
+      "nlpd": 16.436170922803857,
+      "divergence_rms": 0
+    },
+    {
+      "scenario": "strong_discrepancy",
+      "model": "independent",
+      "rmse": 1.3220289386408641,
+      "coverage90": 0.3846507352941176,
+      "width90": 1.270673360460794,
+      "nlpd": 6.8633219262952005,
+      "divergence_rms": 12.34349603011809
+    },
+    {
+      "scenario": "strong_discrepancy",
+      "model": "white_residual",
+      "rmse": 1.0482144225725043,
+      "coverage90": 0.6481158088235293,
+      "width90": 1.8679346134318189,
+      "nlpd": 2.0213704126778813,
+      "divergence_rms": null
+    },
+    {
+      "scenario": "strong_discrepancy",
+      "model": "spectral_learned",
+      "rmse": 0.8389350143198295,
+      "coverage90": 0.6868014705882353,
+      "width90": 1.637343651275038,
+      "nlpd": 1.4999986420740676,
+      "divergence_rms": 3.3456767885021226e-16
+    },
+    {
+      "scenario": "strong_discrepancy",
+      "model": "oracle",
+      "rmse": 0.7571563441115843,
+      "coverage90": 0.9052389705882353,
+      "width90": 2.4317735181624527,
+      "nlpd": 1.054652587940464,
+      "divergence_rms": 5.050429477201721e-16
+    },
+    {
+      "scenario": "shifted_band",
+      "model": "truncated",
+      "rmse": 0.683387914304989,
+      "coverage90": 0.4231250000000001,
+      "width90": 0.7688236378498589,
+      "nlpd": 4.199285871315067,
+      "divergence_rms": 0
+    },
+    {
+      "scenario": "shifted_band",
+      "model": "independent",
+      "rmse": 0.7438475412130484,
+      "coverage90": 0.5942830882352941,
+      "width90": 1.270673360460794,
+      "nlpd": 2.2249906402203443,
+      "divergence_rms": 7.338321389137874
+    },
+    {
+      "scenario": "shifted_band",
+      "model": "white_residual",
+      "rmse": 0.5817093822360255,
+      "coverage90": 0.8948805147058824,
+      "width90": 1.8679346134318189,
+      "nlpd": 0.8604075609610169,
+      "divergence_rms": null
+    },
+    {
+      "scenario": "shifted_band",
+      "model": "spectral_learned",
+      "rmse": 0.6736847562620845,
+      "coverage90": 0.7647610294117648,
+      "width90": 1.637343651275038,
+      "nlpd": 1.2003720556561066,
+      "divergence_rms": 2.5592852508134736e-16
+    },
+    {
+      "scenario": "shifted_band",
+      "model": "oracle",
+      "rmse": 0.5313096847618712,
+      "coverage90": 0.9026286764705884,
+      "width90": 1.7287011241329804,
+      "nlpd": 0.7454498892477405,
+      "divergence_rms": 1.5403519591621142e-16
+    }
+  ],
+  "paired": [
+    {
+      "scenario": "in_distribution",
+      "budget": 32,
+      "reference": "truncated",
+      "metric": "rmse",
+      "difference": -0.18156977399441537,
+      "ci95": [
+        -0.19943668671984083,
+        -0.16363597199795596
+      ]
+    },
+    {
+      "scenario": "in_distribution",
+      "budget": 32,
+      "reference": "truncated",
+      "metric": "nlpd",
+      "difference": -3.3721036039924055,
+      "ci95": [
+        -3.604071084820055,
+        -3.1478313558279685
+      ]
+    },
+    {
+      "scenario": "low_noise",
+      "budget": 32,
+      "reference": "truncated",
+      "metric": "rmse",
+      "difference": -0.4552580158340478,
+      "ci95": [
+        -0.5084929414411216,
+        -0.4027999718758159
+      ]
+    },
+    {
+      "scenario": "low_noise",
+      "budget": 32,
+      "reference": "truncated",
+      "metric": "nlpd",
+      "difference": -36.124780658126255,
+      "ci95": [
+        -38.933540177878875,
+        -33.40035835107776
+      ]
+    },
+    {
+      "scenario": "high_noise",
+      "budget": 32,
+      "reference": "truncated",
+      "metric": "rmse",
+      "difference": -0.08066484366342873,
+      "ci95": [
+        -0.09082208701628335,
+        -0.07099594384418263
+      ]
+    },
+    {
+      "scenario": "high_noise",
+      "budget": 32,
+      "reference": "truncated",
+      "metric": "nlpd",
+      "difference": -0.7366413087565447,
+      "ci95": [
+        -0.7980435971432975,
+        -0.6771832762025226
+      ]
+    },
+    {
+      "scenario": "no_discrepancy",
+      "budget": 32,
+      "reference": "truncated",
+      "metric": "rmse",
+      "difference": 0.09739720268118023,
+      "ci95": [
+        0.08848318546735505,
+        0.10653052435555387
+      ]
+    },
+    {
+      "scenario": "no_discrepancy",
+      "budget": 32,
+      "reference": "truncated",
+      "metric": "nlpd",
+      "difference": 0.4947302319485278,
+      "ci95": [
+        0.4704939831781325,
+        0.5191789922211912
+      ]
+    },
+    {
+      "scenario": "strong_discrepancy",
+      "budget": 32,
+      "reference": "truncated",
+      "metric": "rmse",
+      "difference": -0.48809142766598,
+      "ci95": [
+        -0.5232773856594539,
+        -0.4537709289113214
+      ]
+    },
+    {
+      "scenario": "strong_discrepancy",
+      "budget": 32,
+      "reference": "truncated",
+      "metric": "nlpd",
+      "difference": -14.936172280729785,
+      "ci95": [
+        -15.808295342212636,
+        -14.10182372008825
+      ]
+    },
+    {
+      "scenario": "shifted_band",
+      "budget": 32,
+      "reference": "truncated",
+      "metric": "rmse",
+      "difference": -0.009703158042904496,
+      "ci95": [
+        -0.02074059810995367,
+        0.0018470274705251698
+      ]
+    },
+    {
+      "scenario": "shifted_band",
+      "budget": 32,
+      "reference": "truncated",
+      "metric": "nlpd",
+      "difference": -2.9989138156589608,
+      "ci95": [
+        -3.155030918531597,
+        -2.8413291053539456
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+name: Canonical FNO benchmark
+on:
+  push:
+    branches: [research/fno-external-assimilation]
+    paths:
+      - src/flowassimilate/fno_canonical.py
+      - .github/workflows/fno-canonical.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  canonical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+      MPLBACKEND: Agg
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install -e ".[external,test]"
+      - run: python -m pytest -q tests/test_fno_external.py tests/test_fno_convention.py
+      - run: curl --fail --location --retry 2 --max-time 240 -o /tmp/fno.mat https://huggingface.co/datasets/sogeeking/navier-stokes-1e-5/resolve/4ca64e37d8534c9ba51948d0728ad43786335dc1/NavierStokes_V1e-5_N1200_T20.mat
+      - run: curl --fail --location --retry 2 --max-time 240 -o /tmp/fno.parquet https://huggingface.co/datasets/abelsr1710/navier-stokes-2d-fno/resolve/42e044675bced9c4a38c5dad5ac5f255614db316/data/train-00000-of-00001.parquet
+      - run: python -m flowassimilate.fno_canonical /tmp/fno.mat --repack /tmp/fno.parquet --output results/fno_canonical.json
+      - run: python scripts/plot_fno_external.py results/fno_canonical.json results/canonical_figures
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fno-canonical
+          path: |
+            results/fno_canonical.json
+            results/canonical_figures/*.png
+          if-no-files-found: error
+      - if: always()
+        run: rm -f /tmp/fno.mat /tmp/fno.parquet

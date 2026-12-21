@@ -1,0 +1,403 @@
+{
+  "manifest": {
+    "train": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+    ],
+    "validation": [
+      912,
+      913,
+      914,
+      915,
+      916,
+      917,
+      918,
+      919,
+      920,
+      921,
+      922,
+      923
+    ],
+    "test": [
+      1024,
+      1025,
+      1026,
+      1027,
+      1028,
+      1029,
+      1030,
+      1031,
+      1032,
+      1033,
+      1034,
+      1035,
+      1036,
+      1037,
+      1038,
+      1039,
+      1040,
+      1041,
+      1042,
+      1043,
+      1044,
+      1045,
+      1046,
+      1047
+    ],
+    "frames": 20,
+    "scenarios": [
+      "nominal",
+      "outage",
+      "known_noise",
+      "unknown_noise"
+    ],
+    "candidates": [
+      [
+        0.025,
+        1.0,
+        1.0
+      ],
+      [
+        0.005,
+        1.0,
+        1.0
+      ],
+      [
+        0.001,
+        1.0,
+        1.0
+      ],
+      [
+        0.005,
+        0.5,
+        1.0
+      ],
+      [
+        0.005,
+        1.0,
+        0.85
+      ],
+      [
+        0.025,
+        1.0,
+        0.85
+      ]
+    ],
+    "selection": {
+      "index": 2,
+      "candidate": [
+        0.001,
+        1.0,
+        1.0
+      ],
+      "groups": {
+        "nominal_forecast": {
+          "full": 0.8954228243021346,
+          "resolved": 0.8977062807881773,
+          "nlpd": -1.9065138053905397
+        },
+        "nominal_analysis": {
+          "full": 0.8833128078817732,
+          "resolved": 0.8886109400656814,
+          "nlpd": -2.0060637254890077
+        },
+        "outage_forecast": {
+          "full": 0.9061730295566502,
+          "resolved": 0.9073147577996716,
+          "nlpd": -1.83859248493113
+        },
+        "outage_analysis": {
+          "full": 0.9032766602809704,
+          "resolved": 0.9085847701149425,
+          "nlpd": -2.1172038692804906
+        }
+      },
+      "mean_nlpd": -1.967093471272792,
+      "eligible": true
+    },
+    "validation_guardrail": true,
+    "validation_table": [
+      {
+        "index": 0,
+        "candidate": [
+          0.025,
+          1.0,
+          1.0
+        ],
+        "groups": {
+          "nominal_forecast": {
+            "full": 0.9838362068965518,
+            "resolved": 0.9856963259441708,
+            "nlpd": -1.6382790394334228
+          },
+          "nominal_analysis": {
+            "full": 0.9113172208538587,
+            "resolved": 0.9170386904761905,
+            "nlpd": -1.8933504674495483
+          },
+          "outage_forecast": {
+            "full": 0.9952021756978653,
+            "resolved": 0.9962925903119868,
+            "nlpd": -1.4978294763286577
+          },
+          "outage_analysis": {
+            "full": 0.9440852490421455,
+            "resolved": 0.9502913473818647,
+            "nlpd": -2.017022380591452
+          }
+        },
+        "mean_nlpd": -1.76162034095077,
+        "eligible": false
+      },
+      {
+        "index": 1,
+        "candidate": [
+          0.005,
+          1.0,
+          1.0
+        ],
+        "groups": {
+          "nominal_forecast": {
+            "full": 0.9369355500821018,
+            "resolved": 0.9410534688013135,
+            "nlpd": -1.862064383032796
+          },
+          "nominal_analysis": {
+            "full": 0.8948070607553367,
+            "resolved": 0.9012854064039411,
+            "nlpd": -1.967626069069425
+          },
+          "outage_forecast": {
+            "full": 0.9598599137931035,
+            "resolved": 0.9638495484400658,
+            "nlpd": -1.7878414601855124
+          },
+          "outage_analysis": {
+            "full": 0.9240501277139207,
+            "resolved": 0.9308349297573435,
+            "nlpd": -2.0985502468616732
+          }
+        },
+        "mean_nlpd": -1.9290205397873517,
+        "eligible": false
+      },
+      {
+        "index": 2,
+        "candidate": [
+          0.001,
+          1.0,
+          1.0
+        ],
+        "groups": {
+          "nominal_forecast": {
+            "full": 0.8954228243021346,
+            "resolved": 0.8977062807881773,
+            "nlpd": -1.9065138053905397
+          },
+          "nominal_analysis": {
+            "full": 0.8833128078817732,
+            "resolved": 0.8886109400656814,
+            "nlpd": -2.0060637254890077
+          },
+          "outage_forecast": {
+            "full": 0.9061730295566502,
+            "resolved": 0.9073147577996716,
+            "nlpd": -1.83859248493113
+          },
+          "outage_analysis": {
+            "full": 0.9032766602809704,
+            "resolved": 0.9085847701149425,
+            "nlpd": -2.1172038692804906
+          }
+        },
+        "mean_nlpd": -1.967093471272792,
+        "eligible": true
+      },
+      {
+        "index": 3,
+        "candidate": [
+          0.005,
+          0.5,
+          1.0
+        ],
+        "groups": {
+          "nominal_forecast": {
+            "full": 0.9114583333333334,
+            "resolved": 0.915255541871921,
+            "nlpd": -1.8409523136516652
+          },
+          "nominal_analysis": {
+            "full": 0.854038382594417,
+            "resolved": 0.8524604885057472,
+            "nlpd": -1.8962285831806343
+          },
+          "outage_forecast": {
+            "full": 0.9448635057471266,
+            "resolved": 0.9484811165845648,
+            "nlpd": -1.8003072473665256
+          },
+          "outage_analysis": {
+            "full": 0.8956138250319284,
+            "resolved": 0.8986071200510857,
+            "nlpd": -2.086285456014266
+          }
+        },
+        "mean_nlpd": -1.905943400053273,
+        "eligible": true
+      },
+      {
+        "index": 4,
+        "candidate": [
+          0.005,
+          1.0,
+          0.85
+        ],
+        "groups": {
+          "nominal_forecast": {
+            "full": 0.8949610016420363,
+            "resolved": 0.8989121510673235,
+            "nlpd": -1.8738461410591332
+          },
+          "nominal_analysis": {
+            "full": 0.8456999178981937,
+            "resolved": 0.8441605090311988,
+            "nlpd": -1.9309375833540263
+          },
+          "outage_forecast": {
+            "full": 0.9088798234811166,
+            "resolved": 0.911843185550082,
+            "nlpd": -1.8181271643469092
+          },
+          "outage_analysis": {
+            "full": 0.8692528735632185,
+            "resolved": 0.8682950191570881,
+            "nlpd": -2.0776254867100863
+          }
+        },
+        "mean_nlpd": -1.9251340938675385,
+        "eligible": false
+      },
+      {
+        "index": 5,
+        "candidate": [
+          0.025,
+          1.0,
+          0.85
+        ],
+        "groups": {
+          "nominal_forecast": {
+            "full": 0.9735478243021346,
+            "resolved": 0.9756901683087029,
+            "nlpd": -1.7052222887710264
+          },
+          "nominal_analysis": {
+            "full": 0.8755516215106732,
+            "resolved": 0.8788356937602627,
+            "nlpd": -1.890260402005629
+          },
+          "outage_forecast": {
+            "full": 0.9887110016420363,
+            "resolved": 0.9904941502463055,
+            "nlpd": -1.6098302325109979
+          },
+          "outage_analysis": {
+            "full": 0.9128352490421456,
+            "resolved": 0.9190413473818646,
+            "nlpd": -2.058845285046205
+          }
+        },
+        "mean_nlpd": -1.8160395520834647,
+        "eligible": false
+      }
+    ],
+    "source_sha256": "b4995d0180ec15f06878e17527fd3e08a8f504bbc059ee025caffad11a9a82c0",
+    "source_revision": "4ca64e37d8534c9ba51948d0728ad43786335dc1",
+    "physics": {
+      "dt": 1.0,
+      "nu": 1e-05,
+      "sign": 1.0,
+      "force": 0.1
+    },
+    "seed": 20261218,
+    "noise_std": 0.03481694666873614,
+    "training_scale": 0.23211297779157425,
+    "cap": {
+      "records": [
+        {
+          "step": 0,
+          "kind": "truth",
+          "max_relative": 6.522873461654078e-07
+        },
+        {
+          "step": 0,
+          "kind": "cloud",
+          "max_relative": 1.5777354004676682e-05
+        },
+        {
+          "step": 5,
+          "kind": "truth",
+          "max_relative": 3.413668493776721e-06
+        },
+        {
+          "step": 5,
+          "kind": "cloud",
+          "max_relative": 9.274743094397777e-06
+        },
+        {
+          "step": 10,
+          "kind": "truth",
+          "max_relative": 3.2576786680780844e-06
+        },
+        {
+          "step": 10,
+          "kind": "cloud",
+          "max_relative": 9.13791570063454e-06
+        },
+        {
+          "step": 18,
+          "kind": "truth",
+          "max_relative": 2.5799272066223105e-05
+        },
+        {
+          "step": 18,
+          "kind": "cloud",
+          "max_relative": 2.7747463397446772e-05
+        }
+      ],
+      "max_relative": 2.7747463397446772e-05,
+      "passed": true
+    },
+    "rule": "minimum equally weighted late-time full NLPD across nominal/outage forecast/analysis among coverage-eligible candidates; fallback minimum NLPD"
+  },
+  "sha256": "274aa4112e756ec94f9feb0322045d518011a15c492e0b9847f6b041fa610247"
+}

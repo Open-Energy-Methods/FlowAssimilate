@@ -1,0 +1,3376 @@
+{
+  "scope": "Compact archival transcription of machine-readable GATE, AGG, PAIR, and AUDIT lines emitted by completed GitHub Actions aggregate job. Not raw artifact, no rerun, not independently reconstructed.",
+  "source": {
+    "run_id": 50274165565,
+    "job_id": 155068913243,
+    "head": "4f9b6d187038a40af93b8f152dbc95fc386714d5",
+    "date": "2026-12-18",
+    "artifact_id": 17217740294,
+    "link": "https://github.com/Open-Energy-Methods/FlowAssimilate/actions/runs/50274165565/job/155068913243"
+  },
+  "gate": {
+    "validation_guardrail": true,
+    "test_late_coverage": true,
+    "nominal_forecast_nlpd_improves": true,
+    "nominal_forecast_nlpd_ci_below_zero": true,
+    "passed": true
+  },
+  "audit": {
+    "audit": "PASS",
+    "lock_sha256": "274aa4112e756ec94f9feb0322045d518011a15c492e0b9847f6b041fa610247",
+    "validation_records": 5256,
+    "test_records": 30144,
+    "summaries": 1256,
+    "aggregate_rows": 64,
+    "paired": 144,
+    "selection": [
+      0.001,
+      1,
+      1
+    ],
+    "gate": {
+      "validation_guardrail": true,
+      "test_late_coverage": true,
+      "nominal_forecast_nlpd_improves": true,
+      "nominal_forecast_nlpd_ci_below_zero": true,
+      "passed": true
+    },
+    "limitations": "Independent arithmetic, split and bookkeeping audit only; not independent physics or external custody."
+  },
+  "aggregates": [
+    {
+      "budget": 8,
+      "scenario": "nominal",
+      "phase": "forecast",
+      "model": "frozen",
+      "full_rmse": 0.06342504104195702,
+      "full_nlpd": -1.389606614030117,
+      "full_coverage90": 0.9716241839477725,
+      "resolved_coverage90": 0.9735263056835639,
+      "full_width90": 0.281751672251801
+    },
+    {
+      "budget": 8,
+      "scenario": "nominal",
+      "phase": "forecast",
+      "model": "selected",
+      "full_rmse": 0.058839248071913354,
+      "full_nlpd": -1.550815929711866,
+      "full_coverage90": 0.871177755376344,
+      "resolved_coverage90": 0.8724318356374807,
+      "full_width90": 0.16899240040902855
+    },
+    {
+      "budget": 8,
+      "scenario": "nominal",
+      "phase": "forecast",
+      "model": "enkf",
+      "full_rmse": 0.0658924523632709,
+      "full_nlpd": -1.244321862197075,
+      "full_coverage90": 0.7633988575268816,
+      "resolved_coverage90": 0.7547223022273425,
+      "full_width90": 0.14262647212038906
+    },
+    {
+      "budget": 8,
+      "scenario": "nominal",
+      "phase": "forecast",
+      "model": "open_loop",
+      "full_rmse": 0.10078905184261511,
+      "full_nlpd": -0.860301921984774,
+      "full_coverage90": 0.9947316628264208,
+      "resolved_coverage90": 0.9950796850998463,
+      "full_width90": 0.6141076130142082
+    },
+    {
+      "budget": 8,
+      "scenario": "nominal",
+      "phase": "analysis",
+      "model": "frozen",
+      "full_rmse": 0.058885892166200014,
+      "full_nlpd": -1.5426941723953387,
+      "full_coverage90": 0.9237951228878648,
+      "resolved_coverage90": 0.9280373943932411,
+      "full_width90": 0.20477750426730737
+    },
+    {
+      "budget": 8,
+      "scenario": "nominal",
+      "phase": "analysis",
+      "model": "selected",
+      "full_rmse": 0.05341970342313185,
+      "full_nlpd": -1.644128980382762,
+      "full_coverage90": 0.8666234639016897,
+      "resolved_coverage90": 0.8682495679723502,
+      "full_width90": 0.15129419831343588
+    },
+    {
+      "budget": 8,
+      "scenario": "nominal",
+      "phase": "analysis",
+      "model": "enkf",
+      "full_rmse": 0.062263118808012,
+      "full_nlpd": -1.2275953226535525,
+      "full_coverage90": 0.7405313940092165,
+      "resolved_coverage90": 0.7286326324884792,
+      "full_width90": 0.12569682507709423
+    },
+    {
+      "budget": 8,
+      "scenario": "nominal",
+      "phase": "analysis",
+      "model": "snapshot",
+      "full_rmse": 0.12414772095781468,
+      "full_nlpd": -0.7386632637136222,
+      "full_coverage90": 0.8491563460061444,
+      "resolved_coverage90": 0.8492163498463902,
+      "full_width90": 0.35704850355116163
+    },
+    {
+      "budget": 8,
+      "scenario": "outage",
+      "phase": "forecast",
+      "model": "frozen",
+      "full_rmse": 0.06638143402554773,
+      "full_nlpd": -1.2700238485089625,
+      "full_coverage90": 0.9865411386328725,
+      "resolved_coverage90": 0.9876992127496161,
+      "full_width90": 0.37258608984299446
+    },
+    {
+      "budget": 8,
+      "scenario": "outage",
+      "phase": "forecast",
+      "model": "selected",
+      "full_rmse": 0.06551382920000232,
+      "full_nlpd": -1.485066717283031,
+      "full_coverage90": 0.8794162826420889,
+      "resolved_coverage90": 0.8815524193548389,
+      "full_width90": 0.19828580627894352
+    },
+    {
+      "budget": 8,
+      "scenario": "outage",
+      "phase": "forecast",
+      "model": "enkf",
+      "full_rmse": 0.07095716800556703,
+      "full_nlpd": -1.2624279121073354,
+      "full_coverage90": 0.7826360887096774,
+      "resolved_coverage90": 0.7770437307987711,
+      "full_width90": 0.16729148913310435
+    },
+    {
+      "budget": 8,
+      "scenario": "outage",
+      "phase": "forecast",
+      "model": "open_loop",
+      "full_rmse": 0.10078905184261511,
+      "full_nlpd": -0.860301921984774,
+      "full_coverage90": 0.9947316628264208,
+      "resolved_coverage90": 0.9950796850998463,
+      "full_width90": 0.6141076130142082
+    },
+    {
+      "budget": 8,
+      "scenario": "outage",
+      "phase": "analysis",
+      "model": "frozen",
+      "full_rmse": 0.05455152245839473,
+      "full_nlpd": -1.6185744322579023,
+      "full_coverage90": 0.950828853046595,
+      "resolved_coverage90": 0.9540677270011947,
+      "full_width90": 0.23164808575609722
+    },
+    {
+      "budget": 8,
+      "scenario": "outage",
+      "phase": "analysis",
+      "model": "selected",
+      "full_rmse": 0.05501057150971797,
+      "full_nlpd": -1.719016940851571,
+      "full_coverage90": 0.8847352897252092,
+      "resolved_coverage90": 0.8860700418160095,
+      "full_width90": 0.16484356521324967
+    },
+    {
+      "budget": 8,
+      "scenario": "outage",
+      "phase": "analysis",
+      "model": "enkf",
+      "full_rmse": 0.0642969519304311,
+      "full_nlpd": -1.3841016700169704,
+      "full_coverage90": 0.7663250448028673,
+      "resolved_coverage90": 0.7579338410991637,
+      "full_width90": 0.13831986271614857
+    },
+    {
+      "budget": 8,
+      "scenario": "outage",
+      "phase": "analysis",
+      "model": "snapshot",
+      "full_rmse": 0.11413047664417393,
+      "full_nlpd": -0.8524541128724685,
+      "full_coverage90": 0.8554360812425328,
+      "resolved_coverage90": 0.8557441009557945,
+      "full_width90": 0.33664010492483065
+    },
+    {
+      "budget": 8,
+      "scenario": "known_noise",
+      "phase": "forecast",
+      "model": "frozen",
+      "full_rmse": 0.06789461910253498,
+      "full_nlpd": -1.3178633570659695,
+      "full_coverage90": 0.9720502112135178,
+      "resolved_coverage90": 0.9741503456221198,
+      "full_width90": 0.30365780947926746
+    },
+    {
+      "budget": 8,
+      "scenario": "known_noise",
+      "phase": "forecast",
+      "model": "selected",
+      "full_rmse": 0.06322926102591543,
+      "full_nlpd": -1.4853347375334096,
+      "full_coverage90": 0.8771721390168971,
+      "resolved_coverage90": 0.8786422331029184,
+      "full_width90": 0.18628888509034977
+    },
+    {
+      "budget": 8,
+      "scenario": "known_noise",
+      "phase": "forecast",
+      "model": "enkf",
+      "full_rmse": 0.06916744272532427,
+      "full_nlpd": -1.2625906242650948,
+      "full_coverage90": 0.7857862903225806,
+      "resolved_coverage90": 0.7802539362519201,
+      "full_width90": 0.16158891003014053
+    },
+    {
+      "budget": 8,
+      "scenario": "known_noise",
+      "phase": "forecast",
+      "model": "open_loop",
+      "full_rmse": 0.10078905184261511,
+      "full_nlpd": -0.860301921984774,
+      "full_coverage90": 0.9947316628264208,
+      "resolved_coverage90": 0.9950796850998463,
+      "full_width90": 0.6141076130142082
+    },
+    {
+      "budget": 8,
+      "scenario": "known_noise",
+      "phase": "analysis",
+      "model": "frozen",
+      "full_rmse": 0.06330389774440791,
+      "full_nlpd": -1.449629423240257,
+      "full_coverage90": 0.9369479646697387,
+      "resolved_coverage90": 0.9406622023809524,
+      "full_width90": 0.2332370047435743
+    },
+    {
+      "budget": 8,
+      "scenario": "known_noise",
+      "phase": "analysis",
+      "model": "selected",
+      "full_rmse": 0.057866727539618794,
+      "full_nlpd": -1.5686540885714422,
+      "full_coverage90": 0.8741719470046082,
+      "resolved_coverage90": 0.8759060579877112,
+      "full_width90": 0.16866016604993753
+    },
+    {
+      "budget": 8,
+      "scenario": "known_noise",
+      "phase": "analysis",
+      "model": "enkf",
+      "full_rmse": 0.06485390230393545,
+      "full_nlpd": -1.2950183093994165,
+      "full_coverage90": 0.7731554819508449,
+      "resolved_coverage90": 0.7656370007680491,
+      "full_width90": 0.14540190441639814
+    },
+    {
+      "budget": 8,
+      "scenario": "known_noise",
+      "phase": "analysis",
+      "model": "snapshot",
+      "full_rmse": 0.13547441621550413,
+      "full_nlpd": -0.6380796053816783,
+      "full_coverage90": 0.8519525249615975,
+      "resolved_coverage90": 0.8522045410906297,
+      "full_width90": 0.39557604153262654
+    },
+    {
+      "budget": 8,
+      "scenario": "unknown_noise",
+      "phase": "forecast",
+      "model": "frozen",
+      "full_rmse": 0.07572316445727267,
+      "full_nlpd": -1.2684223599818119,
+      "full_coverage90": 0.9384420602918585,
+      "resolved_coverage90": 0.9402061731950845,
+      "full_width90": 0.2821449475887502
+    },
+    {
+      "budget": 8,
+      "scenario": "unknown_noise",
+      "phase": "forecast",
+      "model": "selected",
+      "full_rmse": 0.06631083052120444,
+      "full_nlpd": -1.3644584339633932,
+      "full_coverage90": 0.8188784082181259,
+      "resolved_coverage90": 0.8171862999231951,
+      "full_width90": 0.16928179756630257
+    },
+    {
+      "budget": 8,
+      "scenario": "unknown_noise",
+      "phase": "forecast",
+      "model": "enkf",
+      "full_rmse": 0.07422100449405018,
+      "full_nlpd": -0.9594073255341784,
+      "full_coverage90": 0.7061011904761906,
+      "resolved_coverage90": 0.6929543490783411,
+      "full_width90": 0.14296076349169903
+    },
+    {
+      "budget": 8,
+      "scenario": "unknown_noise",
+      "phase": "forecast",
+      "model": "open_loop",
+      "full_rmse": 0.10078905184261511,
+      "full_nlpd": -0.860301921984774,
+      "full_coverage90": 0.9947316628264208,
+      "resolved_coverage90": 0.9950796850998463,
+      "full_width90": 0.6141076130142082
+    },
+    {
+      "budget": 8,
+      "scenario": "unknown_noise",
+      "phase": "analysis",
+      "model": "frozen",
+      "full_rmse": 0.07169604551108032,
+      "full_nlpd": -1.2888935219332527,
+      "full_coverage90": 0.8464141705069125,
+      "resolved_coverage90": 0.8471822196620583,
+      "full_width90": 0.2051346629917216
+    },
+    {
+      "budget": 8,
+      "scenario": "unknown_noise",
+      "phase": "analysis",
+      "model": "selected",
+      "full_rmse": 0.06117512411898073,
+      "full_nlpd": -1.4178065746716884,
+      "full_coverage90": 0.8030373943932413,
+      "resolved_coverage90": 0.7990111367127496,
+      "full_width90": 0.15147008265795317
+    },
+    {
+      "budget": 8,
+      "scenario": "unknown_noise",
+      "phase": "analysis",
+      "model": "enkf",
+      "full_rmse": 0.07121583253511315,
+      "full_nlpd": -0.855271491936652,
+      "full_coverage90": 0.6723790322580645,
+      "resolved_coverage90": 0.6540658602150538,
+      "full_width90": 0.12589198434627488
+    },
+    {
+      "budget": 8,
+      "scenario": "unknown_noise",
+      "phase": "analysis",
+      "model": "snapshot",
+      "full_rmse": 0.13694305581331487,
+      "full_nlpd": -0.5296301485772517,
+      "full_coverage90": 0.7958969374039938,
+      "resolved_coverage90": 0.7945648521505376,
+      "full_width90": 0.35704850355116163
+    },
+    {
+      "budget": 24,
+      "scenario": "nominal",
+      "phase": "forecast",
+      "model": "frozen",
+      "full_rmse": 0.04858474562984699,
+      "full_nlpd": -1.616628962987873,
+      "full_coverage90": 0.9797054597701149,
+      "resolved_coverage90": 0.9822326559934318,
+      "full_width90": 0.23595104402958222
+    },
+    {
+      "budget": 24,
+      "scenario": "nominal",
+      "phase": "forecast",
+      "model": "selected",
+      "full_rmse": 0.04589506232115883,
+      "full_nlpd": -1.8236752132118028,
+      "full_coverage90": 0.8711065784072249,
+      "resolved_coverage90": 0.8763598111658458,
+      "full_width90": 0.13177676739656385
+    },
+    {
+      "budget": 24,
+      "scenario": "nominal",
+      "phase": "forecast",
+      "model": "enkf",
+      "full_rmse": 0.05496884504328984,
+      "full_nlpd": -1.3319661260315692,
+      "full_coverage90": 0.7210013854679803,
+      "resolved_coverage90": 0.7022334256978654,
+      "full_width90": 0.10759025428702758
+    },
+    {
+      "budget": 24,
+      "scenario": "nominal",
+      "phase": "forecast",
+      "model": "open_loop",
+      "full_rmse": 0.08491078516341503,
+      "full_nlpd": -1.0061626097351124,
+      "full_coverage90": 0.9984798337438422,
+      "resolved_coverage90": 0.9988775143678161,
+      "full_width90": 0.5724260759939739
+    },
+    {
+      "budget": 24,
+      "scenario": "nominal",
+      "phase": "analysis",
+      "model": "frozen",
+      "full_rmse": 0.04393156989956385,
+      "full_nlpd": -1.8386815805427343,
+      "full_coverage90": 0.8952560550082103,
+      "resolved_coverage90": 0.9028184010673236,
+      "full_width90": 0.13822142401192639
+    },
+    {
+      "budget": 24,
+      "scenario": "nominal",
+      "phase": "analysis",
+      "model": "selected",
+      "full_rmse": 0.040153518763131855,
+      "full_nlpd": -1.9290165526845227,
+      "full_coverage90": 0.8626013444170771,
+      "resolved_coverage90": 0.8686499384236454,
+      "full_width90": 0.11384026253637809
+    },
+    {
+      "budget": 24,
+      "scenario": "nominal",
+      "phase": "analysis",
+      "model": "enkf",
+      "full_rmse": 0.051755647618931845,
+      "full_nlpd": -1.17815884340829,
+      "full_coverage90": 0.6823173234811165,
+      "resolved_coverage90": 0.6487838669950738,
+      "full_width90": 0.09000775978270774
+    },
+    {
+      "budget": 24,
+      "scenario": "nominal",
+      "phase": "analysis",
+      "model": "snapshot",
+      "full_rmse": 0.06717499018671663,
+      "full_nlpd": -1.3646694582238466,
+      "full_coverage90": 0.8584834256978654,
+      "resolved_coverage90": 0.8571428571428571,
+      "full_width90": 0.1934661518241401
+    },
+    {
+      "budget": 24,
+      "scenario": "outage",
+      "phase": "forecast",
+      "model": "frozen",
+      "full_rmse": 0.05199858863250254,
+      "full_nlpd": -1.472405031183358,
+      "full_coverage90": 0.9914691091954021,
+      "resolved_coverage90": 0.9929187192118226,
+      "full_width90": 0.3248512350068051
+    },
+    {
+      "budget": 24,
+      "scenario": "outage",
+      "phase": "forecast",
+      "model": "selected",
+      "full_rmse": 0.05371426476378267,
+      "full_nlpd": -1.7297476649784882,
+      "full_coverage90": 0.8736530172413793,
+      "resolved_coverage90": 0.8779761904761904,
+      "full_width90": 0.1572472075251886
+    },
+    {
+      "budget": 24,
+      "scenario": "outage",
+      "phase": "forecast",
+      "model": "enkf",
+      "full_rmse": 0.061882773892698,
+      "full_nlpd": -1.3066990492691657,
+      "full_coverage90": 0.7310203715106732,
+      "resolved_coverage90": 0.7175569581280788,
+      "full_width90": 0.12705080711260203
+    },
+    {
+      "budget": 24,
+      "scenario": "outage",
+      "phase": "forecast",
+      "model": "open_loop",
+      "full_rmse": 0.08491078516341503,
+      "full_nlpd": -1.0061626097351124,
+      "full_coverage90": 0.9984798337438422,
+      "resolved_coverage90": 0.9988775143678161,
+      "full_width90": 0.5724260759939739
+    },
+    {
+      "budget": 24,
+      "scenario": "outage",
+      "phase": "analysis",
+      "model": "frozen",
+      "full_rmse": 0.04070549566722983,
+      "full_nlpd": -1.9634378140451936,
+      "full_coverage90": 0.927731880587484,
+      "resolved_coverage90": 0.9361230842911877,
+      "full_width90": 0.14986378649675017
+    },
+    {
+      "budget": 24,
+      "scenario": "outage",
+      "phase": "analysis",
+      "model": "selected",
+      "full_rmse": 0.04086212385015985,
+      "full_nlpd": -2.039589857374681,
+      "full_coverage90": 0.878552043422733,
+      "resolved_coverage90": 0.8844189016602809,
+      "full_width90": 0.12017166070950665
+    },
+    {
+      "budget": 24,
+      "scenario": "outage",
+      "phase": "analysis",
+      "model": "enkf",
+      "full_rmse": 0.054678298519710435,
+      "full_nlpd": -1.2928918323663334,
+      "full_coverage90": 0.694683908045977,
+      "resolved_coverage90": 0.6662076947637293,
+      "full_width90": 0.09370432662597676
+    },
+    {
+      "budget": 24,
+      "scenario": "outage",
+      "phase": "analysis",
+      "model": "snapshot",
+      "full_rmse": 0.06299320977587095,
+      "full_nlpd": -1.461554959070804,
+      "full_coverage90": 0.8621388090676884,
+      "resolved_coverage90": 0.8598339719029373,
+      "full_width90": 0.18386390041675563
+    },
+    {
+      "budget": 24,
+      "scenario": "known_noise",
+      "phase": "forecast",
+      "model": "frozen",
+      "full_rmse": 0.054145857231963405,
+      "full_nlpd": -1.5388107376541245,
+      "full_coverage90": 0.977056393678161,
+      "resolved_coverage90": 0.9791987376847291,
+      "full_width90": 0.25218446200018113
+    },
+    {
+      "budget": 24,
+      "scenario": "known_noise",
+      "phase": "forecast",
+      "model": "selected",
+      "full_rmse": 0.050906480439050016,
+      "full_nlpd": -1.7408505155942946,
+      "full_coverage90": 0.8715106732348112,
+      "resolved_coverage90": 0.8757825328407224,
+      "full_width90": 0.14631611115844656
+    },
+    {
+      "budget": 24,
+      "scenario": "known_noise",
+      "phase": "forecast",
+      "model": "enkf",
+      "full_rmse": 0.058258097444757066,
+      "full_nlpd": -1.3707931483239986,
+      "full_coverage90": 0.7405582922824302,
+      "resolved_coverage90": 0.7275502873563218,
+      "full_width90": 0.12217049921938217
+    },
+    {
+      "budget": 24,
+      "scenario": "known_noise",
+      "phase": "forecast",
+      "model": "open_loop",
+      "full_rmse": 0.08491078516341503,
+      "full_nlpd": -1.0061626097351124,
+      "full_coverage90": 0.9984798337438422,
+      "resolved_coverage90": 0.9988775143678161,
+      "full_width90": 0.5724260759939739
+    },
+    {
+      "budget": 24,
+      "scenario": "known_noise",
+      "phase": "analysis",
+      "model": "frozen",
+      "full_rmse": 0.04984395396737415,
+      "full_nlpd": -1.716816314964868,
+      "full_coverage90": 0.9113364634646962,
+      "resolved_coverage90": 0.9170451046798029,
+      "full_width90": 0.16491721967343062
+    },
+    {
+      "budget": 24,
+      "scenario": "known_noise",
+      "phase": "analysis",
+      "model": "selected",
+      "full_rmse": 0.04546282532349821,
+      "full_nlpd": -1.8289707467464549,
+      "full_coverage90": 0.8668603756157635,
+      "resolved_coverage90": 0.8713246613300493,
+      "full_width90": 0.129908646544314
+    },
+    {
+      "budget": 24,
+      "scenario": "known_noise",
+      "phase": "analysis",
+      "model": "enkf",
+      "full_rmse": 0.05433154147742445,
+      "full_nlpd": -1.3502938688659505,
+      "full_coverage90": 0.7206165332512317,
+      "resolved_coverage90": 0.701412407635468,
+      "full_width90": 0.10664331181346569
+    },
+    {
+      "budget": 24,
+      "scenario": "known_noise",
+      "phase": "analysis",
+      "model": "snapshot",
+      "full_rmse": 0.0804958034282839,
+      "full_nlpd": -1.175081614538614,
+      "full_coverage90": 0.862813013136289,
+      "resolved_coverage90": 0.8622998768472906,
+      "full_width90": 0.23693850027689112
+    },
+    {
+      "budget": 24,
+      "scenario": "unknown_noise",
+      "phase": "forecast",
+      "model": "frozen",
+      "full_rmse": 0.058891678396011275,
+      "full_nlpd": -1.512886913247583,
+      "full_coverage90": 0.9558702791461412,
+      "resolved_coverage90": 0.9588400554187192,
+      "full_width90": 0.23609880662806174
+    },
+    {
+      "budget": 24,
+      "scenario": "unknown_noise",
+      "phase": "forecast",
+      "model": "selected",
+      "full_rmse": 0.052278497213370446,
+      "full_nlpd": -1.6378361398045136,
+      "full_coverage90": 0.8214670566502464,
+      "resolved_coverage90": 0.8189013752052544,
+      "full_width90": 0.13191714268271734
+    },
+    {
+      "budget": 24,
+      "scenario": "unknown_noise",
+      "phase": "forecast",
+      "model": "enkf",
+      "full_rmse": 0.06155886923303682,
+      "full_nlpd": -1.0364324136486778,
+      "full_coverage90": 0.6689437089490969,
+      "resolved_coverage90": 0.6444863505747126,
+      "full_width90": 0.10769369759444407
+    },
+    {
+      "budget": 24,
+      "scenario": "unknown_noise",
+      "phase": "forecast",
+      "model": "open_loop",
+      "full_rmse": 0.08491078516341503,
+      "full_nlpd": -1.0061626097351124,
+      "full_coverage90": 0.9984798337438422,
+      "resolved_coverage90": 0.9988775143678161,
+      "full_width90": 0.5724260759939739
+    },
+    {
+      "budget": 24,
+      "scenario": "unknown_noise",
+      "phase": "analysis",
+      "model": "frozen",
+      "full_rmse": 0.05540410934141018,
+      "full_nlpd": -1.4853762719924972,
+      "full_coverage90": 0.7965607040229884,
+      "resolved_coverage90": 0.7915961104269295,
+      "full_width90": 0.13833679084498082
+    },
+    {
+      "budget": 24,
+      "scenario": "unknown_noise",
+      "phase": "analysis",
+      "model": "selected",
+      "full_rmse": 0.04732860916666757,
+      "full_nlpd": -1.6681518758047449,
+      "full_coverage90": 0.7941233066502464,
+      "resolved_coverage90": 0.7864198481116585,
+      "full_width90": 0.1139077228072203
+    },
+    {
+      "budget": 24,
+      "scenario": "unknown_noise",
+      "phase": "analysis",
+      "model": "enkf",
+      "full_rmse": 0.0591045949126671,
+      "full_nlpd": -0.7241517514478529,
+      "full_coverage90": 0.6205421284893268,
+      "resolved_coverage90": 0.5786317220853858,
+      "full_width90": 0.09004411912994166
+    },
+    {
+      "budget": 24,
+      "scenario": "unknown_noise",
+      "phase": "analysis",
+      "model": "snapshot",
+      "full_rmse": 0.08275565185418893,
+      "full_nlpd": -0.9593855469704827,
+      "full_coverage90": 0.7556958128078817,
+      "resolved_coverage90": 0.7495766625615762,
+      "full_width90": 0.1934661518241401
+    }
+  ],
+  "logged_pairs": [
+    {
+      "budget": 8,
+      "scenario": "nominal",
+      "phase": "forecast",
+      "reference": "frozen",
+      "metric": "full_rmse",
+      "steps": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "difference": -0.004585792970043664,
+      "ci95": [
+        -0.005765533483631636,
+        -0.0034759665860022828
+      ]
+    },
+    {
+      "budget": 8,
+      "scenario": "nominal",
+      "phase": "forecast",
+      "reference": "frozen",
+      "metric": "full_nlpd",
+      "steps": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "difference": -0.16120931568174884,
+      "ci95": [
+        -0.21302001557287217,
+        -0.10774009486142684
+      ]
+    },
+    {
+      "budget": 8,
+      "scenario": "nominal",
+      "phase": "forecast",
+      "reference": "enkf",
+      "metric": "full_rmse",
+      "steps": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "difference": -0.00705320429135755,
+      "ci95": [
+        -0.008487198443990714,
+        -0.0057052973756966715
+      ]
+    },
+    {
+      "budget": 8,
+      "scenario": "nominal",
+      "phase": "forecast",
+      "reference": "enkf",
+      "metric": "full_nlpd",
+      "steps": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "difference": -0.3064940675147909,
+      "ci95": [
+        -0.37939477525767085,
+        -0.23610342247940527
+      ]
+    },
+    {
+      "budget": 8,
+      "scenario": "nominal",
+      "phase": "forecast",
+      "reference": "open_loop",
+      "metric": "full_rmse",
+      "steps": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "difference": -0.04194980377070176,
+      "ci95": [
+        -0.0524034201089379,
+        -0.03214851297232519
+      ]
+    },
+    {
+      "budget": 8,
+      "scenario": "nominal",
+      "phase": "forecast",
+      "reference": "open_loop",
+      "metric": "full_nlpd",
+      "steps": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "difference": -0.6905140077270918,
+      "ci95": [
+        -0.7743296634244009,
+        -0.6083102342019152
+      ]
+    },
+    {
+      "budget": 8,
+      "scenario": "nominal",
+      "phase": "analysis",
+      "reference": "frozen",
+      "metric": "full_rmse",
+      "steps": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "difference": -0.005466188743068164,
+      "ci95": [
+        -0.006544307140599891,
+        -0.004471367467188476
+      ]
+    },
+    {
+      "budget": 8,
+      "scenario": "nominal",
+      "phase": "analysis",
+      "reference": "frozen",
+      "metric": "full_nlpd",
+      "steps": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "difference": -0.10143480798742306,
+      "ci95": [
+        -0.1387240439769123,
+        -0.06055380320075409
+      ]
+    },
+    {
+      "budget": 8,
+      "scenario": "nominal",
+      "phase": "analysis",
+      "reference": "enkf",
+      "metric": "full_rmse",
+      "steps": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "difference": -0.00884341538488015,
+      "ci95": [
+        -0.010336390089796737,
+        -0.007481876745901954
+      ]
+    },
+    {
+      "budget": 8,
+      "scenario": "nominal",
+      "phase": "analysis",
+      "reference": "enkf",
+      "metric": "full_nlpd",
+      "steps": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "difference": -0.41653365772920936,
+      "ci95": [
+        -0.5115951753749545,
+        -0.3298425658892593
+      ]
+    },
+    {
+      "budget": 8,
+      "scenario": "nominal",
+      "phase": "analysis",
+      "reference": "snapshot",
+      "metric": "full_rmse",
+      "steps": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "difference": -0.07072801753468283,
+      "ci95": [
+        -0.07698101195366926,
+        -0.0652908801346755
+      ]
+    },
+    {
+      "budget": 8,
+      "scenario": "nominal",
+      "phase": "analysis",
+      "reference": "snapshot",
+      "metric": "full_nlpd",
+      "steps": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "difference": -0.9054657166691399,
+      "ci95": [
+        -0.9657788508875155,
+        -0.8539542237782503
+      ]
+    },
+    {
+      "budget": 8,
+      "scenario": "outage",
+      "phase": "forecast",
+      "reference": "frozen",
+      "metric": "full_rmse",
+      "steps": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "difference": -0.0008676048255454198,
+      "ci95": [
+        -0.00294441353784549,
+        0.0012737851974768885
+      ]
+    },
+    {
+      "budget": 8,
+      "scenario": "outage",
+      "phase": "forecast",
+      "reference": "frozen",
+      "metric": "full_nlpd",
+      "steps": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "difference": -0.2150428687740683,
+      "ci95": [
+        -0.2721025529360488,
+        -0.15511231327272262
+      ]
+    },
+    {
+      "budget": 8,
+      "scenario": "outage",
+      "phase": "forecast",
+      "reference": "enkf",
+      "metric": "full_rmse",
+      "steps": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "difference": -0.005443338805564721,
+      "ci95": [
+        -0.007393563522731594,
+        -0.0034585957222007953
+      ]
+    },
+    {
+      "budget": 8,
+      "scenario": "outage",
+      "phase": "forecast",
+      "reference": "enkf",
+      "metric": "full_nlpd",
+      "steps": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "difference": -0.22263880517569531,
+      "ci95": [
+        -0.2871131204565308,
+        -0.15960023969333248
+      ]
+    },
+    {
+      "budget": 8,
+      "scenario": "outage",
+      "phase": "forecast",
+      "reference": "open_loop",
+      "metric": "full_rmse",
+      "steps": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "difference": -0.035275222642612805,
+      "ci95": [
+        -0.045355035189554235,
+        -0.02585370959079974
+      ]
+    },
+    {
+      "budget": 8,
+      "scenario": "outage",
+      "phase": "forecast",
+      "reference": "open_loop",
+      "metric": "full_nlpd",
+      "steps": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "difference": -0.6247647952982567,
+      "ci95": [
+        -0.7050750830272792,
+        -0.5473328204286184
+      ]
+    },
+    {
+      "budget": 8,
+      "scenario": "outage",
+      "phase": "analysis",
+      "reference": "frozen",
+      "metric": "full_rmse",
+      "steps": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        17,
+        18,
+        19
+      ],
+      "difference": 0.00045904905132324557,
+      "ci95": [
+        -0.0012373348875831995,
+        0.0022543002791832315
+      ]
+    },
+    {
+      "budget": 8,
+      "scenario": "outage",
+      "phase": "analysis",
+      "reference": "frozen",
+      "metric": "full_nlpd",
+      "steps": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        17,
+        18,
+        19
+      ],
+      "difference": -0.10044250859366888,
+      "ci95": [
+        -0.13542409649711987,
+        -0.0633478838070291
+      ]
+    },
+    {
+      "budget": 8,
+      "scenario": "outage",
+      "phase": "analysis",
+      "reference": "enkf",
+      "metric": "full_rmse",
+      "steps": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        17,
+        18,
+        19
+      ],
+      "difference": -0.009286380420713124,
+      "ci95": [
+        -0.010860298055691464,
+        -0.007800629074661435
+      ]
+    },
+    {
+      "budget": 8,
+      "scenario": "outage",
+      "phase": "analysis",
+      "reference": "enkf",
+      "metric": "full_nlpd",
+      "steps": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        17,
+        18,
+        19
+      ],
+      "difference": -0.33491527083460065,
+      "ci95": [
+        -0.4042986683764092,
+        -0.2689819446079715
+      ]
+    },
+    {
+      "budget": 8,
+      "scenario": "outage",
+      "phase": "analysis",
+      "reference": "snapshot",
+      "metric": "full_rmse",
+      "steps": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        17,
+        18,
+        19
+      ],
+      "difference": -0.059119905134455975,
+      "ci95": [
+        -0.06521286569219441,
+        -0.05378719444464484
+      ]
+    },
+    {
+      "budget": 8,
+      "scenario": "outage",
+      "phase": "analysis",
+      "reference": "snapshot",
+      "metric": "full_nlpd",
+      "steps": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        17,
+        18,
+        19
+      ],
+      "difference": -0.8665628279791028,
+      "ci95": [
+        -0.9412423833946337,
+        -0.7975013889005912
+      ]
+    },
+    {
+      "budget": 8,
+      "scenario": "known_noise",
+      "phase": "forecast",
+      "reference": "frozen",
+      "metric": "full_rmse",
+      "steps": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "difference": -0.00466535807661957,
+      "ci95": [
+        -0.005938289824937992,
+        -0.0034754119842016103
+      ]
+    },
+    {
+      "budget": 8,
+      "scenario": "known_noise",
+      "phase": "forecast",
+      "reference": "frozen",
+      "metric": "full_nlpd",
+      "steps": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "difference": -0.16747138046744045,
+      "ci95": [
+        -0.21526702757228042,
+        -0.11556909866528124
+      ]
+    },
+    {
+      "budget": 8,
+      "scenario": "known_noise",
+      "phase": "forecast",
+      "reference": "enkf",
+      "metric": "full_rmse",
+      "steps": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "difference": -0.0059381816994088414,
+      "ci95": [
+        -0.007287449561643721,
+        -0.004612911010237896
+      ]
+    },
+    {
+      "budget": 8,
+      "scenario": "known_noise",
+      "phase": "forecast",
+      "reference": "enkf",
+      "metric": "full_nlpd",
+      "steps": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "difference": -0.22274411326831503,
+      "ci95": [
+        -0.2800794939577045,
+        -0.1689312893743113
+      ]
+    },
+    {
+      "budget": 8,
+      "scenario": "known_noise",
+      "phase": "forecast",
+      "reference": "open_loop",
+      "metric": "full_rmse",
+      "steps": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "difference": -0.0375597908166997,
+      "ci95": [
+        -0.04773180630438501,
+        -0.02814900076895415
+      ]
+    },
+    {
+      "budget": 8,
+      "scenario": "known_noise",
+      "phase": "forecast",
+      "reference": "open_loop",
+      "metric": "full_nlpd",
+      "steps": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "difference": -0.6250328155486358,
+      "ci95": [
+        -0.7010444942153572,
+        -0.5473880887049779
+      ]
+    },
+    {
+      "budget": 8,
+      "scenario": "known_noise",
+      "phase": "analysis",
+      "reference": "frozen",
+      "metric": "full_rmse",
+      "steps": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "difference": -0.005437170204789127,
+      "ci95": [
+        -0.006472201349803906,
+        -0.004430320692607142
+      ]
+    },
+    {
+      "budget": 8,
+      "scenario": "known_noise",
+      "phase": "analysis",
+      "reference": "frozen",
+      "metric": "full_nlpd",
+      "steps": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "difference": -0.11902466533118533,
+      "ci95": [
+        -0.15562027976310536,
+        -0.07760085251057662
+      ]
+    },
+    {
+      "budget": 8,
+      "scenario": "known_noise",
+      "phase": "analysis",
+      "reference": "enkf",
+      "metric": "full_rmse",
+      "steps": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "difference": -0.00698717476431666,
+      "ci95": [
+        -0.008346219942599362,
+        -0.005686017253801603
+      ]
+    },
+    {
+      "budget": 8,
+      "scenario": "known_noise",
+      "phase": "analysis",
+      "reference": "enkf",
+      "metric": "full_nlpd",
+      "steps": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "difference": -0.2736357791720254,
+      "ci95": [
+        -0.3382792971371974,
+        -0.21353980305923664
+      ]
+    },
+    {
+      "budget": 8,
+      "scenario": "known_noise",
+      "phase": "analysis",
+      "reference": "snapshot",
+      "metric": "full_rmse",
+      "steps": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "difference": -0.07760768867588531,
+      "ci95": [
+        -0.08419928279981378,
+        -0.07218983228290599
+      ]
+    },
+    {
+      "budget": 8,
+      "scenario": "known_noise",
+      "phase": "analysis",
+      "reference": "snapshot",
+      "metric": "full_nlpd",
+      "steps": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "difference": -0.9305744831897638,
+      "ci95": [
+        -0.9935112506874033,
+        -0.8770475233376445
+      ]
+    },
+    {
+      "budget": 8,
+      "scenario": "unknown_noise",
+      "phase": "forecast",
+      "reference": "frozen",
+      "metric": "full_rmse",
+      "steps": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "difference": -0.00941233393606824,
+      "ci95": [
+        -0.010855187300670876,
+        -0.008031774077928803
+      ]
+    },
+    {
+      "budget": 8,
+      "scenario": "unknown_noise",
+      "phase": "forecast",
+      "reference": "frozen",
+      "metric": "full_nlpd",
+      "steps": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "difference": -0.09603607398158116,
+      "ci95": [
+        -0.148476339093735,
+        -0.038633918695294554
+      ]
+    },
+    {
+      "budget": 8,
+      "scenario": "unknown_noise",
+      "phase": "forecast",
+      "reference": "enkf",
+      "metric": "full_rmse",
+      "steps": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "difference": -0.00791017397284576,
+      "ci95": [
+        -0.009533198904770855,
+        -0.006280890800754585
+      ]
+    },
+    {
+      "budget": 8,
+      "scenario": "unknown_noise",
+      "phase": "forecast",
+      "reference": "enkf",
+      "metric": "full_nlpd",
+      "steps": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "difference": -0.40505110842921477,
+      "ci95": [
+        -0.4917894024836918,
+        -0.32557452248861335
+      ]
+    },
+    {
+      "budget": 8,
+      "scenario": "unknown_noise",
+      "phase": "forecast",
+      "reference": "open_loop",
+      "metric": "full_rmse",
+      "steps": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "difference": -0.034478221321410686,
+      "ci95": [
+        -0.044688147455153725,
+        -0.024950249566923516
+      ]
+    },
+    {
+      "budget": 8,
+      "scenario": "unknown_noise",
+      "phase": "forecast",
+      "reference": "open_loop",
+      "metric": "full_nlpd",
+      "steps": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "difference": -0.5041565119786191,
+      "ci95": [
+        -0.5916872978549063,
+        -0.42054194793749455
+      ]
+    },
+    {
+      "budget": 8,
+      "scenario": "unknown_noise",
+      "phase": "analysis",
+      "reference": "frozen",
+      "metric": "full_rmse",
+      "steps": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "difference": -0.010520921392099583,
+      "ci95": [
+        -0.011893003479236762,
+        -0.0092399342051359
+      ]
+    },
+    {
+      "budget": 8,
+      "scenario": "unknown_noise",
+      "phase": "analysis",
+      "reference": "frozen",
+      "metric": "full_nlpd",
+      "steps": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "difference": -0.1289130527384356,
+      "ci95": [
+        -0.16979981017604936,
+        -0.08652185825143525
+      ]
+    },
+    {
+      "budget": 8,
+      "scenario": "unknown_noise",
+      "phase": "analysis",
+      "reference": "enkf",
+      "metric": "full_rmse",
+      "steps": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "difference": -0.010040708416132428,
+      "ci95": [
+        -0.011831118699153665,
+        -0.008447562579489726
+      ]
+    },
+    {
+      "budget": 8,
+      "scenario": "unknown_noise",
+      "phase": "analysis",
+      "reference": "enkf",
+      "metric": "full_nlpd",
+      "steps": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "difference": -0.5625350827350364,
+      "ci95": [
+        -0.6724409362350177,
+        -0.46245928004114917
+      ]
+    },
+    {
+      "budget": 8,
+      "scenario": "unknown_noise",
+      "phase": "analysis",
+      "reference": "snapshot",
+      "metric": "full_rmse",
+      "steps": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "difference": -0.07576793169433411,
+      "ci95": [
+        -0.0823224764221636,
+        -0.07009425086431358
+      ]
+    },
+    {
+      "budget": 8,
+      "scenario": "unknown_noise",
+      "phase": "analysis",
+      "reference": "snapshot",
+      "metric": "full_nlpd",
+      "steps": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "difference": -0.8881764260944367,
+      "ci95": [
+        -0.9636711623609864,
+        -0.8209058521109572
+      ]
+    },
+    {
+      "budget": 24,
+      "scenario": "nominal",
+      "phase": "forecast",
+      "reference": "frozen",
+      "metric": "full_rmse",
+      "steps": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "difference": -0.0026896833086881553,
+      "ci95": [
+        -0.0031808000945262762,
+        -0.002213145654957701
+      ]
+    },
+    {
+      "budget": 24,
+      "scenario": "nominal",
+      "phase": "forecast",
+      "reference": "frozen",
+      "metric": "full_nlpd",
+      "steps": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "difference": -0.20704625022392986,
+      "ci95": [
+        -0.26472172852562104,
+        -0.15076835956784834
+      ]
+    },
+    {
+      "budget": 24,
+      "scenario": "nominal",
+      "phase": "forecast",
+      "reference": "enkf",
+      "metric": "full_rmse",
+      "steps": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "difference": -0.009073782722131017,
+      "ci95": [
+        -0.010607097390998169,
+        -0.007587073955674671
+      ]
+    },
+    {
+      "budget": 24,
+      "scenario": "nominal",
+      "phase": "forecast",
+      "reference": "enkf",
+      "metric": "full_nlpd",
+      "steps": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "difference": -0.4917090871802337,
+      "ci95": [
+        -0.5955144119024396,
+        -0.3938736598839426
+      ]
+    },
+    {
+      "budget": 24,
+      "scenario": "nominal",
+      "phase": "forecast",
+      "reference": "open_loop",
+      "metric": "full_rmse",
+      "steps": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "difference": -0.039015722842256205,
+      "ci95": [
+        -0.04727886328012751,
+        -0.03146610061595998
+      ]
+    },
+    {
+      "budget": 24,
+      "scenario": "nominal",
+      "phase": "forecast",
+      "reference": "open_loop",
+      "metric": "full_nlpd",
+      "steps": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "difference": -0.8175126034766903,
+      "ci95": [
+        -0.9096499537844382,
+        -0.7295497635237397
+      ]
+    },
+    {
+      "budget": 24,
+      "scenario": "nominal",
+      "phase": "analysis",
+      "reference": "frozen",
+      "metric": "full_rmse",
+      "steps": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "difference": -0.0037780511364319987,
+      "ci95": [
+        -0.004158328891378567,
+        -0.0033955144499367203
+      ]
+    },
+    {
+      "budget": 24,
+      "scenario": "nominal",
+      "phase": "analysis",
+      "reference": "frozen",
+      "metric": "full_nlpd",
+      "steps": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "difference": -0.09033497214178793,
+      "ci95": [
+        -0.11811471679186729,
+        -0.0632316262455078
+      ]
+    },
+    {
+      "budget": 24,
+      "scenario": "nominal",
+      "phase": "analysis",
+      "reference": "enkf",
+      "metric": "full_rmse",
+      "steps": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "difference": -0.01160212885579999,
+      "ci95": [
+        -0.013217105736481266,
+        -0.01006442487339291
+      ]
+    },
+    {
+      "budget": 24,
+      "scenario": "nominal",
+      "phase": "analysis",
+      "reference": "enkf",
+      "metric": "full_nlpd",
+      "steps": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "difference": -0.7508577092762326,
+      "ci95": [
+        -0.8935189434899568,
+        -0.6142822485193178
+      ]
+    },
+    {
+      "budget": 24,
+      "scenario": "nominal",
+      "phase": "analysis",
+      "reference": "snapshot",
+      "metric": "full_rmse",
+      "steps": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "difference": -0.027021471423584766,
+      "ci95": [
+        -0.028917962095875046,
+        -0.0253930534213531
+      ]
+    },
+    {
+      "budget": 24,
+      "scenario": "nominal",
+      "phase": "analysis",
+      "reference": "snapshot",
+      "metric": "full_nlpd",
+      "steps": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "difference": -0.5643470944606761,
+      "ci95": [
+        -0.6027983343851172,
+        -0.5270292124190875
+      ]
+    },
+    {
+      "budget": 24,
+      "scenario": "outage",
+      "phase": "forecast",
+      "reference": "frozen",
+      "metric": "full_rmse",
+      "steps": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "difference": 0.0017156761312801206,
+      "ci95": [
+        0.0006074489676566854,
+        0.0028686427952230335
+      ]
+    },
+    {
+      "budget": 24,
+      "scenario": "outage",
+      "phase": "forecast",
+      "reference": "frozen",
+      "metric": "full_nlpd",
+      "steps": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "difference": -0.25734263379513056,
+      "ci95": [
+        -0.324477719995091,
+        -0.1903289606570616
+      ]
+    },
+    {
+      "budget": 24,
+      "scenario": "outage",
+      "phase": "forecast",
+      "reference": "enkf",
+      "metric": "full_rmse",
+      "steps": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "difference": -0.008168509128915325,
+      "ci95": [
+        -0.0095452311267192,
+        -0.006737188997231404
+      ]
+    },
+    {
+      "budget": 24,
+      "scenario": "outage",
+      "phase": "forecast",
+      "reference": "enkf",
+      "metric": "full_nlpd",
+      "steps": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "difference": -0.42304861570932273,
+      "ci95": [
+        -0.5113646229125389,
+        -0.33567827273582196
+      ]
+    },
+    {
+      "budget": 24,
+      "scenario": "outage",
+      "phase": "forecast",
+      "reference": "open_loop",
+      "metric": "full_rmse",
+      "steps": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "difference": -0.03119652039963237,
+      "ci95": [
+        -0.03953951391286408,
+        -0.023424938355405264
+      ]
+    },
+    {
+      "budget": 24,
+      "scenario": "outage",
+      "phase": "forecast",
+      "reference": "open_loop",
+      "metric": "full_nlpd",
+      "steps": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "difference": -0.723585055243376,
+      "ci95": [
+        -0.8135392641717586,
+        -0.6330651303630958
+      ]
+    },
+    {
+      "budget": 24,
+      "scenario": "outage",
+      "phase": "analysis",
+      "reference": "frozen",
+      "metric": "full_rmse",
+      "steps": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        17,
+        18,
+        19
+      ],
+      "difference": 0.00015662818293002553,
+      "ci95": [
+        -0.0006642798688556959,
+        0.0010228159214800592
+      ]
+    },
+    {
+      "budget": 24,
+      "scenario": "outage",
+      "phase": "analysis",
+      "reference": "frozen",
+      "metric": "full_nlpd",
+      "steps": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        17,
+        18,
+        19
+      ],
+      "difference": -0.07615204332948718,
+      "ci95": [
+        -0.10420272420131035,
+        -0.04689445592883436
+      ]
+    },
+    {
+      "budget": 24,
+      "scenario": "outage",
+      "phase": "analysis",
+      "reference": "enkf",
+      "metric": "full_rmse",
+      "steps": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        17,
+        18,
+        19
+      ],
+      "difference": -0.013816174669550582,
+      "ci95": [
+        -0.01615359493320001,
+        -0.011771048074831944
+      ]
+    },
+    {
+      "budget": 24,
+      "scenario": "outage",
+      "phase": "analysis",
+      "reference": "enkf",
+      "metric": "full_nlpd",
+      "steps": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        17,
+        18,
+        19
+      ],
+      "difference": -0.7466980250083474,
+      "ci95": [
+        -0.893296481333532,
+        -0.612691298880267
+      ]
+    },
+    {
+      "budget": 24,
+      "scenario": "outage",
+      "phase": "analysis",
+      "reference": "snapshot",
+      "metric": "full_rmse",
+      "steps": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        17,
+        18,
+        19
+      ],
+      "difference": -0.022131085925711086,
+      "ci95": [
+        -0.023959247051456762,
+        -0.02041628498245204
+      ]
+    },
+    {
+      "budget": 24,
+      "scenario": "outage",
+      "phase": "analysis",
+      "reference": "snapshot",
+      "metric": "full_nlpd",
+      "steps": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        17,
+        18,
+        19
+      ],
+      "difference": -0.5780348983038768,
+      "ci95": [
+        -0.6212455879589768,
+        -0.5297316566841328
+      ]
+    },
+    {
+      "budget": 24,
+      "scenario": "known_noise",
+      "phase": "forecast",
+      "reference": "frozen",
+      "metric": "full_rmse",
+      "steps": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "difference": -0.003239376792913395,
+      "ci95": [
+        -0.003933731840683037,
+        -0.002566024771801936
+      ]
+    },
+    {
+      "budget": 24,
+      "scenario": "known_noise",
+      "phase": "forecast",
+      "reference": "frozen",
+      "metric": "full_nlpd",
+      "steps": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "difference": -0.20203977794017,
+      "ci95": [
+        -0.25433777690105164,
+        -0.14858688421717872
+      ]
+    },
+    {
+      "budget": 24,
+      "scenario": "known_noise",
+      "phase": "forecast",
+      "reference": "enkf",
+      "metric": "full_rmse",
+      "steps": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "difference": -0.007351617005707055,
+      "ci95": [
+        -0.008812657236822815,
+        -0.005890466451269813
+      ]
+    },
+    {
+      "budget": 24,
+      "scenario": "known_noise",
+      "phase": "forecast",
+      "reference": "enkf",
+      "metric": "full_nlpd",
+      "steps": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "difference": -0.37005736727029576,
+      "ci95": [
+        -0.446726144783068,
+        -0.29637561563200676
+      ]
+    },
+    {
+      "budget": 24,
+      "scenario": "known_noise",
+      "phase": "forecast",
+      "reference": "open_loop",
+      "metric": "full_rmse",
+      "steps": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "difference": -0.03400430472436503,
+      "ci95": [
+        -0.042262141163548074,
+        -0.02640516970137861
+      ]
+    },
+    {
+      "budget": 24,
+      "scenario": "known_noise",
+      "phase": "forecast",
+      "reference": "open_loop",
+      "metric": "full_nlpd",
+      "steps": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "difference": -0.7346879058591821,
+      "ci95": [
+        -0.8206156390623162,
+        -0.651752785994796
+      ]
+    },
+    {
+      "budget": 24,
+      "scenario": "known_noise",
+      "phase": "analysis",
+      "reference": "frozen",
+      "metric": "full_rmse",
+      "steps": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "difference": -0.004381128643875933,
+      "ci95": [
+        -0.004974283959466802,
+        -0.0037900562794702564
+      ]
+    },
+    {
+      "budget": 24,
+      "scenario": "known_noise",
+      "phase": "analysis",
+      "reference": "frozen",
+      "metric": "full_nlpd",
+      "steps": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "difference": -0.1121544317815868,
+      "ci95": [
+        -0.14587029796084863,
+        -0.07676865085692644
+      ]
+    },
+    {
+      "budget": 24,
+      "scenario": "known_noise",
+      "phase": "analysis",
+      "reference": "enkf",
+      "metric": "full_rmse",
+      "steps": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "difference": -0.008868716153926239,
+      "ci95": [
+        -0.010303821496985503,
+        -0.007553019252181351
+      ]
+    },
+    {
+      "budget": 24,
+      "scenario": "known_noise",
+      "phase": "analysis",
+      "reference": "enkf",
+      "metric": "full_nlpd",
+      "steps": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "difference": -0.47867687788050456,
+      "ci95": [
+        -0.5688625806735567,
+        -0.39133266842786796
+      ]
+    },
+    {
+      "budget": 24,
+      "scenario": "known_noise",
+      "phase": "analysis",
+      "reference": "snapshot",
+      "metric": "full_rmse",
+      "steps": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "difference": -0.035032978104785686,
+      "ci95": [
+        -0.037383634081359765,
+        -0.03305563487284682
+      ]
+    },
+    {
+      "budget": 24,
+      "scenario": "known_noise",
+      "phase": "analysis",
+      "reference": "snapshot",
+      "metric": "full_nlpd",
+      "steps": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "difference": -0.6538891322078408,
+      "ci95": [
+        -0.6952642109400249,
+        -0.6116654746291191
+      ]
+    },
+    {
+      "budget": 24,
+      "scenario": "unknown_noise",
+      "phase": "forecast",
+      "reference": "frozen",
+      "metric": "full_rmse",
+      "steps": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "difference": -0.006613181182640812,
+      "ci95": [
+        -0.007372350580942921,
+        -0.005891514136091009
+      ]
+    },
+    {
+      "budget": 24,
+      "scenario": "unknown_noise",
+      "phase": "forecast",
+      "reference": "frozen",
+      "metric": "full_nlpd",
+      "steps": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "difference": -0.12494922655693101,
+      "ci95": [
+        -0.18828183471877014,
+        -0.06432712165646383
+      ]
+    },
+    {
+      "budget": 24,
+      "scenario": "unknown_noise",
+      "phase": "forecast",
+      "reference": "enkf",
+      "metric": "full_rmse",
+      "steps": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "difference": -0.009280372019666363,
+      "ci95": [
+        -0.01109206502328857,
+        -0.007554644629212704
+      ]
+    },
+    {
+      "budget": 24,
+      "scenario": "unknown_noise",
+      "phase": "forecast",
+      "reference": "enkf",
+      "metric": "full_nlpd",
+      "steps": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "difference": -0.6014037261558359,
+      "ci95": [
+        -0.7137259180045,
+        -0.4968756014360533
+      ]
+    },
+    {
+      "budget": 24,
+      "scenario": "unknown_noise",
+      "phase": "forecast",
+      "reference": "open_loop",
+      "metric": "full_rmse",
+      "steps": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "difference": -0.03263228795004458,
+      "ci95": [
+        -0.040924207679328674,
+        -0.024941527284486485
+      ]
+    },
+    {
+      "budget": 24,
+      "scenario": "unknown_noise",
+      "phase": "forecast",
+      "reference": "open_loop",
+      "metric": "full_nlpd",
+      "steps": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "difference": -0.6316735300694013,
+      "ci95": [
+        -0.7302032378632644,
+        -0.5363022349536224
+      ]
+    },
+    {
+      "budget": 24,
+      "scenario": "unknown_noise",
+      "phase": "analysis",
+      "reference": "frozen",
+      "metric": "full_rmse",
+      "steps": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "difference": -0.008075500174742596,
+      "ci95": [
+        -0.008643285647398235,
+        -0.0075304310366685265
+      ]
+    },
+    {
+      "budget": 24,
+      "scenario": "unknown_noise",
+      "phase": "analysis",
+      "reference": "frozen",
+      "metric": "full_nlpd",
+      "steps": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "difference": -0.18277560381224733,
+      "ci95": [
+        -0.21482382051902066,
+        -0.15128519546611932
+      ]
+    },
+    {
+      "budget": 24,
+      "scenario": "unknown_noise",
+      "phase": "analysis",
+      "reference": "enkf",
+      "metric": "full_rmse",
+      "steps": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "difference": -0.011775985745999517,
+      "ci95": [
+        -0.013593543544042899,
+        -0.010078390406230665
+      ]
+    },
+    {
+      "budget": 24,
+      "scenario": "unknown_noise",
+      "phase": "analysis",
+      "reference": "enkf",
+      "metric": "full_nlpd",
+      "steps": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "difference": -0.9440001243568915,
+      "ci95": [
+        -1.0997441149030291,
+        -0.796625878611473
+      ]
+    },
+    {
+      "budget": 24,
+      "scenario": "unknown_noise",
+      "phase": "analysis",
+      "reference": "snapshot",
+      "metric": "full_rmse",
+      "steps": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "difference": -0.03542704268752136,
+      "ci95": [
+        -0.03737941746436786,
+        -0.033688281305233395
+      ]
+    },
+    {
+      "budget": 24,
+      "scenario": "unknown_noise",
+      "phase": "analysis",
+      "reference": "snapshot",
+      "metric": "full_nlpd",
+      "steps": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "difference": -0.7087663288342618,
+      "ci95": [
+        -0.7603811902324507,
+        -0.6597843497366607
+      ]
+    }
+  ]
+}
