@@ -1,0 +1,33 @@
+name: Heavy-tail assimilation qualification
+on:
+  push:
+    branches: [research/v05-consolidation]
+    paths:
+      - .github/workflows/heavy-tail.yml
+      - src/flowassimilate/heavy_tail_campaign.py
+      - src/flowassimilate/student_update.py
+  workflow_dispatch:
+permissions:
+  contents: read
+env:
+  OPENBLAS_NUM_THREADS: "1"
+  OMP_NUM_THREADS: "1"
+jobs:
+  qualification:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install -e ".[external,test]" "numpy==2.5.5" "scipy==1.18.1"
+      - run: python -m pytest -q tests/test_student_update.py tests/test_noise_calibration.py tests/test_covariance_study.py
+      - run: curl --fail --location --retry 2 --max-time 240 -o /tmp/fno.mat https://huggingface.co/datasets/sogeeking/navier-stokes-1e-5/resolve/4ca64e37d8534c9ba51948d0728ad43786335dc1/NavierStokes_V1e-5_N1200_T20.mat
+      - run: python -m flowassimilate.heavy_tail_campaign /tmp/fno.mat --lock results/g4c_archive/lock.json --output results/heavy_tail
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: heavy-tail-evidence
+          path: results/heavy_tail/
+          if-no-files-found: warn
