@@ -59,3 +59,24 @@ transcription. For full reproduction use the sharded workflow and its source
 pinned archive; results and figures must be retained beyond artifact expiry
 before tagging v0.5.0. The archive is external simulated forced 2D flow,
 not PIV, transformer oil, or experimentally measured velocity.
+
+## Recovered full artifact and reproduced arithmetic audit (21 December 2026)
+
+The original ZIP was retrieved from the completed workflow artifact. The
+existing independent audit script was run locally against its 44,796,754-byte
+`robustness.json` and original lock. It returned PASS with the same counts
+and scientific gate. The replayed audit JSON was byte-identical to the
+workflow's original audit JSON. This rechecks the arithmetic, split and
+bookkeeping; it does not rerun the simulation or independently verify the
+external data source.
+
+The [durable evidence manifest](../results/g4c_archive/manifest.json) records
+the ZIP and individual source-file SHA256 hashes, replay environment and
+audit. The repository now includes every one of the 64 full aggregate
+records, all 144 paired contrasts, the exact locked selection and compact
+time-resolved scores for all 1,256 summaries, grouped by budget/scenario.
+The log subset is checked against these retrieved records in unit tests.
+The complete raw 35,400 validation/test records and original figures remain
+in the downloadable source artifact; the original ZIP still needs durable
+release storage before artifact expiry. No raw-data claim is made for this
+compact archive.

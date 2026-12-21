@@ -1,0 +1,46 @@
+{
+  "source_run": 50274165565,
+  "source_artifact": 17217740294,
+  "source_commit": "4f9b6d187038a40af93b8f152dbc95fc386714d5",
+  "source_files": {
+    "robustness.json": "4d199a93d81e47b784b04f90af4669f341dd11120879c9ca36885352a47d3860",
+    "robustness_audit.json": "13dab648506fc1dd747c157cff5e4140c9856d34ffdd09c375979f45193f3369",
+    "robustness_figures/known_noise.png": "6c044d4230ed9bdf51786c171d561c6d65b85b8c1a6c73ded208c39b0cc55bb5",
+    "robustness_figures/nominal.png": "9c3ab34f4650d08bce327b664935b3e901770dee98d10cbe90f4c0b8617b592b",
+    "robustness_figures/outage.png": "67caabde161fe8bf64099e5a6460408f7abc42bbe36a5a9f102dec387a4c45e3",
+    "robustness_figures/pit.png": "67b44896a6072159fd6a701c4b8b79b94b94d6c7f1129ca437845d5b445d86e5",
+    "robustness_figures/reliability.png": "999beae18f36837c91e99c9c9a1c13ce0736bf299acfd359e784c80366fbee33",
+    "robustness_figures/unknown_noise.png": "14c8904247a325058a41b42ee2033e67f921ced8257679433db67b530761de25",
+    "robustness_figures/validation.png": "4a420a55ca8e156541ac2a9d6762b9fbcbc2be53f70022d15257b9523fad1d48",
+    "validation/robustness_lock.json": "e43a17da15be0f1966926b7b672db36bd2efedb609274533786fe8157a675527"
+  },
+  "source_zip_sha256": "6f40ca96841bf7d7927b70163c5fcabc07be57ae9ba4e7d67c3fbd21748326c8",
+  "replayed_audit": {
+    "audit": "PASS",
+    "lock_sha256": "274aa4112e756ec94f9feb0322045d518011a15c492e0b9847f6b041fa610247",
+    "validation_records": 5256,
+    "test_records": 30144,
+    "summaries": 1256,
+    "aggregate_rows": 64,
+    "paired": 144,
+    "selection": [
+      0.001,
+      1.0,
+      1.0
+    ],
+    "gate": {
+      "validation_guardrail": true,
+      "test_late_coverage": true,
+      "nominal_forecast_nlpd_improves": true,
+      "nominal_forecast_nlpd_ci_below_zero": true,
+      "passed": true
+    },
+    "limitations": "Independent arithmetic, split and bookkeeping audit only; not independent physics or external custody."
+  },
+  "audit_byte_identical": true,
+  "replay_environment": {
+    "python": "3.12.16",
+    "numpy": "2.3.5"
+  },
+  "scope": "Exact aggregate and paired outcomes from downloaded source artifact; full raw data not included."
+}
