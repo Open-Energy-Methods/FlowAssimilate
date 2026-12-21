@@ -13,6 +13,7 @@ from .ensemble import etkf
 from .hybrid import simplex,forecast,condition,marginal_variance
 from .sequential import scores
 from .geometry import sensor_sites, standardized_noise
+from .student_update import student_condition
 
 FRAMES=20
 VAL=tuple(range(912,924))
@@ -167,11 +168,23 @@ def evaluate(state,fit,x,full,case,budget,z,scenario,model,candidate,setup):
         if model=="enkf":
             ens,nis=etkf(ens,h,y,r)
             m=ens.mean(0);v=(ens@state.H.T).var(0,ddof=1)
+        elif setup.get("student_nu") is not None:
+            _,_,assumed=schedule(scenario,t)
+            C=setup["cov"][t]
+            V=r-C
+            if not np.allclose(V,np.diag(np.diag(V)),rtol=1e-10,atol=1e-15):
+                raise ValueError("Student-t update requires independent measurement channels")
+            m,p,diagnostics=student_condition(m,p,h,y,np.diag(V),C,
+                nu=setup["student_nu"])
+            nis=diagnostics["effective_nis"]
+            v=marginal_variance(state.H,p)
         else:
             m,p,nis=condition(m,p,h,y,r)
             v=marginal_variance(state.H,p)
         count+=2*budget;last=t
         record(t,"analysis",m,v,nis,time.perf_counter()-tic)
+        if setup.get("student_nu") is not None and model!="enkf":
+            rows[-1]["student_diagnostics"]=diagnostics
     return rows
 
 
