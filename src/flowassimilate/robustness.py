@@ -107,7 +107,14 @@ def observation(fit,setup,scenario,t):
     rho=setup.get("assumed_rho",0.)
     if not 0<=rho<1: raise ValueError("invalid assumed correlation")
     noise_cov=(1-rho)*np.eye(len(obs))+rho*np.ones((len(obs),len(obs)))
-    r=(assumed*fit["sigma"])**2*noise_cov+setup["cov"][t]
+    if "calibrated_noise_cov" in setup:
+        C=np.asarray(setup["calibrated_noise_cov"],float)
+        if C.shape!=(len(obs),len(obs)) or not np.isfinite(C).all() or not np.allclose(C,C.T):
+            raise ValueError("invalid calibration covariance")
+        np.linalg.cholesky(C)
+        r=assumed**2*C+setup["cov"][t]
+    else:
+        r=(assumed*fit["sigma"])**2*noise_cov+setup["cov"][t]
     return available,y,r
 
 
