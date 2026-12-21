@@ -104,7 +104,10 @@ def observation(fit,setup,scenario,t):
     available,true,assumed=schedule(scenario,t)
     obs=setup["obs"]
     y=setup["full"][t,obs]+true*fit["sigma"]*setup["eps"][t]-fit["resmean"][t,obs]
-    r=(assumed*fit["sigma"])**2*np.eye(len(obs))+setup["cov"][t]
+    rho=setup.get("assumed_rho",0.)
+    if not 0<=rho<1: raise ValueError("invalid assumed correlation")
+    noise_cov=(1-rho)*np.eye(len(obs))+rho*np.ones((len(obs),len(obs)))
+    r=(assumed*fit["sigma"])**2*noise_cov+setup["cov"][t]
     return available,y,r
 
 
