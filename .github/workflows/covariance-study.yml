@@ -1,0 +1,33 @@
+name: Common-mask covariance qualification
+on:
+  push:
+    branches: [research/v05-consolidation]
+    paths:
+      - .github/workflows/covariance-study.yml
+      - src/flowassimilate/covariance_study.py
+      - tests/test_covariance_study.py
+  workflow_dispatch:
+permissions:
+  contents: read
+env:
+  OPENBLAS_NUM_THREADS: "1"
+  OMP_NUM_THREADS: "1"
+jobs:
+  study:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install -e ".[external,test]" "numpy==2.5.5" "scipy==1.18.1"
+      - run: python -m pytest -q tests/test_geometry.py tests/test_covariance_study.py tests/test_galerkin_reference.py
+      - run: curl --fail --location --retry 2 --max-time 240 -o /tmp/fno.mat https://huggingface.co/datasets/sogeeking/navier-stokes-1e-5/resolve/4ca64e37d8534c9ba51948d0728ad43786335dc1/NavierStokes_V1e-5_N1200_T20.mat
+      - run: python -m flowassimilate.covariance_study /tmp/fno.mat --lock results/g4c_archive/lock.json --output results/covariance_study
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: common-mask-covariance
+          path: results/covariance_study/
+          if-no-files-found: warn
